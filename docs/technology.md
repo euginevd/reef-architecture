@@ -61,7 +61,7 @@ What the fictional group already runs, which is its current state. The main syst
 
 ## 5. Reference architectures
 
-Ready-made designs that teams copy, so each one starts from something already reviewed. The platform builds them as blueprints ([landing-zones, Application 2](https://claude.ai/artifact/TwWnHKKDefmpStFa1xnZZ1)), and all of them are tested with mocks only.
+Ready-made designs that teams copy, so each one starts from something already reviewed. The platform builds them as blueprints ([landing-zones, blueprints](https://github.com/euginevd/landing-zones/tree/main/blueprints)), and all of them are tested with mocks only.
 
 | Reference architecture | Use it for | Used by |
 | --- | --- | --- |
@@ -77,6 +77,6 @@ Each one has its own file in reference/, with its diagram and a link to its blue
 
 ## 6. Network
 
-The network at group level. Each cloud’s own network, its links and its addresses are in [landing-zones](https://claude.ai/artifact/TwWnHKKDefmpStFa1xnZZ1), Technology 4.
+The network at group level. Each cloud’s own network, its links and its addresses are in the [landing-zones network spec](https://github.com/euginevd/landing-zones/blob/main/docs/spec/network.md).
 
 ![Every way in, out and across goes through a checked point](images/network.svg)

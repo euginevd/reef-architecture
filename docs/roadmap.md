@@ -32,7 +32,7 @@ Each stage works by itself, so the group can stop there safely. The stages follo
 | 2. Three companies apart | Health Assist has its accounts too, and each company is refused by the others’ storage in a real cloud | One company’s role is refused live, and revoking one company’s keys leaves the rest working |
 | 3. Guardrails on | Workflows run by themselves, and all 14 guardrails block wherever the cloud allows it | Each control in [Requirements](requirements.md) has a live result with a date |
 
-aml-agents goes live in its own stages, behind its own gates ([aml-agents, Delivery 2](https://claude.ai/artifact/Fb4zjDzhUVSXagVvRY1TP2)). Stage 2 waits on a business case for health-assist.
+aml-agents goes live in its own stages, behind its own gates ([aml-agents, Rollout](https://github.com/euginevd/aml-agents/blob/main/docs/roadmap.md#rollout)). Stage 2 waits on a business case for health-assist.
 
 ## 3. Fixed dates
 
@@ -55,7 +55,6 @@ Shortcuts taken on purpose, what each one costs until it’s fixed, and the chan
 | Azure keys for Restricted data are imported, so they live inside Azure | The group can’t hold those keys outside the cloud | LZ-33 |
 | The three solutions run in Sydney only | If all of Sydney is lost, they may miss their four hours | AWS offering what they need in Melbourne |
 | Coding agents can merge their own work in aml-agents and travel-claims | A change can go in with no person looking at it | AML-08, TC-08 |
-| health-assist’s agents share one key | One agent’s actions can’t be told from another’s, or stopped alone | HA-03 |
-| health-assist and travel-claims release floors sit below their own bars | A release can pass at 80% when the bar is 90% | TC-17, HA-16 |
+| travel-claims’ release floor sits below its own bar | A release can pass at 80% when the bar is 90% | TC-17 |
 
 The IDs are entries in each doc’s Changes tab. The health check in [Assurance 6](assurance.md#6-health-check) looks at this list too.

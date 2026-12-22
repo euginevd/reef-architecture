@@ -4,7 +4,7 @@
 
 Reef Financial Group owns a bank, a travel insurance business and a health fund, and this repo holds what’s true for all three. The group, its people, its figures and the systems it runs are all fictional. The project statuses and evidence levels are real, and say what the repos hold today.
 
-Each platform and solution has its own doc for its own detail, and the table below links to them all. A name and number such as “[Assurance 3](assurance.md#3-regulator-deadlines)” means a file in docs/ and a section in it.
+Each platform and solution has its own doc for its own detail, and the table below lists them all. Those docs aren’t public, so each name links to its repo where that is. A name and number such as “[Assurance 3](assurance.md#3-regulator-deadlines)” means a file in docs/ and a section in it.
 
 ## The full picture
 
@@ -15,11 +15,11 @@ Each layer sets the rules for the one below. The full detail is written once, an
 | Layer | Doc | Status |
 | --- | --- | --- |
 | Enterprise | This repo | Written |
-| Platform | [landing-zones](https://claude.ai/artifact/TwWnHKKDefmpStFa1xnZZ1) | Written |
-| Solution | [aml-agents](https://claude.ai/artifact/Fb4zjDzhUVSXagVvRY1TP2) | Written |
-| Solution | [travel-claims](https://claude.ai/artifact/YWBhRuiXXaULYKVZiWBqaP) | Written |
-| Solution | [health-assist](https://claude.ai/artifact/9PmUSCd4PTgq8BbdZEk3Lm) | Written, with no business case yet |
-| Solution | [arch-desk](https://claude.ai/artifact/YYEEVSVYDqPtZwpaLnCQXT) | Written |
+| Platform | [landing-zones](https://github.com/euginevd/landing-zones) | Written |
+| Solution | [aml-agents](https://github.com/euginevd/aml-agents) | Written |
+| Solution | [travel-claims](https://github.com/euginevd/travel-claims) | Written |
+| Solution | health-assist | Written, with no business case yet |
+| Solution | arch-desk | Written |
 
 ## 1. Group
 

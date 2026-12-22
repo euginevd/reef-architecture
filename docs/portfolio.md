@@ -6,13 +6,13 @@ Every platform and solution in the group, with its own doc and repo. This repo s
 
 ## 1. Register
 
-| Name | Type | Company | What it does | Status | Doc | Repo |
-| --- | --- | --- | --- | --- | --- | --- |
-| landing-zones | Platform | Group | The shared cloud foundation, on AWS, Azure and Google Cloud | Code only, never applied | [landing-zones](https://claude.ai/artifact/TwWnHKKDefmpStFa1xnZZ1) | [Repo](https://github.com/euginevd/landing-zones) |
-| aml-agents | Solution | Reef Bank | Agents that triage money laundering alerts, with an analyst deciding each one | Prod is code only | [aml-agents](https://claude.ai/artifact/Fb4zjDzhUVSXagVvRY1TP2) | [Repo](https://github.com/euginevd/aml-agents) |
-| travel-claims | Solution | UnderCover | Agents that assess travel claims, with code paying small ones | AWS is code only; runs locally | [travel-claims](https://claude.ai/artifact/YWBhRuiXXaULYKVZiWBqaP) | [Repo](https://github.com/euginevd/travel-claims) |
-| health-assist | Solution | Health Assist | Agents that answer members and assess health claims | Blueprint, with no business case yet. Runs locally | [health-assist](https://claude.ai/artifact/9PmUSCd4PTgq8BbdZEk3Lm) | Private |
-| arch-desk | Solution | Group | Agents that review designs against the group’s rules, with a named architect signing each decision | Reviews AI agents before go-live. Design reviews are planned | [arch-desk](https://claude.ai/artifact/YYEEVSVYDqPtZwpaLnCQXT) | Private |
+| Name | Type | Company | What it does | Status | Repo |
+| --- | --- | --- | --- | --- | --- |
+| landing-zones | Platform | Group | The shared cloud foundation, on AWS, Azure and Google Cloud | Code only, never applied | [Repo](https://github.com/euginevd/landing-zones) |
+| aml-agents | Solution | Reef Bank | Agents that triage money laundering alerts, with an analyst deciding each one | Prod is code only | [Repo](https://github.com/euginevd/aml-agents) |
+| travel-claims | Solution | UnderCover | Agents that assess travel claims, with code paying small ones | AWS is code only; runs locally | [Repo](https://github.com/euginevd/travel-claims) |
+| health-assist | Solution | Health Assist | Agents that answer members and assess health claims | Blueprint, with no business case yet. Runs locally | Private |
+| arch-desk | Solution | Group | Agents that review designs against the group’s rules, with a named architect signing each decision | Reviews AI agents before go-live. Design reviews are planned | Private |
 
 ## 2. Adding one
 
