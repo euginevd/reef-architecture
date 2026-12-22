@@ -1,0 +1,13 @@
+---
+id: STD-040
+name: Incident steps
+owner: Chief information security officer
+type: standard
+strength: must
+---
+
+Contain first, copy the evidence to a separate account, and review within five working days.
+
+Why: the damage stops, and the proof survives.  
+Passes: the runbook has all three, in that order.  
+Fails: the runbook starts with a rebuild, which wipes the evidence.

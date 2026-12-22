@@ -1,0 +1,359 @@
+#!/usr/bin/env python3
+"""Checks every file in this repo. Python only, with nothing to install.
+
+    python3 scripts/check.py                     every check
+    python3 scripts/check.py --only parts ids    some of them
+    python3 scripts/check.py --root FOLDER       another copy of the repo
+
+It prints each problem as "check: file: what's wrong", then lists the blanks in
+systems/. Blanks are allowed. It exits with 1 if there's any problem.
+"""
+
+import argparse
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+RULE_FOLDERS = {"principles": ("principle", "PRI"), "standards": ("standard", "STD"), "patterns": ("pattern", "PAT")}
+RULE_KEYS = ["id", "name", "owner", "type", "strength"]
+OWNERS = {"Chief information security officer", "Chief risk officer", "Architecture review board"}
+SYSTEM_KEYS = ["name", "code", "company", "owner", "lifecycle", "runs-on", "data-class", "recovery-tier", "yearly-cost"]
+RECORD_LINES = ["Number", "Owner", "Status", "Signed by", "Good until"]
+RECORD_STATUSES = {"Draft", "Accepted", "Replaced", "Ended"}
+REQUIREMENTS = [f"REQ-{n:02}" for n in range(1, 11)]
+SAMPLES = "scripts/samples"  # broken on purpose, so left out
+
+SECRETS = {
+    "a private key": r"-----BEGIN [A-Z ]*PRIVATE KEY-----",
+    "an AWS access key": r"\b(?:AKIA|ASIA)[0-9A-Z]{16}\b",
+    "a GitHub token": r"\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,})",
+    "an AI provider key": r"\bsk-[A-Za-z0-9_-]{20,}",
+    "a Google API key": r"\bAIza[0-9A-Za-z_-]{35}",
+    "a password or key with a value": r"(?i)\b(?:password|passwd|secret|api[_-]?key|access[_-]?token)\s*[=:]\s*['\"]?[A-Za-z0-9/+_-]{12,}",
+}
+EMAIL = r"\b[\w.+-]+@[\w-]+(?:\.[\w-]+)+\b"
+PHONE = r"(?<![\w-])(?:\+61\s?|0)[2-478](?:[\s-]?\d){8}(?![\w-])"
+CARD = r"(?<![\w-])\d(?:[ -]?\d){12,18}(?![\w-])"
+
+
+def slug(text):
+    """A name as it appears in a file name: lower case, with dashes."""
+    text = re.sub(r"['’]", "", text.lower())
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+
+
+def front_matter(text):
+    """The top lines as (key, value) pairs, and the text under them."""
+    match = re.match(r"---\n(.*?)\n---\n(.*)", text, re.S)
+    if not match:
+        return None, text
+    pairs = []
+    for line in match[1].splitlines():
+        key, _, value = line.partition(":")
+        pairs.append((key.strip(), value.split(" #")[0].strip()))
+    return pairs, match[2]
+
+
+def without_code(text):
+    text = re.sub(r"^```.*?^```", "", text, flags=re.S | re.M)
+    return re.sub(r"`[^`\n]*`", "", text)
+
+
+def plain(text):
+    """Markdown with its links and anchors taken off."""
+    text = re.sub(r"<[^>]+>", "", text)
+    return re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)
+
+
+def anchors(text):
+    """Every place in a page that a link can point to."""
+    found = set(re.findall(r"""<a\s[^>]*\b(?:id|name)=["']([^"']+)""", text))
+    counts = {}
+    for heading in re.findall(r"^#{1,6} +(.+?)\s*$", re.sub(r"^```.*?^```", "", text, flags=re.S | re.M), re.M):
+        name = re.sub(r"[^\w\- ]", "", plain(heading).lower().replace("`", "")).replace(" ", "-")
+        found.add(f"{name}-{counts[name]}" if name in counts else name)
+        counts[name] = counts.get(name, 0) + 1
+    return found
+
+
+def luhn(digits):
+    total = 0
+    for i, digit in enumerate(reversed(digits)):
+        n = int(digit) * (2 if i % 2 else 1)
+        total += n - 9 if n > 9 else n
+    return total % 10 == 0
+
+
+class Repo:
+    def __init__(self, root):
+        self.root = Path(root).resolve()
+        self.problems = []
+        self.blanks = []
+        self.files = sorted(
+            p for p in self.root.rglob("*")
+            if p.is_file() and ".git" not in p.relative_to(self.root).parts
+            and "__pycache__" not in p.parts and not self.name(p).startswith(SAMPLES + "/")
+        )
+        self.pages = [p for p in self.files if p.suffix == ".md"]
+        self.rules = [p for p in self.files if self.name(p).split("/")[0] in RULE_FOLDERS]
+        self.systems = [p for p in self.files if self.name(p).startswith("systems/")]
+        self.decisions = [p for p in self.files if self.name(p).startswith("decisions/") and p.name != "README.md"]
+
+    def name(self, path):
+        return path.relative_to(self.root).as_posix()
+
+    def problem(self, check, where, what):
+        self.problems.append((check, where if isinstance(where, str) else self.name(where), what))
+
+    # Each check below is one line of the list in AGENTS.md.
+
+    def parts(self):
+        """Every rule file has its five top lines, the rule, one Why, one Passes and one Fails."""
+        for folder in RULE_FOLDERS:
+            if not any(self.name(p).startswith(folder + "/") for p in self.rules):
+                self.problem("parts", folder + "/", "has no rules")
+        for path in self.rules:
+            if path.suffix != ".md":
+                self.problem("parts", path, "isn't a rule file, and arch-desk reads everything in this folder")
+                continue
+            top, body = front_matter(path.read_text(encoding="utf-8"))
+            if top is None:
+                self.problem("parts", path, "has no top lines between --- and ---")
+                continue
+            if [key for key, _ in top] != RULE_KEYS:
+                self.problem("parts", path, f"top lines must be {', '.join(RULE_KEYS)}, in that order")
+            for key, value in top:
+                if key in RULE_KEYS and not value:
+                    self.problem("parts", path, f"{key} is blank")
+            if not re.split(r"^(?:Why|Passes|Fails):", body, maxsplit=1, flags=re.M)[0].strip():
+                self.problem("parts", path, "has no rule above its Why")
+            for part in ("Why", "Passes", "Fails"):
+                count = len(re.findall(rf"^{part}: *\S", body, re.M))
+                if count != 1:
+                    self.problem("parts", path, f"needs one {part} line, and has {count}")
+
+    def kind(self):
+        """The type matches the folder, and the strength is must or should."""
+        for path, top in self.rule_tops():
+            expected = RULE_FOLDERS[self.name(path).split("/")[0]][0]
+            if top.get("type") != expected:
+                self.problem("kind", path, f"type is {top.get('type')!r}, and this folder holds {expected!r}")
+            if top.get("strength") not in ("must", "should"):
+                self.problem("kind", path, f"strength is {top.get('strength')!r}, not must or should")
+
+    def owner(self):
+        """The owner is one of the three roles that own rules."""
+        for path, top in self.rule_tops():
+            if top.get("owner") not in OWNERS:
+                self.problem("owner", path, f"owner {top.get('owner')!r} isn't one of: {', '.join(sorted(OWNERS))}")
+
+    def ids(self):
+        """Each ID is unique, matches its file name, and was never used by a file that's gone."""
+        seen = {}
+        for path, top in self.rule_tops():
+            rule_id = top.get("id", "")
+            prefix = RULE_FOLDERS[self.name(path).split("/")[0]][1]
+            if not re.fullmatch(prefix + r"-\d{3}", rule_id):
+                self.problem("ids", path, f"ID {rule_id!r} should be {prefix} and three digits")
+            if path.stem != slug(f"{rule_id} {top.get('name', '')}"):
+                self.problem("ids", path, f"file name should be {slug(rule_id + ' ' + top.get('name', ''))}.md")
+            seen.setdefault(rule_id, []).append((path, top.get("name")))
+        for path in self.decisions:
+            match = re.match(r"(dec-\d{2,})-[a-z0-9-]+\.md$", path.name)
+            if not match:
+                self.problem("ids", path, "file name should be its number and a few plain words, such as dec-04-one-landing-zone.md")
+                continue
+            number = re.search(r"^- \*\*Number:\*\* *(\S+)", path.read_text(encoding="utf-8"), re.M)
+            if not number or number[1].lower() != match[1]:
+                self.problem("ids", path, "its number doesn't match its file name")
+            seen.setdefault(match[1].upper(), []).append((path, None))
+        for rule_id, uses in seen.items():
+            for path, _ in uses[1:]:
+                self.problem("ids", path, f"{rule_id} is already used by {self.name(uses[0][0])}")
+        for rule_id, old_path, old_name in self.retired():
+            for path, name in seen.get(rule_id, []):
+                if self.name(path) != old_path and (name is None or name != old_name):
+                    self.problem("ids", path, f"{rule_id} was used by {old_path}, which is gone, so it can't be used again")
+
+    def retired(self):
+        """(ID, file, name) for each rule or decision that Git shows was deleted."""
+        def git(*args):
+            return subprocess.run(["git", "-C", str(self.root), *args], capture_output=True, text=True, encoding="utf-8")
+
+        where = git("rev-parse", "--show-toplevel")
+        if where.returncode or Path(where.stdout.strip()).resolve() != self.root:
+            print("Note: this folder isn't a Git repo, so IDs of deleted files weren't checked.")
+            return
+        if git("rev-parse", "--is-shallow-repository").stdout.strip() == "true":
+            self.problem("ids", ".", "Git history is cut short, so deleted IDs can't be checked. Run: git fetch --unshallow")
+            return
+        log = git("log", "--diff-filter=D", "--no-renames", "--name-only", "--format=commit %H", "--", *RULE_FOLDERS, "decisions")
+        commit = None
+        for line in log.stdout.splitlines():
+            if line.startswith("commit "):
+                commit = line[7:]
+            match = re.match(r"(?:principles|standards|patterns|decisions)/((?:pri|std|pat|dec)-\d+)-", line)
+            if match:
+                left = git("ls-tree", "--name-only", commit, line.split("/")[0] + "/").stdout
+                if f"/{match[1]}-" in left:  # renamed, and it kept its ID
+                    continue
+                top, _ = front_matter(git("show", f"{commit}^:{line}").stdout)
+                yield match[1].upper(), line, dict(top or []).get("name")
+
+    def requirements(self):
+        """All ten requirements have at least one rule, and each rule named there exists."""
+        page = self.root / "docs/requirements.md"
+        if not page.exists():
+            self.problem("requirements", "docs/requirements.md", "is missing")
+            return
+        text = plain(page.read_text(encoding="utf-8"))
+        coverage = re.search(r"^## [^\n]*Coverage\n(.*?)(?=^## |\Z)", text, re.S | re.M)
+        rows = dict(re.findall(r"^\| *(REQ-\d+) *\|(.*)\|\s*$", coverage[1] if coverage else "", re.M))
+        exists = {top.get("id") for _, top in self.rule_tops()}
+        for requirement in REQUIREMENTS:
+            named = re.findall(r"\b(?:PRI|STD|PAT)-\d{3}\b", rows.get(requirement, ""))
+            if not named:
+                self.problem("requirements", page, f"{requirement} has no rule that checks it")
+            for rule_id in named:
+                if rule_id not in exists:
+                    self.problem("requirements", page, f"{requirement} names {rule_id}, which doesn't exist")
+        for requirement in sorted(set(rows) - set(REQUIREMENTS)):
+            self.problem("requirements", page, f"{requirement} isn't one of the ten")
+
+    def systems_check(self):
+        """Every line in the format is there. A blank is allowed, and gets listed."""
+        if not self.systems:
+            self.problem("systems", "systems/", "has no systems")
+        for path in self.systems:
+            top, body = front_matter(path.read_text(encoding="utf-8"))
+            if [key for key, _ in top or []] != SYSTEM_KEYS:
+                self.problem("systems", path, f"top lines must be {', '.join(SYSTEM_KEYS)}, in that order")
+                continue
+            blank = [key for key, value in top if not value]
+            if not body.strip():
+                blank.append("what it does")
+            if blank:
+                self.blanks.append((self.name(path), blank))
+
+    def decisions_check(self):
+        """Each record starts with the five lines."""
+        if not self.decisions:
+            self.problem("decisions", "decisions/", "has no records")
+        for path in self.decisions:
+            lines = [l for l in path.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("# ")]
+            found = [re.match(r"- \*\*(.+?):\*\* *(.*)", line) for line in lines[:5]]
+            if [m[1] if m else None for m in found] != RECORD_LINES:
+                self.problem("decisions", path, f"must start with {', '.join(RECORD_LINES)}")
+                continue
+            for match in found:
+                if not match[2].strip():
+                    self.problem("decisions", path, f"{match[1]} is blank")
+            if found[2][2] and found[2][2] not in RECORD_STATUSES:
+                self.problem("decisions", path, f"status {found[2][2]!r} isn't draft, accepted, replaced or ended")
+
+    def links(self):
+        """Every link to another file works, and so does the section it points to."""
+        for page in self.pages:
+            text = without_code(page.read_text(encoding="utf-8"))
+            targets = re.findall(r"(?<!!)\[(?:[^\[\]]|!?\[[^\]]*\](?:\([^)]*\))?)*\]\(<?([^)\s>]+)", text)
+            targets += re.findall(r"""<a\s[^>]*\bhref=["']([^"']+)""", text)
+            targets += re.findall(r"^\[[^\]]+\]:\s*(\S+)", text, re.M)
+            for target in targets:
+                if re.match(r"[a-z][a-z0-9+.-]*:|//", target, re.I):
+                    continue
+                file, _, anchor = target.partition("#")
+                goal = self.resolve(page, file) if file else page
+                if goal is None or not goal.exists():
+                    self.problem("links", page, f"link to {target} is broken")
+                elif anchor and goal.suffix == ".md" and anchor not in anchors(goal.read_text(encoding="utf-8")):
+                    self.problem("links", page, f"link to {target} is broken: no such section")
+
+    def images(self):
+        """Every image a page shows is in the repo with alt text, and every file in docs/images/ is shown."""
+        shown = set()
+        for page in self.pages:
+            text = without_code(page.read_text(encoding="utf-8"))
+            found = [(src, alt) for alt, src in re.findall(r"!\[([^\]]*)\]\(<?([^)\s>]+)", text)]
+            for tag in re.findall(r"<img\b[^>]*>", text):
+                values = dict(re.findall(r"""\b(src|alt)=["']([^"']*)""", tag))
+                found.append((values.get("src", ""), values.get("alt", "")))
+            for src, alt in found:
+                badge = page.name == "README.md" and src.startswith("https://")
+                goal = None if re.match(r"[a-z]+:", src, re.I) else self.resolve(page, src)
+                if not badge and (goal is None or not goal.is_file()):
+                    self.problem("images", page, f"image {src} isn't in the repo")
+                if not alt.strip():
+                    self.problem("images", page, f"image {src} has no alt text")
+                shown.add(goal)
+        for path in self.files:
+            if self.name(path).startswith("docs/images/") and path not in shown:
+                self.problem("images", path, "isn't shown on any page")
+
+    def made_up(self):
+        """No keys, and nothing that looks like a real customer's details."""
+        for path in self.files:
+            try:
+                text = path.read_text(encoding="utf-8")
+            except UnicodeDecodeError:
+                continue
+            for number, line in enumerate(text.splitlines(), 1):
+                where = f"{self.name(path)}:{number}"
+                for what, pattern in SECRETS.items():
+                    if re.search(pattern, line):
+                        self.problem("made-up", where, f"looks like {what}")
+                for email in re.findall(EMAIL, line):
+                    if not re.search(r"@(?:[\w-]+\.)*example(?:\.|$)", email):
+                        self.problem("made-up", where, "has an email address")
+                if re.search(PHONE, line):
+                    self.problem("made-up", where, "has a phone number")
+                if any(luhn(re.sub(r"\D", "", card)) for card in re.findall(CARD, line)):
+                    self.problem("made-up", where, "has a payment card number")
+
+    def rule_tops(self):
+        for path in self.rules:
+            if path.suffix == ".md":
+                yield path, dict(front_matter(path.read_text(encoding="utf-8"))[0] or [])
+
+    def resolve(self, page, target):
+        """The file a link points to, or None if it leaves the repo."""
+        goal = (self.root / target.lstrip("/") if target.startswith("/") else page.parent / target).resolve()
+        return goal if goal.is_relative_to(self.root) else None
+
+
+CHECKS = {
+    "parts": Repo.parts,
+    "kind": Repo.kind,
+    "owner": Repo.owner,
+    "ids": Repo.ids,
+    "requirements": Repo.requirements,
+    "systems": Repo.systems_check,
+    "decisions": Repo.decisions_check,
+    "links": Repo.links,
+    "images": Repo.images,
+    "made-up": Repo.made_up,
+}
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Checks every file in this repo.")
+    parser.add_argument("--root", default=Path(__file__).resolve().parent.parent)
+    parser.add_argument("--only", nargs="+", choices=CHECKS, default=list(CHECKS))
+    args = parser.parse_args()
+
+    repo = Repo(args.root)
+    for name in args.only:
+        CHECKS[name](repo)
+    for check, where, what in repo.problems:
+        print(f"{check}: {where}: {what}")
+    if repo.blanks:
+        print("Blanks in systems/, which are allowed:")
+        for name, blank in repo.blanks:
+            print(f"  {name}: {', '.join(blank)}")
+    print(f"{len(repo.rules)} rules, {len(repo.systems)} systems, {len(repo.decisions)} decisions. "
+          f"{len(repo.problems)} problem{'' if len(repo.problems) == 1 else 's'}.")
+    return 1 if repo.problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

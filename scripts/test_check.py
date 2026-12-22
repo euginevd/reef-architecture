@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Tests check.py: the good sample passes, and each broken one fails for the right reason.
+
+    python3 scripts/test_check.py
+
+Each folder in samples/broken/ is laid over samples/good/, so it holds only the
+files that differ. Two samples are made here instead: a key, because a scanner
+would flag one in the repo, and a reused ID, because it needs a Git history.
+"""
+
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SAMPLES = HERE / "samples"
+
+# Folder in samples/broken/: (check that must catch it, words it must say)
+BROKEN = {
+    "parts": ("parts", "needs one Fails line, and has 0"),
+    "kind": ("kind", "type is 'pattern'"),
+    "owner": ("owner", "owner 'The office dog'"),
+    "ids": ("ids", "STD-002 is already used by"),
+    "ids-file-name": ("ids", "file name should be std-003-bins-are-emptied.md"),
+    "requirements": ("requirements", "REQ-10 names STD-099, which doesn't exist"),
+    "requirements-none": ("requirements", "REQ-10 has no rule"),
+    "systems": ("systems", "top lines must be"),
+    "decisions": ("decisions", "must start with"),
+    "links": ("links", "std-009-gone.md is broken"),
+    "links-section": ("links", "no such section"),
+    "images": ("images", "has no alt text"),
+    "images-unused": ("images", "isn't shown on any page"),
+    "made-up": ("made-up", "has an email address"),
+}
+
+
+def check(folder):
+    done = subprocess.run([sys.executable, HERE / "check.py", "--root", folder], capture_output=True, text=True, encoding="utf-8")
+    known = {check for check, _ in BROKEN.values()}
+    return done.returncode, [line for line in done.stdout.splitlines() if line.split(":")[0] in known], done.stdout + done.stderr
+
+
+def copy_good(folder):
+    shutil.copytree(SAMPLES / "good", folder, dirs_exist_ok=True)
+
+
+def git(folder, *args):
+    subprocess.run(["git", "-C", folder, "-c", "user.name=Sample", "-c", "user.email=sample@example.com",
+                    "-c", "commit.gpgsign=false", *args], check=True, capture_output=True)
+
+
+def retired_id(folder):
+    """STD-002 is deleted, then a different rule takes its number."""
+    git(folder, "init")
+    git(folder, "add", ".")
+    git(folder, "commit", "-m", "good")
+    old = folder / "standards/std-002-lights-are-off.md"
+    text = old.read_text(encoding="utf-8")
+    old.unlink()
+    git(folder, "commit", "-am", "delete a rule")
+    (folder / "standards/std-002-fans-are-off.md").write_text(text.replace("Lights are off", "Fans are off"), encoding="utf-8")
+
+
+def key(folder):
+    page = folder / "README.md"
+    page.write_text(page.read_text(encoding="utf-8") + "\nAKIA" + "ABCDEFGH23456789\n", encoding="utf-8")
+
+
+def main():
+    missing = {p.name for p in (SAMPLES / "broken").iterdir()} ^ set(BROKEN)
+    failed = [f"samples/broken/ and this list don't match: {', '.join(sorted(missing))}"] if missing else []
+
+    def expect(label, change, want):
+        with tempfile.TemporaryDirectory() as temp:
+            folder = Path(temp).resolve()
+            copy_good(folder)
+            change(folder)
+            code, problems, output = check(folder)
+        if want is None:
+            ok = code == 0 and not problems
+        else:
+            # Only the named check may complain, and only for the named reason.
+            ok = code == 1 and bool(problems) and all(p.startswith(want[0] + ": ") and want[1] in p for p in problems)
+        print(f"{'ok  ' if ok else 'FAIL'} {label}")
+        if not ok:
+            failed.append(f"{label}\n{output}")
+
+    expect("the good sample passes", lambda folder: None, None)
+    for name, want in BROKEN.items():
+        expect(f"{name} is caught", lambda folder: shutil.copytree(SAMPLES / "broken" / name, folder, dirs_exist_ok=True), want)
+    expect("a key is caught", key, ("made-up", "looks like an AWS access key"))
+    expect("a reused ID is caught", retired_id, ("ids", "STD-002 was used by"))
+
+    for problem in failed:
+        print("\n" + problem)
+    print(f"\n{len(BROKEN) + 3 - len(failed)} of {len(BROKEN) + 3} passed.")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
