@@ -70,5 +70,5 @@ How well every system has to work. These are the group’s minimums. Each soluti
 | Location | Confidential and Restricted data stays in Sydney and Melbourne | [Data 1](data.md#1-classes) |
 | Records | Security logs are kept for seven years, and each app sets its own business records | [Data 2](data.md#2-retention) |
 | Traceability | One trace ID from request to result, for every AI agent | [Standards 6](../README.md#standards-6) |
-| Cost | A monthly budget for each account, with alerts | [landing-zones, Operations 4](https://claude.ai/artifact/TwWnHKKDefmpStFa1xnZZ1) |
+| Cost | A monthly budget for each account, with alerts | [landing-zones, cost standard](https://github.com/euginevd/landing-zones/blob/main/docs/standards/cost.md) |
 | Change | Every change can be reviewed, repeated and undone | [Vision 1](vision.md#1-principles) |

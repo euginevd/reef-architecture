@@ -2,7 +2,7 @@
 
 What security has to deliver for every company, what must not happen, and who trusts whom. It starts from what the business needs protected, and traces each need down to a control and its proof.
 
-The rules every project follows are in [Standards](../README.md#standards), and the proof is in [Assurance](assurance.md). How one cloud enforces a rule is in [landing-zones, Security](https://claude.ai/artifact/TwWnHKKDefmpStFa1xnZZ1). What one app adds on top is in its own doc’s Security tab.
+The rules every project follows are in [Standards](../README.md#standards), and the proof is in [Assurance](assurance.md). How one cloud enforces a rule is in the [landing-zones standards](https://github.com/euginevd/landing-zones/tree/main/docs/standards). What one app adds on top is in its own doc’s Security tab.
 
 ## 1. Position
 
