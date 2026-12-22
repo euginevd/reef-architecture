@@ -1,0 +1,109 @@
+# Security
+
+What security has to deliver for every company, what must not happen, and who trusts whom. It starts from what the business needs protected, and traces each need down to a control and its proof.
+
+The rules every project follows are in Standards, and the proof is in Assurance. How one cloud enforces a rule is in landing-zones, Security. What one app adds on top is in its own doc’s Security tab.
+
+## 1. Position
+
+- **Customer data comes first:** the platform is shared, but customer data stays with the company that holds it. Sharing any of it takes an approved interface.
+- **Security comes from the business:** every control traces back to a risk or goal in Context 2, through a requirement.
+- **The platform carries most of it:** each project gets the shared controls from day one, and adds only what its own app needs.
+- **People stay in charge of AI:** agents use approved models and tools, and can be stopped (Standards 6).
+- **Someone owns it:** the CISO runs security for the group, and each company’s board stays answerable for its own.
+
+## 2. Layers
+
+Security works down in six layers, from the business to the proof. The method behind it is credited in Context 5.2. Every platform and solution has its own Security tab, so security is part of each design and not a gate at the end.
+
+![Every control traces back to a business risk](images/security-layers.svg)
+
+| Layer | What it answers | Where it is |
+| --- | --- | --- |
+| Business | What does the business need to protect? | Context 1 to 4 |
+| Needs | What must security deliver, and what must not happen? | Sections 3 to 5 |
+| Rules | Which rules and guardrails apply? | Standards, and the guardrails in landing-zones |
+| Build | How is each rule built? | landing-zones |
+| Tools | Which products do it? | Technology 1, and landing-zones |
+| Checks | How is it run and checked? | Assurance, and the runbooks in landing-zones |
+
+## 3. Attributes
+
+Seven things the group needs security to deliver. Each traces from a business risk or goal, through a requirement, to its proof.
+
+*An attribute is a security need, written in words the business would use.*
+
+| Attribute | Means | Proved by |
+| --- | --- | --- |
+| Separated | One company’s data never reaches another without an approved interface | One company’s role is refused by another’s storage |
+| Confidential | Customer data stays private and in Australia | No Restricted data outside Sydney and Melbourne |
+| Controlled | Every change is reviewed, and only the pipeline makes it | Weekly drift checks |
+| Accountable | Every action traces to a person, pipeline or agent | Logs complete and locked |
+| Available | A lost region or provider doesn’t stop a critical operation | Recovery tests |
+| Bounded | AI agents use only approved models and tools, and can be stopped | Kill switch test, yearly and after a major change |
+| Affordable | Security cost scales with risk | Spend by environment |
+
+### 3.1 Traceability
+
+Why each attribute matters, and what it asks for. The status of each requirement is in Requirements.
+
+| Attribute | Risk or goal it answers | Requirement |
+| --- | --- | --- |
+| Separated | Customer data mixed between companies, or trouble spreading | Approved interfaces only (REQ-01), and one company can be cut off without touching the others (REQ-06) |
+| Confidential | Customer data stolen or leaked | Restricted data stays in Sydney and Melbourne (REQ-02), and only trusted identities and networks reach it (REQ-03) |
+| Controlled | Clean record with regulators | Every change has a reason, an approver and a pipeline run (REQ-09) |
+| Accountable | Clean record with regulators | Logs are complete, locked and kept for seven years (REQ-10) |
+| Available | Service outages, or a supplier failing | Workloads are back in time and critical operations stay inside their tolerance (REQ-04), with a tested exit plan for a critical workload on a material service provider (REQ-05) |
+| Bounded | A model giving wrong answers people rely on | Approved models only (REQ-07), and every agent can be stopped (REQ-08) |
+| Affordable | Lower cost to serve | No numbered one yet. Each account has a budget and alerts (STD-047) |
+
+## 4. Threats
+
+What must not happen, and the main control for each. Each solution adds the threats to its own app in its own doc.
+
+| Threat | Main control | Attribute |
+| --- | --- | --- |
+| Stolen credentials | Passkeys, no long-lived keys, read-only consoles | Confidential |
+| A change nobody approved | Only the pipeline can write | Controlled |
+| A poisoned pipeline | Deploy roles trust only the main branch, and actions are pinned by commit | Controlled |
+| One company reaching another | Separate accounts and keys, and inspected traffic (Standards 2) | Separated |
+| Data leaving the country | Region rules, Australian model profiles, copies to Melbourne only | Confidential |
+| Data leaving the group | Data perimeter, private endpoints, one way out | Confidential |
+| Lost evidence | Logs locked in accounts nobody can write to | Accountable |
+| Ransomware | Locked vaults, and a recovery account with no network path | Available |
+| An agent out of control | Tool gateway policy, approved models, kill switch | Bounded |
+| A provider failing | Recovery tiers, a second Australian region, exit plans | Available |
+
+**What these can’t stop:** a trusted identity can misuse its access, and an agent can do the wrong thing with an approved model. Region rules cover where data is created, not where an app sends it later.
+
+## 5. Domains
+
+Who trusts whom. Being inside the group earns no trust by itself: everything that crosses a trust boundary is checked, whichever side it starts from.
+
+*A security domain is an area with one owner and one set of rules. Domains show where trust starts and stops.*
+
+| Domain | What’s in it | Owner | Trusts |
+| --- | --- | --- | --- |
+| Group | Shared functions, such as security, risk and finance | Chief information security officer (CISO) for security | Its own staff, for their own jobs |
+| Platform | The shared cloud foundation: network hub, pipeline, logs and guardrails | Head of cloud | Only its pipeline, to make changes |
+| Company | One company’s people, data, keys and apps. There are three: Reef Bank, UnderCover and Health Assist | The company’s chief executive | No other company |
+| Solution | One app or set of AI agents, in its own accounts | The solution team | Its own identities, and approved platform services |
+| Outside | Customers, suppliers, AI model providers and the internet | Not the group | Nothing from here is trusted until it’s checked |
+
+A solution sits inside its company, and both run on the platform.
+
+### 5.1 Trust boundaries
+
+What has to be true before anything crosses from one domain to another.
+
+![Nobody is trusted until they’re checked at the line](images/trust-boundaries.svg)
+
+| From | To | What has to be true |
+| --- | --- | --- |
+| Staff | Any domain | Signed in with a passkey, in a group their manager approved |
+| A change | Platform or solution | Reviewed by a person, then made by the pipeline |
+| One company | Another | Through an approved interface, inspected by the firewall and logged on both sides |
+| The internet | A solution | Through the central edge, and never straight to the app |
+| A solution | The internet | Through one inspected way out |
+| An AI agent | A model or tool | Its own identity, an approved model and a registered tool |
+| A supplier’s tool | The platform | A registered connector, read-only by default |

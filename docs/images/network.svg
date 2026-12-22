@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 544" width="760" height="544" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">Every way in, out and across goes through a checked point</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8C959F"/></marker></defs>
+  <rect width="760" height="544" rx="8" fill="#FFFFFF"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#1F2328">Every way in, out and across goes through a checked point</text>
+  <rect x="24" y="152" width="712" height="264" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="24" y="56" width="168" height="56" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="240" y="56" width="200" height="56" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="488" y="56" width="248" height="56" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="24" y="464" width="336" height="56" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="400" y="464" width="336" height="56" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="40" y="208" width="216" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="40" y="256" width="104" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="152" y="256" width="104" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="148" y="232.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Reef Bank</text>
+  <text x="92" y="280.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Prod</text>
+  <text x="204" y="280.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Nonprod</text>
+  <rect x="272" y="208" width="216" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="272" y="256" width="104" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="384" y="256" width="104" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="380" y="232.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">UnderCover</text>
+  <text x="324" y="280.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Prod</text>
+  <text x="436" y="280.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Nonprod</text>
+  <rect x="504" y="208" width="216" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="504" y="256" width="104" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="616" y="256" width="104" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="612" y="232.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Health Assist</text>
+  <text x="556" y="280.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Prod</text>
+  <text x="668" y="280.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Nonprod</text>
+  <rect x="40" y="336" width="680" height="56" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <path d="M192 84H240" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M440 84H488" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M612 112V152" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M148 300V336" fill="none" stroke="#8C959F" stroke-width="1.25" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path d="M380 300V336" fill="none" stroke="#8C959F" stroke-width="1.25" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path d="M612 300V336" fill="none" stroke="#8C959F" stroke-width="1.25" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path d="M192 392V464" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M568 392V464" fill="none" stroke="#8C959F" stroke-width="1.25" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="108" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Customers</text>
+  <text x="340" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Cloudflare</text>
+  <text x="612" y="80" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Central edge, in each cloud</text>
+  <text x="380" y="360" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Network hub and firewall</text>
+  <text x="192" y="488" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">The internet</text>
+  <text x="568" y="488" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Data centres, Sydney and Melbourne</text>
+  <text x="40" y="176" font-size="13" font-weight="600" fill="#1F2328">Landing zone</text>
+  <text x="40" y="192" font-size="11.5" fill="#57606A">Each company has its own networks. Prod and nonprod never talk.</text>
+  <text x="604" y="136" font-size="11.5" text-anchor="end" fill="#57606A">private path to the app</text>
+  <text x="108" y="97" font-size="11.5" text-anchor="middle" fill="#57606A">On the internet</text>
+  <text x="340" y="97" font-size="11.5" text-anchor="middle" fill="#57606A">Filters all public traffic</text>
+  <text x="612" y="97" font-size="11.5" text-anchor="middle" fill="#57606A">Takes traffic only from Cloudflare</text>
+  <text x="380" y="377" font-size="11.5" text-anchor="middle" fill="#57606A">Inspects traffic between companies, between clouds, and to the data centres</text>
+  <text x="192" y="505" font-size="11.5" text-anchor="middle" fill="#57606A">One inspected way out for each region</text>
+  <text x="568" y="505" font-size="11.5" text-anchor="middle" fill="#57606A">Private, encrypted links</text>
+</svg>
