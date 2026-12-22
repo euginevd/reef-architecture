@@ -8,7 +8,7 @@
 
 ## We chose
 
-The risk appetite is very low for customer data reaching another company (Context 2).
+The risk appetite is very low for customer data reaching another company ([Context 2](../docs/context.md#2-drivers)).
 
 ## Why
 

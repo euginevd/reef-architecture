@@ -4,7 +4,7 @@ What every company uses: the standard tools, the approved AI models, the recover
 
 ## 1. Tools
 
-The group’s tool standards. A project uses these unless the architecture review board agrees otherwise. Decisions 2 has why each was picked. Each area is a building block, and a product fills it. So a product can be swapped without changing the design.
+The group’s tool standards. A project uses these unless the architecture review board agrees otherwise. [Decisions 2](../decisions/README.md#tools) has why each was picked. Each area is a building block, and a product fills it. So a product can be swapped without changing the design.
 
 | Area | Group’s choice |
 | --- | --- |
@@ -52,7 +52,7 @@ The platform builds the second region for the top two tiers, and each team prove
 
 ## 4. Baseline
 
-What the fictional group already runs, which is its current state. The main systems in each company are in Application 1.
+What the fictional group already runs, which is its current state. The main systems in each company are in [Application 1](application.md#1-application-portfolio).
 
 - **Data centres:** Sydney and Melbourne, active and standby. The bank’s systems of record and UnderCover’s policy system run here, and so do the Thales key modules. Health Assist has nothing here.
 - **Cloud:** the landing zone, with AWS carrying most of it.
@@ -61,7 +61,7 @@ What the fictional group already runs, which is its current state. The main syst
 
 ## 5. Reference architectures
 
-Ready-made designs that teams copy, so each one starts from something already reviewed. The platform builds them as blueprints (landing-zones, Application 2), and all of them are tested with mocks only.
+Ready-made designs that teams copy, so each one starts from something already reviewed. The platform builds them as blueprints ([landing-zones, Application 2](https://claude.ai/artifact/TwWnHKKDefmpStFa1xnZZ1)), and all of them are tested with mocks only.
 
 | Reference architecture | Use it for | Used by |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Ready-made designs that teams copy, so each one starts from something already re
 | [AI agent](../reference/ai-agent.md) | An agent with its own identity, a tool gateway, tracing and a kill switch | aml-agents, travel-claims, and health-assist once it has accounts |
 | [Web app](../reference/web-app.md) | A private app behind the central edge | None yet |
 | [Data platform](../reference/data-platform.md) | Storage and queries, with the data class applied | None yet |
-| [Approved interface](../reference/approved-interface.md) | A small answer passed between two companies | The account check, which is only designed (Application 2.1) |
+| [Approved interface](../reference/approved-interface.md) | A small answer passed between two companies | The account check, which is only designed ([Application 2.1](../reference/account-check.md)) |
 
 A team that needs something else takes its design to the review board. If a second team needs it too, it becomes a new reference architecture.
 

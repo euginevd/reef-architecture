@@ -8,7 +8,7 @@
 
 ## We chose
 
-The repo is called reef-architecture, with its rules split into principles, standards and patterns (Context 6).
+The repo is called reef-architecture, with its rules split into principles, standards and patterns ([Context 6](../AGENTS.md)).
 
 ## Why
 

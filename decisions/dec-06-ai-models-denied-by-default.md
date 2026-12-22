@@ -8,7 +8,7 @@
 
 ## We chose
 
-Every AI model is denied by default, and only approved ones are allowed, from any provider (Technology 2).
+Every AI model is denied by default, and only approved ones are allowed, from any provider ([Technology 2](../docs/technology.md#2-ai-models)).
 
 ## Why
 

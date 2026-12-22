@@ -6,4 +6,4 @@
 - **Used by:** the [account check](account-check.md), which is only designed.
 - **Blueprint:** there isn’t one yet.
 
-The rule behind it is PAT-001. The account check has the details of the first one.
+The rule behind it is [PAT-001](../patterns/pat-001-share-through-one-approved-interface.md). The account check has the details of the first one.

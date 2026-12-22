@@ -8,7 +8,7 @@
 
 *Example only. No review board has met, so this is still a draft.*
 
-This is what an architecture decision record (ADR) looks like, using the account check in Application 2.1.
+This is what an architecture decision record (ADR) looks like, using the account check in [Application 2.1](../reference/account-check.md).
 
 ## We chose
 

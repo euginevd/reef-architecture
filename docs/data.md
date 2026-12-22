@@ -24,7 +24,7 @@ Two markers narrow a class further: **tipping-off** for the bank’s suspicious 
 
 ## 3. Loss prevention
 
-Microsoft Purview labels documents and email with the same four classes. It stops Restricted ones leaving by email, Teams, SharePoint or a laptop (STD-006).
+Microsoft Purview labels documents and email with the same four classes. It stops Restricted ones leaving by email, Teams, SharePoint or a laptop ([STD-006](../standards/std-006-labelled-and-kept-in.md)).
 
 ## 4. AI data
 
@@ -32,7 +32,7 @@ Prompts, answers, agent memory, embeddings and evaluation sets are data like any
 
 *An embedding is a list of numbers that stands for a piece of text, so an agent can search by meaning.*
 
-The rules for AI data are in Standards 1: its class (STD-002), where it’s kept (STD-001), how long for (STD-007), agent memory (STD-008) and evaluation sets (STD-005).
+The rules for AI data are in [Standards 1](../README.md#standards-1): its class ([STD-002](../standards/std-002-ai-data-keeps-its-class.md)), where it’s kept ([STD-001](../standards/std-001-customer-data-stays-in-australia.md)), how long for ([STD-007](../standards/std-007-kept-for-a-set-time.md)), agent memory ([STD-008](../standards/std-008-short-agent-memory.md)) and evaluation sets ([STD-005](../standards/std-005-no-real-data-in-testing.md)).
 
 ## 5. Data owners
 

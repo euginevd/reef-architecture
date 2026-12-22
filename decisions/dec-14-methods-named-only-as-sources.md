@@ -8,7 +8,7 @@
 
 ## We chose
 
-The two methods behind these docs are named only as sources, in Context 5.2.
+The two methods behind these docs are named only as sources, in [Context 5.2](../docs/context.md#52-sources).
 
 ## Why
 

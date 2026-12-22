@@ -4,7 +4,7 @@
 
 Reef Financial Group owns a bank, a travel insurance business and a health fund, and this repo holds what’s true for all three. The group, its people, its figures and the systems it runs are all fictional. The project statuses and evidence levels are real, and say what the repos hold today.
 
-Each platform and solution has its own doc for its own detail, and the table below links to them all. A name and number such as “Assurance 3” means a file in docs/ and a section in it.
+Each platform and solution has its own doc for its own detail, and the table below links to them all. A name and number such as “[Assurance 3](assurance.md#3-regulator-deadlines)” means a file in docs/ and a section in it.
 
 ## The full picture
 
@@ -50,7 +50,7 @@ Top risks:
 - **Contagion:** a problem in one company spreads to another.
 - **Model risk:** a model, artificial intelligence (AI) included, gives wrong answers that people rely on.
 
-**Risk appetite:** very low for customer data reaching another company, with no sharing unless it’s lawful and approved. It’s low for data, security and outages, and moderate for change that’s tested and can be undone. Each company adds its own. Who accepts each level of risk is in Assurance 8.
+**Risk appetite:** very low for customer data reaching another company, with no sharing unless it’s lawful and approved. It’s low for data, security and outages, and moderate for change that’s tested and can be undone. Each company adds its own. Who accepts each level of risk is in [Assurance 8](assurance.md#8-risk-levels).
 
 ## 3. Organisation
 
@@ -76,7 +76,7 @@ The rules the group works under, and who they apply to.
 - **Data stays apart:** companies can’t share sensitive information such as health data with each other, health data never feeds pricing, and the bank’s suspicious matter data stays with its AML team, because letting a customer find out (tipping off) is an offence.
 - **Automated decisions:** since 10 December 2026, each privacy policy must say which decisions a computer makes or helps with, where they could significantly affect a person.
 
-The deadlines for telling regulators are in Assurance 3.
+The deadlines for telling regulators are in [Assurance 3](assurance.md#3-regulator-deadlines).
 
 ### 4.1 Assumptions
 
@@ -89,7 +89,7 @@ What the group is relying on. If one turns out to be wrong, its owner looks at t
 | The three companies need nearly the same controls | One landing zone no longer suits everyone, and a company may need its own | Chief information security officer (CISO) |
 | UnderCover keeps selling policies that an outside insurer underwrites | It would need its own insurance licence, and APRA’s rules would apply to it directly | UnderCover’s chief executive |
 | Health Assist’s agents will get a business case | health-assist stays a blueprint, and gets no accounts | Health Assist’s chief executive |
-| The end of 2030 stays the date the Australian Signals Directorate (ASD) advises for leaving old cryptography | The dates in Roadmap 3 move | CISO |
+| The end of 2030 stays the date the Australian Signals Directorate (ASD) advises for leaving old cryptography | The dates in [Roadmap 3](roadmap.md#3-fixed-dates) move | CISO |
 
 ## 5. Frameworks
 
@@ -98,10 +98,10 @@ The group uses a small set, each for one job.
 | Framework | What it’s for | Where it shows |
 | --- | --- | --- |
 | Enterprise architecture cycle | The order of the work, and the structure: business, data, application and technology | The files in docs/, and the landing-zones and aml-agents docs |
-| Business-led security | Security that starts from what the business needs | Security and Standards here, and the Security tab of every other doc |
-| [Banking Industry Architecture Network (BIAN)](https://www.opengroup.org/bian-and-open-group-launch-practical-guide-enterprise-architecture-banking) | Standard names for what a bank does | Business 2 |
-| APRA’s prudential standards | The rules that must be met | Section 4 and Assurance |
-| Australian Signals Directorate (ASD) guidance | The security controls themselves | The platform’s guardrails, and the ten foundations in Assurance 10 |
+| Business-led security | Security that starts from what the business needs | [Security](security.md) and [Standards](../README.md#standards) here, and the Security tab of every other doc |
+| [Banking Industry Architecture Network (BIAN)](https://www.opengroup.org/bian-and-open-group-launch-practical-guide-enterprise-architecture-banking) | Standard names for what a bank does | [Business 2](business.md#2-banking-names) |
+| APRA’s prudential standards | The rules that must be met | [Section 4](#4-constraints) and [Assurance](assurance.md) |
+| Australian Signals Directorate (ASD) guidance | The security controls themselves | The platform’s guardrails, and the ten foundations in [Assurance 10](assurance.md#10-foundations) |
 
 ### 5.1 Documents
 
@@ -109,25 +109,25 @@ The architecture documents the group keeps, and where each one is:
 
 | Document | Here |
 | --- | --- |
-| Architecture principles | Vision 1 |
-| Business goals and drivers | Context 2 |
-| Architecture vision | Vision and Roadmap 1 |
-| Architecture definition | Business, Data, Application and Technology, with the current and target state in Roadmap 1 |
-| Security architecture | Security, Standards and Assurance 7 to 11 |
-| Requirements specification | Requirements |
-| Roadmap | Roadmap |
-| Compliance assessment | Assurance 4 |
-| Organisation model | Context 3 and Roles |
-| Repository of standards and solutions | Standards, Technology 1, Portfolio and Decisions |
-| Capability map and maturity | Business 1 and 1.1 |
-| Stakeholder map and metamodel | Context 5.3 and 5.4 |
-| Building blocks and reference architectures | Technology 1 and 5 |
+| Architecture principles | [Vision 1](vision.md#1-principles) |
+| Business goals and drivers | [Context 2](#2-drivers) |
+| Architecture vision | [Vision](vision.md) and [Roadmap 1](roadmap.md#1-current-and-target) |
+| Architecture definition | [Business](business.md), [Data](data.md), [Application](application.md) and [Technology](technology.md), with the current and target state in [Roadmap 1](roadmap.md#1-current-and-target) |
+| Security architecture | [Security](security.md), [Standards](../README.md#standards) and [Assurance 7 to 11](assurance.md#7-security-checks) |
+| Requirements specification | [Requirements](requirements.md) |
+| Roadmap | [Roadmap](roadmap.md) |
+| Compliance assessment | [Assurance 4](assurance.md#4-design-reviews) |
+| Organisation model | [Context 3](#3-organisation) and [Roles](roles.md) |
+| Repository of standards and solutions | [Standards](../README.md#standards), [Technology 1](technology.md#1-tools), [Portfolio](portfolio.md) and [Decisions](../decisions/README.md) |
+| Capability map and maturity | [Business 1](business.md#1-capabilities) and [1.1](business.md#11-maturity) |
+| Stakeholder map and metamodel | [Context 5.3](#53-stakeholders) and [5.4](#54-metamodel) |
+| Building blocks and reference architectures | [Technology 1](technology.md#1-tools) and [5](technology.md#5-reference-architectures) |
 
 **Left out:** architecture contracts, statements of work, a communications plan and change requests. Docs kept by one person don’t need them, and GitHub issues and pull requests already record who agreed to what.
 
 ### 5.2 Sources
 
-The ideas in the first two rows of section 5 come from these. They’re credited here, and named nowhere else in the group’s docs.
+The ideas in the first two rows of [section 5](#5-frameworks) come from these. They’re credited here, and named nowhere else in the group’s docs.
 
 - **Enterprise architecture cycle:** [the TOGAF® Standard](https://pubs.opengroup.org/pocket-guides/togaf-pocket-guide/main/chap07.html) and its [security guide](https://pubs.opengroup.org/togaf-standard/integrating-risk-and-security/index.html), The Open Group.
 - **Business-led security:** [SABSA®](https://sabsa.org), The SABSA Institute.
@@ -142,13 +142,13 @@ Who has an interest in the design, and the part that answers their concern.
 
 | Stakeholder | Their concern | Their view |
 | --- | --- | --- |
-| Company boards and chief executives | What risk they’re accepting, and whether obligations are met | Section 2, and Assurance 3, 5 and 8 |
-| Chief risk officer and internal audit | Whether every control has a reason and proof | Requirements, and Assurance 2, 7 and 10 |
-| Chief information officer | What to build, in what order, and what it leaves behind | Business 1, Application 1 and Roadmap |
-| CISO | Whether security follows from what the business needs | Security, Standards and Assurance 7 to 11 |
-| Head of cloud | What the platform has to offer each company | Technology and Requirements, then landing-zones |
-| Solution architects | The rules, tools and patterns to start from | Vision, Standards, Technology and Portfolio 2 |
-| Coding agents | Exact rules, with no guessing | Section 5.4, [AGENTS.md](../AGENTS.md) and Standards |
+| Company boards and chief executives | What risk they’re accepting, and whether obligations are met | [Section 2](#2-drivers), and [Assurance 3](assurance.md#3-regulator-deadlines), [5](assurance.md#5-sign-off) and [8](assurance.md#8-risk-levels) |
+| Chief risk officer and internal audit | Whether every control has a reason and proof | [Requirements](requirements.md), and [Assurance 2](assurance.md#2-evidence-levels), [7](assurance.md#7-security-checks) and [10](assurance.md#10-foundations) |
+| Chief information officer | What to build, in what order, and what it leaves behind | [Business 1](business.md#1-capabilities), [Application 1](application.md#1-application-portfolio) and [Roadmap](roadmap.md) |
+| CISO | Whether security follows from what the business needs | [Security](security.md), [Standards](../README.md#standards) and [Assurance 7 to 11](assurance.md#7-security-checks) |
+| Head of cloud | What the platform has to offer each company | [Technology](technology.md) and [Requirements](requirements.md), then landing-zones |
+| Solution architects | The rules, tools and patterns to start from | [Vision](vision.md), [Standards](../README.md#standards), [Technology](technology.md) and [Portfolio 2](portfolio.md#2-adding-one) |
+| Coding agents | Exact rules, with no guessing | [Section 5.4](#54-metamodel), [AGENTS.md](../AGENTS.md) and [Standards](../README.md#standards) |
 
 ### 5.4 Metamodel
 
@@ -156,14 +156,14 @@ What the docs describe, and how each thing links to the rest. People and coding 
 
 | Thing | Links to | Kept in |
 | --- | --- | --- |
-| Goal or risk | One or more requirements | Section 2 |
-| Requirement | A control, an owner and a test | Requirements |
-| Principle | A check, and any exceptions to it | Vision 1 and 1.1 |
-| Standard or pattern | The requirement it checks, and any exceptions to it | Standards, Application 2 and Requirements 1 |
-| Capability | The company, and the application that covers it | Business 1 |
-| Value stream | The capabilities it uses, in order | Business 3 |
-| Application | An owner, its data, its recovery tier and where it runs | Application 1, and each solution’s doc |
-| Data set | A company, a class and a data owner | Data 1 and 5 |
-| Interface | The two companies, the consent and the sign-off | Application 2 |
+| Goal or risk | One or more requirements | [Section 2](#2-drivers) |
+| Requirement | A control, an owner and a test | [Requirements](requirements.md) |
+| Principle | A check, and any exceptions to it | [Vision 1](vision.md#1-principles) and [1.1](vision.md#11-checks) |
+| Standard or pattern | The requirement it checks, and any exceptions to it | [Standards](../README.md#standards), [Application 2](application.md#2-sharing-between-companies) and [Requirements 1](requirements.md#1-coverage) |
+| Capability | The company, and the application that covers it | [Business 1](business.md#1-capabilities) |
+| Value stream | The capabilities it uses, in order | [Business 3](business.md#3-value-streams) |
+| Application | An owner, its data, its recovery tier and where it runs | [Application 1](application.md#1-application-portfolio), and each solution’s doc |
+| Data set | A company, a class and a data owner | [Data 1](data.md#1-classes) and [5](data.md#5-data-owners) |
+| Interface | The two companies, the consent and the sign-off | [Application 2](application.md#2-sharing-between-companies) |
 | Decision | What it replaces, and what’s built on it | Each doc’s Decisions tab |
-| Debt | What it costs, and the change that clears it | Roadmap 4 |
+| Debt | What it costs, and the change that clears it | [Roadmap 4](roadmap.md#4-technical-debt) |

@@ -30,9 +30,9 @@ Each stage works by itself, so the group can stop there safely. The stages follo
 | Today | Everything is code only, and staff do the work by hand | Now |
 | 1. UnderCover on the platform | travel-claims runs in its own dev and test accounts, with handlers still able to do every claim by hand | A deploy into tcla-dev passes its checks, and its exit plan is written |
 | 2. Three companies apart | Health Assist has its accounts too, and each company is refused by the others’ storage in a real cloud | One company’s role is refused live, and revoking one company’s keys leaves the rest working |
-| 3. Guardrails on | Workflows run by themselves, and all 14 guardrails block wherever the cloud allows it | Each control in Requirements has a live result with a date |
+| 3. Guardrails on | Workflows run by themselves, and all 14 guardrails block wherever the cloud allows it | Each control in [Requirements](requirements.md) has a live result with a date |
 
-aml-agents goes live in its own stages, behind its own gates (aml-agents, Delivery 2). Stage 2 waits on a business case for health-assist.
+aml-agents goes live in its own stages, behind its own gates ([aml-agents, Delivery 2](https://claude.ai/artifact/Fb4zjDzhUVSXagVvRY1TP2)). Stage 2 waits on a business case for health-assist.
 
 ## 3. Fixed dates
 
@@ -58,4 +58,4 @@ Shortcuts taken on purpose, what each one costs until it’s fixed, and the chan
 | health-assist’s agents share one key | One agent’s actions can’t be told from another’s, or stopped alone | HA-03 |
 | health-assist and travel-claims release floors sit below their own bars | A release can pass at 80% when the bar is 90% | TC-17, HA-16 |
 
-The IDs are entries in each doc’s Changes tab. The health check in Assurance 6 looks at this list too.
+The IDs are entries in each doc’s Changes tab. The health check in [Assurance 6](assurance.md#6-health-check) looks at this list too.

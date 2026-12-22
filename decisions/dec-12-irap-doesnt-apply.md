@@ -12,4 +12,4 @@ The Infosec Registered Assessors Program (IRAP) doesn’t apply. The government 
 
 ## Why
 
-No company holds government data (Assurance 11).
+No company holds government data ([Assurance 11](../docs/assurance.md#11-irap)).

@@ -4,7 +4,7 @@ For coding agents working in this repo, and the people who work with them. It ho
 
 ## Rules for agents
 
-1. **Never merge.** Open a pull request. A person merges it, and that merge is the signature (STD-025).
+1. **Never merge.** Open a pull request. A person merges it, and that merge is the signature ([STD-025](standards/std-025-coding-agents-never-merge.md)).
 2. **Never invent a fact.** If something isn’t known, leave it blank and list it in the pull request. A blank in systems/ is fine. A guess isn’t.
 3. **Keep the mark.** Anything marked *proposed* keeps that mark until Eugine agrees to it.
 4. **Write it once.** Each fact has one home. Link to it from anywhere else.
@@ -31,10 +31,10 @@ For coding agents working in this repo, and the people who work with them. It ho
 
 arch-desk reads every file in principles/, standards/ and patterns/, so keep anything that isn’t a rule out of those three. That includes a README.
 
-- **Names with numbers:** “Vision 1” means section 1 of docs/vision.md, and so on. Always make it a link. “Standards 6” is a row in the README.
-- **Requirements** aren’t rules by themselves. Each one is checked through the rules listed in Requirements 1.
+- **Names with numbers:** “[Vision 1](docs/vision.md#1-principles)” means section 1 of docs/vision.md, and so on. Always make it a link. “[Standards 6](README.md#standards-6)” is a row in the README.
+- **Requirements** aren’t rules by themselves. Each one is checked through the rules listed in [Requirements 1](docs/requirements.md#1-coverage).
 - **Tools:** the choices already have records in the landing-zones repo, so link to those and don’t copy them.
-- **How things connect:** Context 5.4 says what links to what. Keep those links whole.
+- **How things connect:** [Context 5.4](docs/context.md#54-metamodel) says what links to what. Keep those links whole.
 
 ## Rule files
 
@@ -104,7 +104,7 @@ Each decision is one file, named by its number and a few plain words, such as `d
 - **Good until:** A new decision replaces it
 ```
 
-Then it says what was chosen, and why. The status is draft, accepted, replaced or ended. An accepted record is never edited: a new decision replaces it. An agent can write a draft, and can’t sign one. Decisions 4 has the rest.
+Then it says what was chosen, and why. The status is draft, accepted, replaced or ended. An accepted record is never edited: a new decision replaces it. An agent can write a draft, and can’t sign one. [Decisions 4](decisions/README.md#the-five-lines) has the rest.
 
 ## Reference designs and docs
 

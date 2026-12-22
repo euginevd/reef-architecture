@@ -29,7 +29,7 @@ The same map as a heat map, showing how well each capability works today and whe
 | Hospital claims | Health Assist | Basic | Steady | health-assist prepares the evidence, and people decide |
 | Provider management | Health Assist | Steady | Steady | Nothing planned |
 | Cloud platform and AI platform | Group | Basic | Strong | landing-zones |
-| Security | Group | Steady | Strong | The path to 3 in Assurance 10 |
+| Security | Group | Steady | Strong | The path to 3 in [Assurance 10](assurance.md#10-foundations) |
 | Software delivery | Group | Steady | Strong | The landing-zones workflows, once they’re on |
 | Data platform and IT operations | Group | Steady | Steady | Nothing planned |
 | Finance, risk, legal, people, procurement and audit | Group | Steady | Steady | Nothing planned |

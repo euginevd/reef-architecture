@@ -6,7 +6,7 @@ type: standard
 strength: must
 ---
 
-An agent uses only the models on the approved list, with Restricted data processed in Australia (Technology 2).
+An agent uses only the models on the approved list, with Restricted data processed in Australia ([Technology 2](../docs/technology.md#2-ai-models)).
 
 Why: each one on the list has been checked for location and risk.  
 Passes: the agent uses Claude, processed in Sydney.  

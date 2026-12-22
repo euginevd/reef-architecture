@@ -16,9 +16,9 @@ Every platform and solution in the group, with its own doc and repo. This repo s
 
 ## 2. Adding one
 
-1. Name the capability it serves (Business 1) and the company that owns it. A new solution doesn’t need a new company.
+1. Name the capability it serves ([Business 1](business.md#1-capabilities)) and the company that owns it. A new solution doesn’t need a new company.
 2. Check it against the principles, the standards and the ten requirements.
-3. Take it through the approvals in Context 3.
+3. Take it through the approvals in [Context 3](context.md#3-organisation).
 4. If it lands on the platform, start from the platform’s team template.
 5. Write its own doc with the same tabs, holding only its own detail and pointing to the group docs for the rest. Then add it to the register.
 

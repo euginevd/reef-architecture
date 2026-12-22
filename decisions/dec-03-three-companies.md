@@ -8,7 +8,7 @@
 
 ## We chose
 
-The companies’ names, sizes and roles stand as written in Context 1. UnderCover sells policies that an outside insurer underwrites. Health Assist is a full company and tenant, code hcla, on the same footing as the other two.
+The companies’ names, sizes and roles stand as written in [Context 1](../docs/context.md#1-group). UnderCover sells policies that an outside insurer underwrites. Health Assist is a full company and tenant, code hcla, on the same footing as the other two.
 
 ## Why
 

@@ -4,7 +4,7 @@ How the group wants its technology built, whichever company or project it’s fo
 
 ## 1. Principles
 
-Every design follows these. They answer the goals and risks in Context 2. All eight are must rules, owned by the architecture review board. Their IDs run from PRI-001 to PRI-008, in this order (*proposed*).
+Every design follows these. They answer the goals and risks in [Context 2](context.md#2-drivers). All eight are must rules, owned by the architecture review board. Their IDs run from [PRI-001](../principles/pri-001-secure-by-default.md) to [PRI-008](../principles/pri-008-design-for-failure.md), in this order (*proposed*).
 
 | Principle | What it says |
 | --- | --- |
@@ -29,15 +29,15 @@ Each principle’s file says when it passes, with one example that passes and on
 
 ## 2. AI policy
 
-Every agent meets ten rules before the model risk committee approves it. They’re based on Australia’s AI Ethics Principles, and each one is written out in Standards 6:
+Every agent meets ten rules before the model risk committee approves it. They’re based on Australia’s AI Ethics Principles, and each one is written out in [Standards 6](../README.md#standards-6):
 
-1. **Owned** (STD-026)
-2. **Registered** (STD-027)
-3. **People decide** (STD-028)
-4. **Approved models only** (STD-029)
-5. **Least data** (STD-030)
-6. **Tested before release** (STD-031)
-7. **Fair** (STD-032)
-8. **Traceable** (STD-033)
-9. **Own identity** (STD-034)
-10. **Stoppable** (STD-035)
+1. **Owned** ([STD-026](../standards/std-026-owned.md))
+2. **Registered** ([STD-027](../standards/std-027-registered.md))
+3. **People decide** ([STD-028](../standards/std-028-people-decide.md))
+4. **Approved models only** ([STD-029](../standards/std-029-approved-models-only.md))
+5. **Least data** ([STD-030](../standards/std-030-least-data.md))
+6. **Tested before release** ([STD-031](../standards/std-031-tested-before-release.md))
+7. **Fair** ([STD-032](../standards/std-032-fair.md))
+8. **Traceable** ([STD-033](../standards/std-033-traceable.md))
+9. **Own identity** ([STD-034](../standards/std-034-own-identity.md))
+10. **Stoppable** ([STD-035](../standards/std-035-stoppable.md))

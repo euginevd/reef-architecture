@@ -13,7 +13,7 @@ Share through one approved interface. When one company needs something from anot
 3. It returns the smallest answer that works, such as yes or no.
 4. The interface has an owner and a yearly review.
 
-A copied database or direct database access doesn’t count as an interface. Some data can never be shared at all (STD-011).
+A copied database or direct database access doesn’t count as an interface. Some data can never be shared at all ([STD-011](../standards/std-011-never-shared.md)).
 
 Why: the companies are separate, so each share needs a reason and someone who answers for it.  
 Passes: UnderCover asks a yes or no question through the hub, with the customer’s consent.  
