@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">The data’s class decides who gets in and where it stays</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8C959F"/></marker></defs>
+  <rect width="760" height="240" rx="8" fill="#FFFFFF"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#1F2328">The data’s class decides who gets in and where it stays</text>
+  <rect x="224" y="56" width="336" height="160" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="240" y="80" font-size="13" font-weight="600" fill="#1F2328">The app’s own accounts</text>
+  <text x="240" y="96" font-size="11.5" fill="#57606A">Sydney and Melbourne for customer data</text>
+  <rect x="24" y="116" width="160" height="72" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="240" y="116" width="144" height="72" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <rect x="416" y="116" width="128" height="72" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <rect x="600" y="116" width="136" height="72" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <path d="M184 152H240" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M384 152H416" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M544 152H600" fill="none" stroke="#8C959F" stroke-width="1.25" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="104" y="141" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Company data</text>
+  <text x="104" y="157" font-size="11.5" text-anchor="middle" fill="#57606A">Its owner and class</text>
+  <text x="104" y="173" font-size="11.5" text-anchor="middle" fill="#57606A">are named first</text>
+  <text x="312" y="141" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Storage</text>
+  <text x="312" y="157" font-size="11.5" text-anchor="middle" fill="#57606A">Carries the class,</text>
+  <text x="312" y="173" font-size="11.5" text-anchor="middle" fill="#57606A">with its own keys</text>
+  <text x="480" y="141" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Queries</text>
+  <text x="480" y="157" font-size="11.5" text-anchor="middle" fill="#57606A">Logged, for</text>
+  <text x="480" y="173" font-size="11.5" text-anchor="middle" fill="#57606A">Restricted data</text>
+  <text x="668" y="141" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Named roles</text>
+  <text x="668" y="157" font-size="11.5" text-anchor="middle" fill="#57606A">People and apps</text>
+  <text x="668" y="173" font-size="11.5" text-anchor="middle" fill="#57606A">that need it</text>
+</svg>
