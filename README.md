@@ -9,8 +9,9 @@ The enterprise architecture of a made-up Australian financial group: its princip
 [![Checks](https://img.shields.io/badge/checks-on%20every%20pull%20request-1F6FD6)](.github/workflows/checks.yml)
 [![Rules](https://img.shields.io/badge/rules-plain%20markdown-1F6FD6)](docs/standards.md)
 [![Group](https://img.shields.io/badge/the%20group-made%20up-57606A)](#who-reef-is)
+[![Licence](https://img.shields.io/badge/licence-MIT-555)](LICENSE)
 
-[Who Reef is](#who-reef-is) · [Who reads what](#who-reads-what) · [Status](#status) · [Standards](docs/standards.md) · [Context](docs/context.md)
+[Who Reef is](#who-reef-is) · [Who reads what](#who-reads-what) · [Status](#status) · [Standards](docs/standards.md) · [Context](docs/context.md) · [Licence](LICENSE)
 
 </div>
 
