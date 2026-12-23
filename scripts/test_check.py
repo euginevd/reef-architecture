@@ -26,6 +26,7 @@ BROKEN = {
     "ids-file-name": ("ids", "file name should be std-003-bins-are-emptied.md"),
     "requirements": ("requirements", "REQ-10 names STD-099, which doesn't exist"),
     "requirements-none": ("requirements", "REQ-10 has no rule"),
+    "requirements-need": ("requirements", "the need 'Bounded' has no requirement"),
     "systems": ("systems", "top lines must be"),
     "decisions": ("decisions", "must start with"),
     "links": ("links", "std-009-gone.md is broken"),

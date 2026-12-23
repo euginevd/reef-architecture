@@ -19,7 +19,7 @@ For coding agents working in this repo, and the people who work with them. It ho
 | --- | --- | --- |
 | [README.md](README.md) | What this is, and how to use it | No |
 | [principles/](principles) | One file per principle | Yes, as rules |
-| [standards/](standards) | One file each, security included. The README lists them by section | Yes, as rules |
+| [standards/](standards) | One file each, security included. [docs/standards.md](docs/standards.md) lists them by section | Yes, as rules |
 | [patterns/](patterns) | One file per approved way to do it | Yes, as rules |
 | [reference/](reference) | Reference designs to copy from | No |
 | [systems/](systems) | One file per system Reef runs | Yes, for portfolio plans |
@@ -31,7 +31,7 @@ For coding agents working in this repo, and the people who work with them. It ho
 
 arch-desk reads every file in principles/, standards/ and patterns/, so keep anything that isn’t a rule out of those three. That includes a README.
 
-- **Names with numbers:** “[Vision 1](docs/vision.md#1-principles)” means section 1 of docs/vision.md, and so on. Always make it a link. “[Standards 6](README.md#standards-6)” is a row in the README.
+- **Names with numbers:** “[Vision 1](docs/vision.md#1-principles)” means section 1 of docs/vision.md, and so on. Always make it a link. “[Standards 6](docs/standards.md#standards-6)” is a row in docs/standards.md.
 - **Requirements** aren’t rules by themselves. Each one is checked through the rules listed in [Requirements 1](docs/requirements.md#1-coverage).
 - **Tools:** the choices already have records in the landing-zones repo, so link to those and don’t copy them.
 - **How things connect:** [Context 5.4](docs/context.md#54-metamodel) says what links to what. Keep those links whole.
@@ -137,7 +137,7 @@ python3 scripts/test_check.py   # the checks themselves, on good and broken samp
 | kind | The type matches the folder, and the strength is must or should |
 | owner | It’s one of the three roles that own rules |
 | ids | Each one is unique, matches its file name, and was never used by a file that’s gone |
-| requirements | All ten have at least one rule, and each rule named there exists |
+| requirements | All 11 have at least one rule, each rule named there exists, and every need in Security 3.1 leads to one |
 | systems | Every line in the format is there. A blank is allowed, and gets listed |
 | decisions | Each record starts with the five lines |
 | links | Every link to another file works, and so does the section it points to |

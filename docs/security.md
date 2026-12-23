@@ -2,14 +2,14 @@
 
 What security has to deliver for every company, what must not happen, and who trusts whom. It starts from what the business needs protected, and traces each need down to a control and its proof.
 
-The rules every project follows are in [Standards](../README.md#standards), and the proof is in [Assurance](assurance.md). How one cloud enforces a rule is in the [landing-zones standards](https://github.com/euginevd/landing-zones/tree/main/docs/standards). What one app adds on top is in its own doc’s Security tab.
+The rules every project follows are in [Standards](standards.md), and the proof is in [Assurance](assurance.md). How one cloud enforces a rule is in the [landing-zones standards](https://github.com/euginevd/landing-zones/tree/main/docs/standards). What one app adds on top is in its own doc’s Security tab.
 
 ## 1. Position
 
 - **Customer data comes first:** the platform is shared, but customer data stays with the company that holds it. Sharing any of it takes an approved interface.
 - **Security comes from the business:** every control traces back to a risk or goal in [Context 2](context.md#2-drivers), through a requirement.
 - **The platform carries most of it:** each project gets the shared controls from day one, and adds only what its own app needs.
-- **People stay in charge of AI:** agents use approved models and tools, and can be stopped ([Standards 6](../README.md#standards-6)).
+- **People stay in charge of AI:** agents use approved models and tools, and can be stopped ([Standards 6](standards.md#standards-6)).
 - **Someone owns it:** the CISO runs security for the group, and each company’s board stays answerable for its own.
 
 ## 2. Layers
@@ -22,7 +22,7 @@ Security works down in six layers, from the business to the proof. The method be
 | --- | --- | --- |
 | Business | What does the business need to protect? | [Context 1 to 4](context.md#1-group) |
 | Needs | What must security deliver, and what must not happen? | [Sections 3](#3-attributes) to [5](#5-domains) |
-| Rules | Which rules and guardrails apply? | [Standards](../README.md#standards), and the guardrails in landing-zones |
+| Rules | Which rules and guardrails apply? | [Standards](standards.md), and the guardrails in landing-zones |
 | Build | How is each rule built? | landing-zones |
 | Tools | Which products do it? | [Technology 1](technology.md#1-tools), and landing-zones |
 | Checks | How is it run and checked? | [Assurance](assurance.md), and the runbooks in landing-zones |
@@ -55,7 +55,7 @@ Why each attribute matters, and what it asks for. The status of each requirement
 | Accountable | Clean record with regulators | Logs are complete, locked and kept for seven years ([REQ-10](requirements.md#req-10)) |
 | Available | Service outages, or a supplier failing | Workloads are back in time and critical operations stay inside their tolerance ([REQ-04](requirements.md#req-04)), with a tested exit plan for a critical workload on a material service provider ([REQ-05](requirements.md#req-05)) |
 | Bounded | A model giving wrong answers people rely on | Approved models only ([REQ-07](requirements.md#req-07)), and every agent can be stopped ([REQ-08](requirements.md#req-08)) |
-| Affordable | Lower cost to serve | No numbered one yet. Each account has a budget and alerts ([STD-047](../standards/std-047-budget.md)) |
+| Affordable | Lower cost to serve | [REQ-11](requirements.md#req-11). Each account has a budget and alerts ([STD-047](../standards/std-047-budget.md)) |
 
 ## 4. Threats
 
@@ -66,7 +66,7 @@ What must not happen, and the main control for each. Each solution adds the thre
 | Stolen credentials | Passkeys, no long-lived keys, read-only consoles | Confidential |
 | A change nobody approved | Only the pipeline can write | Controlled |
 | A poisoned pipeline | Deploy roles trust only the main branch, and actions are pinned by commit | Controlled |
-| One company reaching another | Separate accounts and keys, and inspected traffic ([Standards 2](../README.md#standards-2)) | Separated |
+| One company reaching another | Separate accounts and keys, and inspected traffic ([Standards 2](standards.md#standards-2)) | Separated |
 | Data leaving the country | Region rules, Australian model profiles, copies to Melbourne only | Confidential |
 | Data leaving the group | Data perimeter, private endpoints, one way out | Confidential |
 | Lost evidence | Logs locked in accounts nobody can write to | Accountable |

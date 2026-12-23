@@ -21,7 +21,7 @@ OWNERS = {"Chief information security officer", "Chief risk officer", "Architect
 SYSTEM_KEYS = ["name", "code", "company", "owner", "lifecycle", "runs-on", "data-class", "recovery-tier", "yearly-cost"]
 RECORD_LINES = ["Number", "Owner", "Status", "Signed by", "Good until"]
 RECORD_STATUSES = {"Draft", "Accepted", "Replaced", "Ended"}
-REQUIREMENTS = [f"REQ-{n:02}" for n in range(1, 11)]
+REQUIREMENTS = [f"REQ-{n:02}" for n in range(1, 12)]
 SAMPLES = "scripts/samples"  # broken on purpose, so left out
 
 SECRETS = {
@@ -202,7 +202,7 @@ class Repo:
                 yield match[1].upper(), line, dict(top or []).get("name")
 
     def requirements(self):
-        """All ten requirements have at least one rule, and each rule named there exists."""
+        """All 11 requirements have at least one rule, each rule named there exists, and every need leads to one."""
         page = self.root / "docs/requirements.md"
         if not page.exists():
             self.problem("requirements", "docs/requirements.md", "is missing")
@@ -219,7 +219,24 @@ class Repo:
                 if rule_id not in exists:
                     self.problem("requirements", page, f"{requirement} names {rule_id}, which doesn't exist")
         for requirement in sorted(set(rows) - set(REQUIREMENTS)):
-            self.problem("requirements", page, f"{requirement} isn't one of the ten")
+            self.problem("requirements", page, f"{requirement} isn't one of the {len(REQUIREMENTS)}")
+        needs = self.root / "docs/security.md"
+        if not needs.exists():
+            self.problem("requirements", "docs/security.md", "is missing, so the needs can't be checked")
+            return
+        text = plain(needs.read_text(encoding="utf-8"))
+        table = re.search(r"^### [^\n]*Traceability\n(.*?)(?=^#{2,3} |\Z)", text, re.S | re.M)
+        rows = re.findall(r"^\| *([^|\n]+?) *\|.*\|(.*)\| *$", table[1] if table else "", re.M)
+        rows = [(need, cell) for need, cell in rows if need not in ("Attribute", "---")]
+        if not rows:
+            self.problem("requirements", needs, "has no needs in its Traceability table")
+        for need, cell in rows:
+            named = re.findall(r"\bREQ-\d{2}\b", cell)
+            if not named:
+                self.problem("requirements", needs, f"the need {need!r} has no requirement")
+            for requirement in named:
+                if requirement not in REQUIREMENTS:
+                    self.problem("requirements", needs, f"the need {need!r} names {requirement}, which doesn't exist")
 
     def systems_check(self):
         """Every line in the format is there. A blank is allowed, and gets listed."""

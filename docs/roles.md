@@ -26,6 +26,8 @@ The role also covers security for the AI that runs on the platform.
 | Each company | Accepts its own risk, at the level in [Assurance 8](assurance.md#8-risk-levels). Its board stays answerable for its security |
 | Internal audit | Checks all of it independently |
 
+The enterprise architect decides the target state, the order of the work and which group-wide rules go to the review board. The group pays for the role, not the projects, so project work can’t take it over (*proposed*). How much of the week stays on strategy isn’t set yet.
+
 ## 3. RACI
 
 A RACI matrix shows who does the work (R, responsible), who answers for it (A, accountable), who gives advice first (C, consulted) and who gets told (I, informed). Each row has one A, in the table or in the list under it. The split is proposed, and follows what the docs already say.

@@ -13,6 +13,8 @@ The gap analysis: where the group is today, where it’s heading, and what close
 | Application | Each solution has its own repo, and the main systems are in the data centres | Solutions run on the platform and reach those systems over private links | Steps 1 and 2 |
 | Technology | The platform is code only in all three clouds. Every change is checked and scanned, and nothing is deployed | Deployed by its own pipeline, with all 14 guardrails blocking wherever the cloud allows it | Step 3 |
 
+The enterprise architect owns the target state and the roadmap, and checks both every quarter (*proposed*).
+
 ## 2. Steps
 
 This is an order, not a set of dates. The platform already has the approved models, the split between companies, and what Reef Bank and UnderCover need from it. The numbers in brackets are entries in a Changes tab: LZ in landing-zones, TC in travel-claims and HA in health-assist.

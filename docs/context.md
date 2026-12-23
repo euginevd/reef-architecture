@@ -98,7 +98,7 @@ The group uses a small set, each for one job.
 | Framework | What it’s for | Where it shows |
 | --- | --- | --- |
 | Enterprise architecture cycle | The order of the work, and the structure: business, data, application and technology | The files in docs/, and the landing-zones and aml-agents docs |
-| Business-led security | Security that starts from what the business needs | [Security](security.md) and [Standards](../README.md#standards) here, and the Security tab of every other doc |
+| Business-led security | Security that starts from what the business needs | [Security](security.md) and [Standards](standards.md) here, and the Security tab of every other doc |
 | [Banking Industry Architecture Network (BIAN)](https://www.opengroup.org/bian-and-open-group-launch-practical-guide-enterprise-architecture-banking) | Standard names for what a bank does | [Business 2](business.md#2-banking-names) |
 | APRA’s prudential standards | The rules that must be met | [Section 4](#4-constraints) and [Assurance](assurance.md) |
 | Australian Signals Directorate (ASD) guidance | The security controls themselves | The platform’s guardrails, and the ten foundations in [Assurance 10](assurance.md#10-foundations) |
@@ -113,12 +113,12 @@ The architecture documents the group keeps, and where each one is:
 | Business goals and drivers | [Context 2](#2-drivers) |
 | Architecture vision | [Vision](vision.md) and [Roadmap 1](roadmap.md#1-current-and-target) |
 | Architecture definition | [Business](business.md), [Data](data.md), [Application](application.md) and [Technology](technology.md), with the current and target state in [Roadmap 1](roadmap.md#1-current-and-target) |
-| Security architecture | [Security](security.md), [Standards](../README.md#standards) and [Assurance 7 to 11](assurance.md#7-security-checks) |
+| Security architecture | [Security](security.md), [Standards](standards.md) and [Assurance 7 to 11](assurance.md#7-security-checks) |
 | Requirements specification | [Requirements](requirements.md) |
 | Roadmap | [Roadmap](roadmap.md) |
 | Compliance assessment | [Assurance 4](assurance.md#4-design-reviews) |
 | Organisation model | [Context 3](#3-organisation) and [Roles](roles.md) |
-| Repository of standards and solutions | [Standards](../README.md#standards), [Technology 1](technology.md#1-tools), [Portfolio](portfolio.md) and [Decisions](../decisions/README.md) |
+| Repository of standards and solutions | [Standards](standards.md), [Technology 1](technology.md#1-tools), [Portfolio](portfolio.md) and [Decisions](../decisions/README.md) |
 | Capability map and maturity | [Business 1](business.md#1-capabilities) and [1.1](business.md#11-maturity) |
 | Stakeholder map and metamodel | [Context 5.3](#53-stakeholders) and [5.4](#54-metamodel) |
 | Building blocks and reference architectures | [Technology 1](technology.md#1-tools) and [5](technology.md#5-reference-architectures) |
@@ -145,10 +145,10 @@ Who has an interest in the design, and the part that answers their concern.
 | Company boards and chief executives | What risk they’re accepting, and whether obligations are met | [Section 2](#2-drivers), and [Assurance 3](assurance.md#3-regulator-deadlines), [5](assurance.md#5-sign-off) and [8](assurance.md#8-risk-levels) |
 | Chief risk officer and internal audit | Whether every control has a reason and proof | [Requirements](requirements.md), and [Assurance 2](assurance.md#2-evidence-levels), [7](assurance.md#7-security-checks) and [10](assurance.md#10-foundations) |
 | Chief information officer | What to build, in what order, and what it leaves behind | [Business 1](business.md#1-capabilities), [Application 1](application.md#1-application-portfolio) and [Roadmap](roadmap.md) |
-| CISO | Whether security follows from what the business needs | [Security](security.md), [Standards](../README.md#standards) and [Assurance 7 to 11](assurance.md#7-security-checks) |
+| CISO | Whether security follows from what the business needs | [Security](security.md), [Standards](standards.md) and [Assurance 7 to 11](assurance.md#7-security-checks) |
 | Head of cloud | What the platform has to offer each company | [Technology](technology.md) and [Requirements](requirements.md), then landing-zones |
-| Solution architects | The rules, tools and patterns to start from | [Vision](vision.md), [Standards](../README.md#standards), [Technology](technology.md) and [Portfolio 2](portfolio.md#2-adding-one) |
-| Coding agents | Exact rules, with no guessing | [Section 5.4](#54-metamodel), [AGENTS.md](../AGENTS.md) and [Standards](../README.md#standards) |
+| Solution architects | The rules, tools and patterns to start from | [Vision](vision.md), [Standards](standards.md), [Technology](technology.md) and [Portfolio 2](portfolio.md#2-adding-one) |
+| Coding agents | Exact rules, with no guessing | [Section 5.4](#54-metamodel), [AGENTS.md](../AGENTS.md) and [Standards](standards.md) |
 
 ### 5.4 Metamodel
 
@@ -159,7 +159,7 @@ What the docs describe, and how each thing links to the rest. People and coding 
 | Goal or risk | One or more requirements | [Section 2](#2-drivers) |
 | Requirement | A control, an owner and a test | [Requirements](requirements.md) |
 | Principle | A check, and any exceptions to it | [Vision 1](vision.md#1-principles) and [1.1](vision.md#11-checks) |
-| Standard or pattern | The requirement it checks, and any exceptions to it | [Standards](../README.md#standards), [Application 2](application.md#2-sharing-between-companies) and [Requirements 1](requirements.md#1-coverage) |
+| Standard or pattern | The requirement it checks, and any exceptions to it | [Standards](standards.md), [Application 2](application.md#2-sharing-between-companies) and [Requirements 1](requirements.md#1-coverage) |
 | Capability | The company, and the application that covers it | [Business 1](business.md#1-capabilities) |
 | Value stream | The capabilities it uses, in order | [Business 3](business.md#3-value-streams) |
 | Application | An owner, its data, its recovery tier and where it runs | [Application 1](application.md#1-application-portfolio), and each solution’s doc |
