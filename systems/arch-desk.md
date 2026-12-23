@@ -2,11 +2,11 @@
 name: arch-desk
 code:
 company: Group
-owner:
+owner: Enterprise architect
 lifecycle: being built
 runs-on: Its own containers, not on the platform
 data-class: Confidential
-recovery-tier:
+recovery-tier: Standard
 yearly-cost:
 ---
 

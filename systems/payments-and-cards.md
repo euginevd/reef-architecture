@@ -2,10 +2,10 @@
 name: Payments and cards
 code:
 company: Reef Bank
-owner:
+owner: Head of payments
 lifecycle: in use
 runs-on: The group’s data centres
 data-class: Restricted
-recovery-tier:
+recovery-tier: Critical
 yearly-cost:
 ---

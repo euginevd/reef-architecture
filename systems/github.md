@@ -2,10 +2,10 @@
 name: GitHub
 code:
 company: Every company
-owner:
+owner: Head of cloud
 lifecycle: in use
 runs-on: Bought as a service
 data-class:
-recovery-tier:
+recovery-tier: Important
 yearly-cost:
 ---

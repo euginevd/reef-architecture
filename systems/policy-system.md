@@ -2,10 +2,10 @@
 name: Policy system
 code:
 company: UnderCover
-owner:
+owner: Head of policy operations
 lifecycle: in use
 runs-on: The group’s data centres
 data-class: Restricted
-recovery-tier:
+recovery-tier: Important
 yearly-cost:
 ---
