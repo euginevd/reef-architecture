@@ -42,7 +42,7 @@ The affected company’s risk team sends each one, except the agreement and offs
 The architecture review board looks at each project twice: at design, and again before it goes live. It asks five questions, the last one only at the second review:
 
 1. Does it pass the check for each principle, or have an exception that’s in date ([Vision 1.1](vision.md#11-checks))?
-2. Does it meet the ten requirements, and at what evidence level?
+2. Does it meet the 11 requirements, and at what evidence level?
 3. Does it meet the standards, with the group’s tools and approved models (Standards, [Technology 1](technology.md#1-tools) and [2](technology.md#2-ai-models))?
 4. If it has an AI agent, does it meet the AI policy ([Vision 2](vision.md#2-ai-policy))?
 5. Does the build follow every accepted decision, and none that’s been replaced ([Decisions 4](../decisions/README.md#the-five-lines))?
@@ -57,6 +57,8 @@ Every condition has an owner and a date, and is one of two kinds:
 - **Advice:** worth doing, and it doesn’t hold anything up.
 
 So the second review can say go with conditions only when all that’s left is advice.
+
+The board counts the designs changed at the first review, because each one was fixed before the build. The count goes to the chief information officer every quarter (*proposed*).
 
 ### 4.1 Example review
 

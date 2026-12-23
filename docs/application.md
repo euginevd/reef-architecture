@@ -14,7 +14,7 @@ Every main system, with who owns it, what it holds and where it is in its life. 
 | Group | [arch-desk](../systems/arch-desk.md) |
 | Every company | [Microsoft 365](../systems/microsoft-365.md), [ServiceNow](../systems/servicenow.md), [GitHub](../systems/github.md) |
 
-Every app also has a record in ServiceNow ([STD-046](../standards/std-046-on-record.md)), and so does every AI agent ([STD-027](../standards/std-027-registered.md)).
+Every app also has a record in ServiceNow ([STD-046](../standards/std-046-application-register.md)), and so does every AI agent ([STD-027](../standards/std-027-agent-inventory.md)).
 
 - **Lifecycle:** blueprint, being built, in use, being retired or retired. A retired system stays on the list, so its code is never used again.
 - **Shadow IT:** a tool or agent someone uses that isn’t on the list. It gets an owner and a record, or it’s switched off. Wiz already looks for agents nobody registered.
@@ -25,7 +25,7 @@ Every app also has a record in ServiceNow ([STD-046](../standards/std-046-on-rec
 
 ## 2. Sharing between companies
 
-There’s one way: [PAT-001](../patterns/pat-001-share-through-one-approved-interface.md), Share through one approved interface. It’s the group’s first pattern. Some data can never be shared at all ([STD-011](../standards/std-011-never-shared.md)).
+This is the group’s first pattern: [PAT-001](../patterns/pat-001-share-through-one-approved-interface.md), Share through one approved interface. It’s a must, owned by the chief information security officer (*proposed*, like its ID and examples). Some data can never be shared at all ([STD-011](../standards/std-011-prohibited-data-sharing.md)).
 
 ### 2.1 Account check
 

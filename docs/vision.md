@@ -29,15 +29,15 @@ Each principle’s file says when it passes, with one example that passes and on
 
 ## 2. AI policy
 
-Every agent meets ten rules before the model risk committee approves it. They’re based on Australia’s AI Ethics Principles, and each one is written out in [Standards 6](../README.md#standards-6):
+Every agent meets ten rules before the model risk committee approves it. They’re based on Australia’s AI Ethics Principles, and each one is written out in [Standards 6](standards.md#standards-6):
 
-1. **Owned** ([STD-026](../standards/std-026-owned.md))
-2. **Registered** ([STD-027](../standards/std-027-registered.md))
-3. **People decide** ([STD-028](../standards/std-028-people-decide.md))
+1. **Agent ownership** ([STD-026](../standards/std-026-agent-ownership.md))
+2. **Agent inventory** ([STD-027](../standards/std-027-agent-inventory.md))
+3. **Human oversight** ([STD-028](../standards/std-028-human-oversight.md))
 4. **Approved models only** ([STD-029](../standards/std-029-approved-models-only.md))
-5. **Least data** ([STD-030](../standards/std-030-least-data.md))
-6. **Tested before release** ([STD-031](../standards/std-031-tested-before-release.md))
-7. **Fair** ([STD-032](../standards/std-032-fair.md))
-8. **Traceable** ([STD-033](../standards/std-033-traceable.md))
-9. **Own identity** ([STD-034](../standards/std-034-own-identity.md))
-10. **Stoppable** ([STD-035](../standards/std-035-stoppable.md))
+5. **Data minimisation** ([STD-030](../standards/std-030-data-minimisation.md))
+6. **Agent evaluation** ([STD-031](../standards/std-031-agent-evaluation.md))
+7. **Fairness testing** ([STD-032](../standards/std-032-fairness-testing.md))
+8. **Agent traceability** ([STD-033](../standards/std-033-agent-traceability.md))
+9. **Agent identity** ([STD-034](../standards/std-034-agent-identity.md))
+10. **Agent kill switch** ([STD-035](../standards/std-035-agent-kill-switch.md))

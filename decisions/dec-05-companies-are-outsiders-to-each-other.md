@@ -8,7 +8,7 @@
 
 ## We chose
 
-Companies share the platform and treat each other as outsiders. Customer data stays in its own company unless an approved interface allows it ([Standards 2](../README.md#standards-2)).
+Companies share the platform and treat each other as outsiders. Customer data stays in its own company unless an approved interface allows it ([Standards 2](../docs/standards.md#standards-2)).
 
 ## Why
 
