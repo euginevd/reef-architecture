@@ -2,10 +2,10 @@
 name: Core banking
 code:
 company: Reef Bank
-owner:
+owner: Head of banking operations
 lifecycle: in use
 runs-on: The group’s data centres
 data-class: Restricted
-recovery-tier:
+recovery-tier: Critical
 yearly-cost:
 ---

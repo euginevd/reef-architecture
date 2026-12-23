@@ -2,10 +2,10 @@
 name: ServiceNow
 code:
 company: Every company
-owner:
+owner: Chief information officer
 lifecycle: in use
 runs-on: Bought as a service
 data-class:
-recovery-tier:
+recovery-tier: Important
 yearly-cost:
 ---

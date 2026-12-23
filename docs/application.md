@@ -4,7 +4,7 @@ The main systems in each company, and the one way they may share data.
 
 ## 1. Application portfolio
 
-Every main system, with who owns it, what it holds and where it is in its life. Each one has its own file in systems/. A blank there means nobody has settled it yet.
+Every main system, with who owns it, what it holds and where it is in its life. Each one has its own file in systems/. The owners and recovery tiers are *proposed*, except for aml-agents, travel-claims and health-assist, which their own docs set. A blank there means nobody has settled it yet.
 
 | Company | Systems |
 | --- | --- |

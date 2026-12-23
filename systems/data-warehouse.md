@@ -2,10 +2,10 @@
 name: Data warehouse
 code:
 company: Reef Bank
-owner:
+owner: Head of data
 lifecycle: in use
 runs-on: The group’s data centres
 data-class: Restricted
-recovery-tier:
+recovery-tier: Standard
 yearly-cost:
 ---
