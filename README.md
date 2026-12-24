@@ -93,6 +93,6 @@ A real group would keep a library like this private, because it lists what isn�
    python3 scripts/check.py
    ```
 
-4. **Open a pull request.** The checks run again, and the rule’s owner approves it. The enterprise architect stands in for every owner, but can’t sign an exception they own or accept a company’s risk. A coding agent can merge its own once the checks pass, which breaks a rule on purpose. The [exception](risk/exceptions.md#gex-01) for it is a draft. Eugine agreed to it for this repo until 23 December 2027, and the CISO hasn’t signed it.
+4. **Open a pull request.** The checks run again, and the rule’s owner approves it. The enterprise architect stands in for every owner, but can’t sign an exception they own or accept a company’s risk. A coding agent can merge its own once the checks pass, which breaks a rule on purpose. The [exception](risk/exceptions.md#gex-01) for it is a draft. Eugine agreed to it until 23 December 2027 ([DEC-37](decisions/dec-37-agents-merge.md)), and the CISO hasn’t signed it.
 
 [MIT licence](LICENSE)

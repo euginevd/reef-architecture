@@ -4,7 +4,7 @@ The group’s own choices, and why. Each platform and solution keeps its own in 
 
 ## Records
 
-Twenty decisions in force and one example, grouped by subject. [DEC-01](dec-01-bank-answers.md) is the example, and stays a draft.
+Twenty-three decisions in force and one example, grouped by subject. [DEC-01](dec-01-bank-answers.md) is the example, and stays a draft.
 
 | Group | Number | Decision | Status |
 | --- | --- | --- | --- |
@@ -16,6 +16,8 @@ Twenty decisions in force and one example, grouped by subject. [DEC-01](dec-01-b
 |  | [DEC-24](dec-24-iso-27001.md) | No ISO 27001 certification | Accepted |
 |  | [DEC-31](dec-31-own-soc.md) | Security watched in-house by day | Accepted |
 |  | [DEC-34](dec-34-customer-signin.md) | Customers sign in with Amazon Cognito | Accepted |
+| Risk | [DEC-35](dec-35-risk-appetite.md) | The risk appetite is agreed | Accepted |
+|  | [DEC-36](dec-36-2027-plan.md) | The 2027 plan is agreed | Accepted |
 | Integration | [DEC-01](dec-01-bank-answers.md) | The bank answers yes or no | Draft, example only |
 |  | [DEC-26](dec-26-api-gateway.md) | One API gateway for the whole group | Accepted |
 |  | [DEC-27](dec-27-core-banking.md) | Core banking replaced step by step | Accepted |
@@ -29,6 +31,7 @@ Twenty decisions in force and one example, grouped by subject. [DEC-01](dec-01-b
 |  | [DEC-19](dec-19-pipeline-only.md) | Only the pipeline makes changes | Accepted |
 |  | [DEC-25](dec-25-master-copy.md) | One master copy | Accepted |
 |  | [DEC-33](dec-33-aws-reasons.md) | AWS is the main cloud | Accepted |
+|  | [DEC-37](dec-37-agents-merge.md) | Agents can merge their own work in three repos | Accepted |
 
 An accepted record’s choice is never edited. A new decision replaces it. On 24 December 2026 some records that belonged together were joined, and each one kept its words and its number.
 

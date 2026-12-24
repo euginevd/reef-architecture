@@ -1,6 +1,6 @@
 # The 2027 plan
 
-The known gaps in the duties and the live systems, who closes each one and by when. A gap that breaks one of the group’s own rules has a draft in [the exceptions](../risk/exceptions.md#51-register), and some are only there. The dates and owners are a plan, and nobody has agreed to them.
+The known gaps in the duties and the live systems, who closes each one and by when. A gap that breaks one of the group’s own rules has a draft in [the exceptions](../risk/exceptions.md#51-register), and some are only there. Eugine agreed to the dates and owners for this demo ([DEC-36](../decisions/dec-36-2027-plan.md)). No board has approved them, and none of the work is done.
 
 **A gap here means this repo has nothing to show.** The company may have it somewhere else, so each owner looks first. **Goes first** holds what brings down a risk or an exception that’s Too high. Only a board can move those dates. By 28 February each owner says what they can’t get done, and the chief risk officer moves the rest.
 
@@ -69,7 +69,7 @@ The law asks for most of these today, so they come next.
 | 31 January 2027 | Nobody has said what holds UnderCover’s travel claims or its customer records today | Name each one, and give it a file in [systems/](../systems/README.md) | UnderCover’s head of claims operations |
 | 31 January 2027 | The group risk committee, the investment committee and the change advisory board have no members | Name each one’s chair and members, and how many have to be there. The risk committee comes first, because it approves [GEX-07](../risk/exceptions.md#gex-07), [GEX-08](../risk/exceptions.md#gex-08), [GEX-09](../risk/exceptions.md#gex-09), [GEX-11](../risk/exceptions.md#gex-11), [GEX-17](../risk/exceptions.md#gex-17) and [GEX-20](../risk/exceptions.md#gex-20) | Chief risk officer |
 | 31 January 2027 | arch-desk still holds the rules from before 24 December 2026 | Load today’s, before anyone relies on a review | Enterprise architect |
-| 31 January 2027 | Agents already merge their own work ([GEX-01](../risk/exceptions.md#gex-01)) | Sign the exception or refuse it. Eugine has agreed to it for this repo only | CISO, who approves it |
+| 31 January 2027 | Agents already merge their own work ([GEX-01](../risk/exceptions.md#gex-01)) | Sign the exception or refuse it. Eugine has agreed to it ([DEC-37](../decisions/dec-37-agents-merge.md)), and the CISO hasn’t | CISO, who approves it |
 | 28 February 2027 | [Data warehouse](../systems/data-warehouse.md), off by 30 June 2028 | Cost the [move](../designs/warehouse.md), and list every report and table | Head of data |
 | 28 February 2027 | No AI system has a model owner ([STD-026.1](../standards/std-026-agent-ownership.md)) | Name one for each in [Risk 8](../risk/ai-systems.md) | Each business owner |
 | 31 March 2027 | Nobody has said what happens to payments when the scam check is down, or how fast it has to be | Decide both, and test them with the [design](../designs/scams.md) | Head of payments |
