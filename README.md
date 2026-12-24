@@ -90,6 +90,8 @@ A rule is one short file, with an owner, a reason, an example that passes and on
 
 </details>
 
+The legal duties here are Australian. The structure and the templates work anywhere, once you swap in your own laws.
+
 <details>
 <summary><b>Templates to reuse, with worked examples</b></summary>
 
@@ -117,7 +119,7 @@ The rules become code in linked repos.
 | [travel-claims](https://github.com/euginevd/travel-claims) | Assesses travel claims, and code pays small ones | Runs locally. AWS is code only |
 | health-assist (private) | Answers members and assesses health claims | Work in progress |
 
-**The laws and the code are real. The group, its people and its figures are fictional.** No board has approved anything, every policy is a draft except [POL-001](policies/pol-001-information-security.md), which is in use with no approval date recorded, and no control is proven in a live cloud yet.
+**The laws and the code are real. The group, its people and its figures are fictional.** No board has approved anything, every policy is a draft except [POL-001](policies/pol-001-information-security.md), which is in use with no approval date recorded, and no control is proven in a live cloud yet. A real group would keep a library like this private, because it lists what isn’t protected yet.
 
 <details>
 <summary><b>What’s only designed or proposed</b></summary>
@@ -125,8 +127,6 @@ The rules become code in linked repos.
 - **Designed, not built:** the account check, the API gateway, everything in [designs](designs/README.md), and the blueprints with no code yet. Some of those pages cover systems [already in use](systems/README.md).
 - **Proposed:** [what nobody has agreed to yet](docs/proposed.md). A blank in a register means nobody has settled it.
 - **How far each control has got:** the [four evidence levels](docs/assurance.md#2-evidence-levels).
-
-A real group would keep a library like this private, because it lists what isn’t protected yet.
 
 </details>
 
