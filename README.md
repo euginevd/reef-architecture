@@ -10,7 +10,7 @@
 
 </div>
 
-Reef Financial Group owns a bank, a travel insurance business and a health fund. This repo holds the policies, risks, security architecture and standards all three work under. Governance, risk and compliance (GRC) usually sits in a separate tool. Here it sits beside the architecture, so you can follow any rule from the law behind it to the control that enforces it.
+Reef Financial Group owns a bank, a travel insurance business and a health fund. This repo holds the policies, risks, security architecture and standards all three work under. Governance, risk and compliance (GRC) usually sits in a separate tool. Here it sits beside the architecture, so you can follow a rule from the law behind it to the control that enforces it.
 
 <p align="center">
   <img src="docs/images/layers.svg" alt="Each layer sets the rules for the one below" width="100%">
@@ -48,13 +48,11 @@ Each rule is one short file with an owner, a reason, an example that passes and 
 
 ## What’s real
 
-| | |
-| --- | --- |
-| **Real** | The laws, the code in the linked repos, and the evidence levels |
-| **Fictional** | The group, its people, its figures and the systems it runs |
-| **Tested with mocks** | The platform’s controls. None has run in a live cloud yet ([evidence levels](docs/assurance.md#2-evidence-levels)) |
-| **Only designed** | The account check between two companies, and everything in [designs/](designs) |
-| **Not approved** | Eight of the nine policies are drafts, and no board has approved anything. [What’s still proposed](docs/proposed.md) lists the rest |
+- **Real:** The laws, the code in the linked repos, and the evidence levels.
+- **Fictional:** The group, its people, its figures and the systems it runs.
+- **Tested with mocks:** The platform’s controls. None has run in a live cloud yet ([evidence levels](docs/assurance.md#2-evidence-levels)).
+- **Only designed:** The account check between two companies, and everything in [designs/](designs).
+- **Not approved:** Eight of the nine policies are drafts, and no board has approved anything. [What’s still proposed](docs/proposed.md) lists the rest.
 
 A blank in a register means nobody has settled it yet.
 
