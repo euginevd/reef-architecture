@@ -19,7 +19,7 @@ How customers reach each company, and how it knows it’s them. The design is *p
 | Member app, with its website | Head of member services | Bought as a service, in Australia | Restricted, health | Important |
 | Contact centre | Chief information officer, for all three | Bought as a service, in Australia | Restricted, health | Important |
 
-Digital banking is Critical because it’s how most payments start ([OPS-01](../risk/critical-operations.md#ops-01)). The contact centre is one service with a separate area for each company, so nobody at one can see another’s calls.
+All four are blueprints, and none is built. Digital banking is Critical because it’s how most payments start ([OPS-01](../risk/critical-operations.md#ops-01)). The contact centre is one service with a separate area for each company, so nobody at one can see another’s calls.
 
 **Signing in:**
 
@@ -29,6 +29,10 @@ Digital banking is Critical because it’s how most payments start ([OPS-01](../
 - **On the phone:** the contact centre sends a prompt to the app. Without the app, the customer answers questions and can’t do the risky things on that call.
 - **Never asked:** staff never ask a customer for a password or a code, and every channel says so.
 - **No smartphone, or locked out:** the customer can go to a branch with ID, or ring. Nobody has to have an app.
+
+**The tool:** Amazon Cognito, set up separately for each company. travel-claims already uses it, in code. Buying it for the others still goes through [Approvals](../docs/approvals.md).
+
+**What they keep:** sign-in details, contact choices and activity records. Accounts, policies and claims stay in the main systems ([Data 7](../docs/data.md#7-data-by-system)).
 
 **What leans on it:**
 
@@ -51,8 +55,7 @@ No test has been run. A test should show: a password alone is refused, a new pay
 
 ## Not known yet
 
-- **Tool:** not picked. travel-claims already uses Amazon Cognito for its customers, in code. The rest goes through the [third-party lifecycle](../docs/suppliers.md).
-- Whether each of the four systems is in use, and what each one keeps.
+- Who supplies the contact centre and the member app.
 
 ## Source
 

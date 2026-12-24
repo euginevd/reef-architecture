@@ -6,7 +6,7 @@ What each rule asks for, and what answers it. A gap means nothing in the repos c
 
 | ID | From | What it asks for | What covers it | Proof today | Gap |
 | --- | --- | --- | --- | --- | --- |
-| <a id="obl-01"></a>OBL-01 | CPS 230 | Know the critical operations, and set tolerance levels for each | [POL-008](../policies/pol-008-business-continuity.md), [Risk 6](../risk/critical-operations.md#6-critical-operations) | Designed | No tolerance level is set |
+| <a id="obl-01"></a>OBL-01 | CPS 230 | Know the critical operations, and set tolerance levels for each | [POL-008](../policies/pol-008-business-continuity.md), [Risk 6](../risk/critical-operations.md#6-critical-operations) | Designed | The tolerance levels are proposed, and no board has set them |
 | <a id="obl-02"></a>OBL-02 | CPS 230 | A continuity plan, exercised every year | [POL-008](../policies/pol-008-business-continuity.md), [PRI-008](../principles/pri-008-failure.md), [REQ-04](../docs/requirements.md#req-04) | Recovery settings tested with mocks | No company has a plan yet |
 | <a id="obl-03"></a>OBL-03 | CPS 230 | Manage service providers, and send APRA the register each year | [POL-006](../policies/pol-006-service-providers.md), [STD-042](../standards/std-042-supplier-risk.md), [STD-043](../standards/std-043-exit-planning.md), [REQ-05](../docs/requirements.md#req-05), [Risk 7](../risk/service-providers.md#7-service-providers) | Tested with mocks, for the exit plan on a request | No provider assessed, and no exit plan tested |
 | <a id="obl-04"></a>OBL-04 | CPS 234 | Clear security roles, and a policy framework | [POL-001](../policies/pol-001-information-security.md) to [POL-007](../policies/pol-007-incident-response.md), [Roles](../docs/roles.md) | Designed | Eight policies are drafts |

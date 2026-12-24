@@ -86,10 +86,10 @@ Which system holds the master copy of each kind of data, and which ones only use
 | Member system | Members and their cover |  |
 | Health claims system | Claims, invoices and benefits |  |
 | health-assist |  | Members, cover and claims |
-| Digital banking |  |  |
-| UnderCover website |  |  |
-| Member app |  |  |
-| Contact centre |  |  |
+| Digital banking | Sign-in details, contact choices and activity records | Customers, accounts and payments |
+| UnderCover website | Sign-in details, contact choices and activity records | Policies |
+| Member app | Sign-in details, contact choices and activity records | Members, cover and claims |
+| Contact centre | Its own activity records | Each company’s customers, kept apart |
 | Finance system | The accounts, invoices and buying | Daily totals from each company’s main systems |
 | People system | Staff records and payroll |  |
 | arch-desk | Signed design reviews | This repo’s rules, read only |
@@ -97,4 +97,4 @@ Which system holds the master copy of each kind of data, and which ones only use
 | ServiceNow | Records of systems, agents, changes and incidents |  |
 | GitHub | Code, and the documents in these repos |  |
 
-The blanks are real gaps. Nobody has settled what the bank’s own systems share with each other, or what the customer channels keep.
+The blanks are real gaps. Nobody has settled what the bank’s own systems share with each other.
