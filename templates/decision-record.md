@@ -10,7 +10,7 @@
 
 | When to use it | Who fills it in | Who signs | Asked for by |
 | --- | --- | --- | --- |
-| A choice that’s hard to undo | Whoever makes it | Architecture review board’s chair | [Decisions 4](../decisions/README.md#the-five-lines) |
+| A choice that’s hard to undo | Whoever makes it | Architecture review board’s chair | [The five lines](../decisions/README.md#the-five-lines) |
 
 If something isn’t known yet, write “Not known yet”. arch-desk has its own version of this form, and this one uses its headings.
 

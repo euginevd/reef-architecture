@@ -1,6 +1,6 @@
 # Operations
 
-What the group knows about its own systems, and what they cost. *Proposed*, because its tools don’t fit the areas in [Technology 1](../docs/technology.md#1-tools). **Owner:** chief information officer. **Run by:** the ServiceNow team, and the platform team for cost.
+What the group knows about its own systems, and what they cost. **Owner:** chief information officer. **Run by:** the ServiceNow team, and the platform team for cost.
 
 *landing-zones is code only, so nothing here is connected to a live cloud yet.*
 

@@ -12,18 +12,25 @@ Who gets told, and by when. The clock starts when the company becomes aware of i
 | A critical operation outside its tolerance | APRA | 24 hours (CPS 230) |
 | A new or changed agreement for a critical service | APRA | 20 business days (CPS 230) |
 | A material offshoring arrangement, new or significantly changed | APRA | Before it starts (CPS 230) |
-| A cyber incident with a significant impact on banking services | Australian Cyber Security Centre | 12 hours (SOCI Act) |
-| Any other reportable cyber incident | Australian Cyber Security Centre | 72 hours (SOCI Act) |
-| A ransom payment | Australian Signals Directorate | 72 hours from the payment (Cyber Security Act) |
+| A significant breach of a prudential rule | APRA | 10 business days for the bank, or straight away if it’s about its financial position. As soon as practicable for the health fund |
+| A significant breach of the risk framework | APRA | 10 business days (CPS 220) |
+| A cyber incident with a significant impact on banking services | Australian Cyber Security Centre | 12 hours. If that’s by phone, in writing within another 84 hours (SOCI Act) |
+| Any other reportable cyber incident | Australian Cyber Security Centre | 72 hours. If that’s by phone, in writing within another 48 hours (SOCI Act) |
+| A ransom payment | Australian Signals Directorate | 72 hours from making it, or from finding out someone made it for the company (Cyber Security Act) |
 | A suspected data breach | Nobody yet. The company finds out whether it’s an eligible one | 30 days to work it out (Privacy Act) |
 | An eligible data breach | The privacy regulator and the people affected | As soon as practicable |
 | A suspicious matter, Reef Bank only | Australian Transaction Reports and Analysis Centre (AUSTRAC) | 3 business days, or 24 hours for terrorism financing |
+| Cash of A$10,000 or more, or money sent to or from overseas, Reef Bank only | AUSTRAC | 10 business days |
+| Card numbers stolen, Reef Bank only | The bank’s card acquirer and the card schemes | Straight away. Their exact times are in the bank’s agreements, which nobody has checked |
+| Anything that would move the share price, such as a serious breach | The Australian Securities Exchange (ASX), through the parent | Straight away (Listing Rule 3.1) |
+| An incident or complaint that affects UnderCover’s underwriter | The underwriter | The time in the agreement, which isn’t settled |
+| A complaint | The customer gets an answer | 30 calendar days, or 21 for hardship (RG 271). Health Assist’s own time isn’t checked |
 | A payment found to be a scam, Reef Bank only | The bank it went to, to ask for it back | 3 business hours ([Scams](../designs/scams.md)). BPAY, SWIFT and credit card payments are as soon as practicable |
 | Another bank’s request about a scam payment into a Reef Bank account | The bank that asked | 1 business hour, with the account restricted ([Scams](../designs/scams.md)) |
 | A reportable breach of a financial services licence | Australian Securities and Investments Commission (ASIC) | 30 days (Corporations Act) |
 | A change to an accountable person or the accountability map | APRA and ASIC | 30 days (FAR) |
 
-The affected company’s risk team sends each one, except the agreement and offshoring notices, which come from group risk. The bank’s AML/CTF compliance officer sends suspicious matter reports, and its head of payments owns the two for scams. A fault in the shared platform can mean a notice from more than one company.
+The affected company’s risk team sends each one, except the agreement and offshoring notices, which come from group risk. The bank’s AML/CTF compliance officer sends everything that goes to AUSTRAC. The head of payments sends the ones for scams and card numbers. The group chief executive approves anything for the ASX. A fault in the shared platform can mean a notice from more than one company.
 
 ## 7. Coming up
 

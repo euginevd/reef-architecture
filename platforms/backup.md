@@ -10,7 +10,9 @@ A clean copy of everything that matters, that nobody can delete. **Owner:** head
 | Each cloud’s own backup | Covers the cloud services Commvault doesn’t | The clouds |
 
 - **A project gets:** backups that match its recovery tier ([Technology 3](../docs/technology.md#3-recovery-tiers)), with a second copy in Melbourne.
-- **After ransomware:** critical systems come back in a clean account with no link to the old one.
+- **After ransomware:** cloud systems come back through a clean account with no link to the old one ([the steps](https://github.com/euginevd/landing-zones/blob/main/docs/runbooks/clean-recovery.md)). Systems from the data centres come back on a separate set of servers in Melbourne that’s normally switched off and shares no sign-in or network with the rest. *Those servers don’t exist yet.*
+- **How long that takes:** longer than the recovery tier, which covers losing a region and not an attack. Every copy has to be checked first. The aim is three days for a critical system, and nobody has tested it.
+- **Practised:** one critical system is restored somewhere clean every year ([Compliance 5](../compliance/testing.md#5-testing)).
 - **Rules:** [STD-041](../standards/std-041-immutable-backups.md) and [PRI-008](../principles/pri-008-failure.md).
 - **Detail:** [standards/backup](https://github.com/euginevd/landing-zones/blob/main/docs/standards/backup.md) and [standards/resilience](https://github.com/euginevd/landing-zones/blob/main/docs/standards/resilience.md) in landing-zones.
 

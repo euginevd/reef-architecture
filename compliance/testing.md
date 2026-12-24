@@ -11,6 +11,7 @@ How the group knows its controls work, and how often each one is tested over a y
 | Exceptions, sign-offs and reviews | The health check lists any that are late ([Assurance 6](../docs/assurance.md#6-health-check)) | Monthly | Enterprise architect |
 | People’s access | Managers review it | Every quarter | Managers |
 | Recovery | Dated tests | Twice a year for Critical, yearly for the rest | Each app’s team |
+| Recovery after ransomware | One critical system restored somewhere clean, from a locked copy | Yearly | Platform team, with the system’s owner |
 | AI agents | Evaluated and red-teamed | Before release | Each app’s team, then model risk |
 | Kill switch | Used for real, in test | Yearly, and after a major change | Platform team |
 | Incident response plans | A practice incident | Yearly | CISO, with each company |

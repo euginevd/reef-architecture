@@ -1,0 +1,44 @@
+# GEX-12
+
+- **Number:** GEX-12
+- **Owner:** Chief information officer
+- **Status:** Draft
+- **Signed by:** Nobody yet
+- **Good until:** 23 December 2027, if it’s signed
+- **Project:** GitHub Copilot and Claude Code
+- **Company:** Group
+
+*A draft allows nothing. It’s on the [risk and exception form](../../templates/exception-request.md).*
+
+## Standard
+
+[STD-026.2](../../standards/std-026-agent-ownership.md): every agent is risk-rated and in the inventory. [STD-042.1](../../standards/std-042-supplier-risk.md): the model risk committee assesses each AI model before anyone uses it.
+
+## Why
+
+Nobody rated them when they were brought in, and no committee has met.
+
+## Risk
+
+Code with a hole or a secret in it gets through, or private code goes where it shouldn’t. **Medium.**
+
+## In the meantime
+
+- Every change passes the same checks, whoever wrote it.
+- Nothing the repos describe is live, so they can’t reach customer data or a live cloud.
+
+## End date
+
+30 June 2027. The model risk committee rates both at its first meeting ([AIS-05](../ai-systems.md#ais-05)).
+
+## What’s left
+
+Medium, and lower if a person reviews every change ([GEX-01](../exceptions.md#gex-01)).
+
+## Comes back early if
+
+An agent gets a new tool, or can reach a live system.
+
+## Who agreed
+
+Nobody yet. The chief risk officer approves it, and the business owner accepts what’s left.

@@ -8,7 +8,7 @@ The class sets where data may live and who may see it.
 
 | Class | Examples | Who may see it | Where it may live |
 | --- | --- | --- | --- |
-| Public | Published rates, product guides | Anyone, once approved for release | Any approved region |
+| Public | Published rates, product guides | Anyone, once approved for release | Any approved region: Sydney, Melbourne or Singapore |
 | Internal | Policies, system telemetry with no customer data, the shared platform’s own designs | Staff only | Any approved region |
 | Confidential | Strategy, internal financials, other system designs, staff data | Teams that need it | Sydney and Melbourne |
 | Restricted | All customer data, claims, transactions, suspicious matter reports | Named roles, logged | Sydney and Melbourne |
@@ -20,11 +20,26 @@ Three markers narrow a class further: **tipping-off** for the bank’s suspiciou
 ## 2. Retention
 
 - **Security logs:** seven years in a locked archive. That’s the group’s own rule, chosen to match how long the bank keeps its money laundering records.
-- **Business records:** each app sets its own.
+- **Business records:** the data owner decides, from the table, and the app deletes on time.
+
+| Record | Kept for | Why |
+| --- | --- | --- |
+| Customer checks and money laundering records | 7 years after the customer leaves | AML/CTF Act |
+| Loan assessments | 7 years from the loan’s start | A customer can ask for theirs until then ([Lending](../designs/lending.md)) |
+| Scam decisions and policies | 6 years at least | [Scams](../designs/scams.md) |
+| Open banking consents | 6 years | [Open banking](../designs/sharing.md) |
+| Financial records | 7 years | Corporations Act, on [ASIC’s page](https://asic.gov.au/for-business-and-companies/companies/company-building-blocks/company-record-keeping/) |
+| Staff time and pay records | 7 years | [Fair Work Ombudsman](https://www.fairwork.gov.au/pay-and-wages/paying-wages/record-keeping) |
+| Travel policies and claims |  |  |
+| Health claims and member records |  |  |
+| Complaints |  |  |
+| Call recordings |  |  |
+
+A blank means nobody has settled it. A court case or an investigation stops the clock.
 
 ## 3. Loss prevention
 
-Microsoft Purview labels documents and email with the same four classes. It stops Restricted ones leaving by email, Teams, SharePoint or a laptop ([STD-006](../standards/std-006-data-loss.md)).
+Microsoft Purview labels documents and email with the same four classes. Once it’s switched on, it stops Restricted ones leaving by email, Teams, SharePoint or a laptop ([STD-006](../standards/std-006-data-loss.md)). It isn’t on yet ([GEX-09](../risk/exceptions.md#gex-09)).
 
 ## 4. AI data
 
@@ -36,16 +51,16 @@ The rules for AI data: its class ([STD-002.1](../standards/std-002-ai-class.md))
 
 ## 5. Data owners
 
-Each data owner decides who may see their data, how long it’s kept and whether it may be shared. The people who run the system look after it day to day, and can’t make those calls. 
+Each data owner decides who may see their data, how long it’s kept (inside [section 2](#2-retention)) and whether it may be shared. The people who run the system look after it day to day, and can’t make those calls. 
 
 | Data set | Company | Class | Data owner |
 | --- | --- | --- | --- |
 | Customers, accounts and transactions | Reef Bank | Restricted | The business head for that product |
 | Alerts and suspicious matter reports | Reef Bank | Restricted, tipping-off | AML/CTF compliance officer |
 | Customers, policies and claims | UnderCover | Restricted, with health for medical details | Head of claims operations |
-| Policy wording and claims manual | UnderCover | Internal | Data governance |
+| Policy wording and claims manual | UnderCover | Internal | Head of policy operations |
 | Members, claims and invoices | Health Assist | Restricted, health | Head of member services, with the privacy officer for any new use |
-| Security logs | Group | Restricted where they hold customer data | Chief information security officer |
+| Security logs | Group | Restricted where they hold customer data, and Confidential once it’s masked | Chief information security officer |
 | Staff records | Group | Confidential | Head of people |
 
 ## 6. Data model
@@ -74,9 +89,9 @@ Which system holds the master copy of each kind of data, and which ones only use
 
 | System | Holds the master copy of | Uses |
 | --- | --- | --- |
-| Core banking | Accounts, deposits and their transactions | Customers, by event. Payments, by API |
+| Core banking | Accounts and their transactions: deposits, and loans once they’re paid out | Customers, by event. Payments, by API |
 | Payments and cards | Payments, and card details | Balances, by API. Its own copy of customer details, kept current by event |
-| Lending | Loans | Customers and accounts, by API |
+| Lending | Loan applications, assessments and contracts | Customers and accounts, by API |
 | Customer records | Customers, identity checks and risk ratings | Risk ratings from Financial crime systems, by event |
 | Financial crime systems | Alerts, case notes and decisions | Payments, by API before they go. Transactions and customers, by event |
 | Data warehouse | Nothing. It holds copies, for reports | Overnight files from the bank’s main systems |

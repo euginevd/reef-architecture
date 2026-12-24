@@ -30,7 +30,7 @@ This is how [POL-003](../policies/pol-003-access-control.md) clauses 2 and 5 get
 
 ## What it uses
 
-- **Blueprint:** none. Both systems are bought as a service.
+- **Blueprint:** [Bought service](../blueprints/bought-service.md).
 - **Patterns:** [PAT-004](../patterns/pat-004-zero-trust.md) for sign-in, and [PAT-002](../patterns/pat-002-integration.md) for the daily totals.
 - **Standards:** [STD-010.3](../standards/std-010-interfaces.md), [STD-013.1](../standards/std-013-sign-on.md), [STD-014](../standards/std-014-read-only.md) and [STD-042](../standards/std-042-supplier-risk.md).
 

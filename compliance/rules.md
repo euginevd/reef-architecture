@@ -9,14 +9,19 @@ The laws and rules each company has to meet. They were checked online on 24 Dece
 | Cross-industry Prudential Standard (CPS) 230, operational risk, from the Australian Prudential Regulation Authority (APRA) | Yes | Through the group and its underwriter | Yes |
 | CPS 234, APRA’s information security rule | Yes | Through the group and its underwriter | Yes |
 | CPS 220, APRA’s risk management rule | Yes | Through the group | Yes |
+| CPS 190, recovery and exit planning, and CPS 900, resolution planning | Yes. CPS 900 covers significant institutions, and ones with critical functions | Through the group | CPS 190 yes. CPS 900 only if APRA says it’s significant |
+| APS 910, the bank deposit guarantee and one view of each customer | Yes | No | No |
 | Financial Accountability Regime (FAR) | Yes | No, unless it becomes material to the parent | Yes |
 | Privacy Act 1988 | Yes | Yes, medical claims are sensitive | Yes, nearly everything is sensitive |
 | Anti-money laundering and counter-terrorism financing (AML/CTF) Act | Yes | No | No |
-| Security of Critical Infrastructure (SOCI) Act 2018, for reporting cyber incidents | Yes. It covers banks with more than A$50 billion in assets | No, it doesn’t underwrite | Not checked. Insurers have their own test |
+| Security of Critical Infrastructure (SOCI) Act 2018, for reporting cyber incidents | Yes. It covers banks with more than A$50 billion in assets | No, it doesn’t underwrite | Only if it has more than A$500 million in assets, which nobody has said |
 | Cyber Security Act 2024, for reporting ransom payments | Yes | Yes, if turnover is over A$3 million | Yes |
 | Scams Prevention Framework | Yes, mostly from 1 July 2027 | No | No |
 | Consumer Data Right, sharing a customer’s data when they ask | Yes | No | No |
-| Corporations Act 2001, the financial services licence | Yes | Yes, its own licence or its underwriter’s | Not checked |
+| Corporations Act 2001, the financial services licence | Yes | Yes, its own licence or its underwriter’s | Not for health insurance, which section 765A leaves out |
+| ASIC’s Regulatory Guide 271, complaints, and the scheme a customer can go to next | Yes, then the Australian Financial Complaints Authority (AFCA) | Yes, then AFCA | Not this guide. Complaints go to the Commonwealth Ombudsman |
+| Disability Discrimination Act 1992, including apps and websites | Yes | Yes | Yes |
+| Australian Securities Exchange (ASX) Listing Rules, telling the market | Through the listed parent | Through the listed parent | Through the listed parent |
 | National Consumer Credit Protection Act 2009, lending responsibly | Yes | No | No |
 | Private Health Insurance Act 2007 | No | No | Yes |
 | Payment Card Industry Data Security Standard (PCI DSS), a card scheme rule and not a law | Yes | Customers pay on a payment company’s own page, so the card number never reaches it ([Card data](../designs/cards.md)) | The same as UnderCover |

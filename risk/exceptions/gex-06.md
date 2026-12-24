@@ -5,7 +5,7 @@
 - **Status:** Draft
 - **Signed by:** Nobody yet
 - **Good until:** 23 December 2027, if it’s signed
-- **Project:** Eight material service providers
+- **Project:** Every material service provider
 - **Company:** Every company
 
 *A draft allows nothing. It’s on the [risk and exception form](../../templates/exception-request.md).*
@@ -30,7 +30,7 @@ A supplier fails, is attacked or changes its terms, and the group finds out then
 
 ## End date
 
-23 December 2027. The chief risk officer assesses all eight, in this order: AWS, Microsoft, the bank’s core system vendor, then the rest. Each owner rehearses the exit plan for one critical workload.
+23 December 2027. The chief risk officer assesses them all, in the order [Risk 7](../service-providers.md#7-service-providers) gives. Each owner rehearses the exit plan for one critical workload.
 
 ## What’s left
 
@@ -42,4 +42,4 @@ A provider has a serious outage or breach, changes its terms or is sold.
 
 ## Who agreed
 
-Nobody yet. Platform and security approve it, and each company’s chief executive accepts what’s left.
+Nobody yet. The chief risk officer owns this rule and the fix, so the group risk committee approves it, and each company’s chief executive accepts what’s left.

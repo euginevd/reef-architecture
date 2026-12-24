@@ -18,7 +18,7 @@ Every app also has a record in ServiceNow ([STD-046.1](../standards/std-046-appl
 
 - **Lifecycle:** blueprint, being built, in use, being retired or retired. A retired system stays on the list, so its code is never used again.
 - **Cost and end of life:** each file has a yearly cost and the date its support or contract runs out. [Costs](costs.md) adds them up.
-- **Shadow IT:** a tool or agent someone uses that isn’t on the list. It gets an owner and a record, or it’s switched off. Wiz already looks for agents nobody registered.
+- **Shadow IT:** a tool or agent someone uses that isn’t on the list. It gets an owner and a record, or it’s switched off. Wiz will look for agents nobody registered, once it’s on.
 
 ### 1.1 System map
 
@@ -38,13 +38,13 @@ The connections between systems that matter at group level. Inside one company, 
 
 | ID | From | To | What moves | How | Status |
 | --- | --- | --- | --- | --- | --- |
-| <a id="int-01"></a>INT-01 | UnderCover | Reef Bank | The account check ([Application 2.1](../designs/account-check.md)) | The platform’s hub and firewall | Designed |
+| <a id="int-01"></a>INT-01 | UnderCover | Reef Bank | The account check ([Account check](../designs/account-check.md)) | The platform’s hub and firewall | Designed |
 | <a id="int-02"></a>INT-02 | aml-agents | Core banking, Customer records and Financial crime systems | Alerts, customers and transactions, read only. Drafts go back to the case | Private link, through the tool gateway | Stand-ins only |
 | <a id="int-03"></a>INT-03 | travel-claims | Policy system | Policies and cover, read only | Private link, through the tool gateway | Stand-ins only |
 | <a id="int-04"></a>INT-04 | travel-claims | The customer’s PayID | Payouts | Code only, never an agent | Simulated |
 | <a id="int-05"></a>INT-05 | Reef Bank | The Australian Transaction Reports and Analysis Centre (AUSTRAC) | Suspicious matter reports | A person lodges each one | Outside the repos |
 | <a id="int-06"></a>INT-06 | Every account on the platform | Microsoft Sentinel | Security logs | Built in from the first minute | Code only |
-| <a id="int-07"></a>INT-07 | arch-desk | This repo | Principles, standards, patterns and systems, read only | From a copy of the repo | Rules loaded on 23 December 2026 |
+| <a id="int-07"></a>INT-07 | arch-desk | This repo | Principles, standards, patterns and systems, read only | From a copy of the repo | Out of date. It loaded the rules on 23 December 2026, before the 24 December rewrite |
 | <a id="int-08"></a>INT-08 | health-assist | Member system and Health claims system | Cover and claims |  | Designed |
 | <a id="int-09"></a>INT-09 | Reef Bank, both ways | Other banks | Name checks and reversals ([Scams](../designs/scams.md)) |  | Designed |
 | <a id="int-10"></a>INT-10 | Reef Bank | Companies the Australian Competition and Consumer Commission (ACCC) has accredited | The data a customer agrees to share ([Open banking](../designs/sharing.md)) | One set of interfaces to the national standards, behind Cloudflare and the central edge | Designed |
@@ -57,3 +57,10 @@ The connections between systems that matter at group level. Inside one company, 
 | <a id="int-17"></a>INT-17 | Core banking, Lending and Customer records | The rest of the bank’s systems | What changed: an account, a loan or a customer’s details | Events | Designed |
 | <a id="int-18"></a>INT-18 | Digital banking | Core banking, Lending, Customer records and Payments and cards | What a customer sees and asks for | APIs | Designed |
 | <a id="int-19"></a>INT-19 | The bank’s main systems | Data warehouse, then the data platform | Copies for reports | Overnight file, with a count and a total | Designed |
+| <a id="int-20"></a>INT-20 | UnderCover website | Policy system | Quotes, new policies and changes | API | Designed |
+| <a id="int-21"></a>INT-21 | Member app | Member system and Health claims system | What a member sees and asks for | API | Designed |
+| <a id="int-22"></a>INT-22 | Contact centre | Each company’s customer systems, kept apart | The record for the person on the phone, and what was agreed | API | Designed |
+| <a id="int-23"></a>INT-23 | Lending | A credit bureau | A credit check, with the customer’s permission |  | Designed |
+| <a id="int-24"></a>INT-24 | Payments and cards, both ways | The payment networks and the card processor | Payments in and out |  | Not checked |
+
+A row marked “Designed” between systems that are in use says how it should work. Nobody has checked how it works today.

@@ -18,24 +18,28 @@ The same map as a heat map, showing how well each capability works today and whe
 - **Steady:** done the same way each time, with the right tools.
 - **Strong:** measured, and improved from the results.
 
-| Capability | Company | Current | Target | What moves it |
-| --- | --- | --- | --- | --- |
-| Financial crime | Reef Bank | Basic | Strong | aml-agents |
-| Deposits | Reef Bank | Steady | Strong | New core banking, one product at a time ([DEC-27](../decisions/dec-27-core-banking.md)) |
-| Lending | Reef Bank | Steady | Strong | The [lending design](../designs/lending.md), then loan accounts on new core banking |
-| Payments | Reef Bank | Steady | Strong | Scam checks and faster reversals ([Scams](../designs/scams.md)). The system itself stays for now ([DEC-30](../decisions/dec-30-own-centres.md)) |
-| Claims | UnderCover | Basic | Strong | travel-claims |
-| Policy sales, customer service and underwriter liaison | UnderCover | Steady | Steady | Nothing planned |
-| Extras claims | Health Assist | Basic | Strong | health-assist, once it has a business case |
-| Membership | Health Assist | Basic | Steady | health-assist, for questions about cover |
-| Hospital claims | Health Assist | Basic | Steady | health-assist prepares the evidence, and people decide |
-| Provider management | Health Assist | Steady | Steady | Nothing planned |
-| Cloud platform and AI platform | Group | Basic | Strong | landing-zones |
-| Security | Group | Steady | Strong | The path to 3 in [Assurance 10](assurance.md#10-foundations) |
-| Software delivery | Group | Steady | Strong | The landing-zones workflows, once they’re on |
-| Data platform | Group | Basic | Strong | The data warehouse’s move to the new platform ([DEC-28](../decisions/dec-28-data-warehouse.md)) |
-| IT operations | Group | Steady | Steady | Nothing planned |
-| Finance, risk, legal, people, procurement and audit | Group | Steady | Steady | Nothing planned |
+| Capability | Company | Systems | Current | Target | What moves it |
+| --- | --- | --- | --- | --- | --- |
+| Onboarding and identity | Reef Bank | [Customer records](../systems/customer-records.md) | Steady | Strong | One checked record that every bank system reads |
+| Deposits | Reef Bank | [Core banking](../systems/core-banking.md) | Steady | Strong | New core banking, one product at a time ([DEC-27](../decisions/dec-27-core-banking.md)) |
+| Lending | Reef Bank | [Lending](../systems/lending.md) | Steady | Strong | The [lending design](../designs/lending.md), then loan accounts on new core banking |
+| Payments and cards | Reef Bank | [Payments and cards](../systems/payments.md) | Steady | Strong | Scam checks and faster reversals ([Scams](../designs/scams.md)). The system itself stays for now ([DEC-30](../decisions/dec-30-own-centres.md)) |
+| Customer service | Reef Bank | [Digital banking](../systems/digital-banking.md), [Contact centre](../systems/contact-centre.md) | Steady | Strong | One sign-in with a second check ([Customer channels](../designs/channels.md)) |
+| Data sharing | Reef Bank | None yet | Basic | Steady | [Open banking](../designs/sharing.md) |
+| Financial crime | Reef Bank | [Financial crime systems](../systems/financial-crime.md), [aml-agents](../systems/aml-agents.md) | Basic | Strong | aml-agents, and the scams design |
+| Claims | UnderCover | [Policy system](../systems/policy-system.md), [travel-claims](../systems/travel-claims.md) | Basic | Strong | travel-claims |
+| Policy sales, customer service and underwriter liaison | UnderCover | [Policy system](../systems/policy-system.md), [UnderCover website](../systems/undercover-website.md), [Contact centre](../systems/contact-centre.md) | Steady | Steady | Nothing planned |
+| Extras claims | Health Assist | [Health claims system](../systems/health-claims.md) | Basic | Strong | health-assist, once it has a business case |
+| Hospital claims | Health Assist | [Health claims system](../systems/health-claims.md) | Basic | Steady | health-assist prepares the evidence, and people decide |
+| Membership and customer service | Health Assist | [Member system](../systems/member-system.md), [Member app](../systems/member-app.md), [Contact centre](../systems/contact-centre.md) | Basic | Steady | health-assist, for questions about cover |
+| Provider management | Health Assist | [Health claims system](../systems/health-claims.md) | Steady | Steady | Nothing planned |
+| Cloud platform and AI platform | Group | [landing-zones](../platforms/README.md) | Basic | Strong | landing-zones |
+| Integration | Group | [API gateway and events](../platforms/integration.md) | Basic | Steady | The gateway ([DEC-26](../decisions/dec-26-api-gateway.md)) |
+| Data platform | Group | [Data warehouse](../systems/data-warehouse.md) | Basic | Strong | The data warehouse’s move to the new platform ([DEC-28](../decisions/dec-28-data-warehouse.md)) |
+| Security | Group | [Monitoring](../platforms/monitoring.md), [identity](../platforms/identity.md) | Steady | Strong | The path to 3 in [Assurance 10](assurance.md#10-foundations) |
+| Software delivery | Group | [GitHub](../systems/github.md) | Steady | Strong | The landing-zones workflows, once they’re on |
+| IT operations | Group | [ServiceNow](../systems/servicenow.md) | Steady | Steady | Nothing planned |
+| Finance, risk, legal, people, procurement and audit | Group | [Finance system](../systems/finance-system.md), [People system](../systems/people-system.md) | Steady | Steady | Nothing planned |
 
 ## 2. Banking names
 
@@ -45,10 +49,10 @@ Reef Bank maps its capabilities to the standard names from the Banking Industry 
 | --- | --- |
 | Deposits | Current Account, Savings Account, Term Deposit |
 | Lending | Consumer Loan, Mortgage Loan, Corporate Loan |
-| Payments | Payment Order Initiation, Payment Settlement, Payment Confirmation |
+| Payments and cards | Payment Order Initiation, Payment Settlement, Payment Confirmation |
 | Financial crime | Fraud Evaluation, Fraud Diagnosis, Fraud Resolution. The lists checked have no domain named for money laundering, so the group keeps its own name |
 
-The first three rows are from [BIAN 14.0](https://bian.org/wp-content/uploads/2026/02/BIAN-v14.0-Release-Notes-v1.0_-Final-Version.pdf). The last is from the [BIAN 10.0 list](https://bian.org/servicelandscape-10-0-0/views/view_51974.html), because the 14.0 notes don’t mention those domains.
+Onboarding, customer service and data sharing haven’t been matched yet. The first three rows are from [BIAN 14.0](https://bian.org/wp-content/uploads/2026/02/BIAN-v14.0-Release-Notes-v1.0_-Final-Version.pdf). The last is from the [BIAN 10.0 list](https://bian.org/servicelandscape-10-0-0/views/view_51974.html), because the 14.0 notes don’t mention those domains.
 
 BIAN covers banking only, so UnderCover and Health Assist use their own plain names.
 

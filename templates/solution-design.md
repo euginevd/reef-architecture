@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | Before the first design review | Solution architect | Architecture review board’s chair | [Assurance 4](../docs/assurance.md#4-design-reviews) |
 
-If something isn’t known yet, write “Not known yet”. arch-desk has its own version of this form, and this one uses its headings.
+If something isn’t known yet, write “Not known yet”. arch-desk has its own version of this form, and this one uses its headings, with three more: “Rules it meets”, “Simpler option” and “How parts are swapped”.
 
 ## Summary
 
@@ -59,6 +59,24 @@ Answer:
 ## Cost
 
 *To build, and to run each year.*
+
+Answer:
+
+## Rules it meets
+
+*The blueprint and patterns it starts from, what it changes, and each standard, requirement and obligation it has to meet.*
+
+Answer:
+
+## Simpler option
+
+*The simplest thing that could work, and why this is better.*
+
+Answer:
+
+## How parts are swapped
+
+*Each supplier, product or AI model, and what it would take to change it.*
 
 Answer:
 

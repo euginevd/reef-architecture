@@ -43,4 +43,4 @@ Any of these repos starts deploying to a live account, or a bad change gets thro
 
 ## Who agreed
 
-Nobody yet. Platform and security approve it, and the business owner accepts what’s left.
+Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.

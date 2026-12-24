@@ -21,6 +21,8 @@ We commit to:
 4. **Split duties:** nobody can both make a payment or a change and approve it.
 5. **Outsiders:** a supplier’s access has a sponsor in the group and an end date.
 6. **Extra care:** access that can change controls or see many customers’ records is rarer, shorter and recorded.
+7. **Checked before they start:** staff and contractors have their identity, right to work and history checked. Anyone who can move money or change controls is checked again while they’re in the job.
+8. **Places too:** data centres, offices and branches let in only the people who need to be there, and record who came.
 
 Answers to: [CPS 234](../compliance/rules.md#1-rules).
 

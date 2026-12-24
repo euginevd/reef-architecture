@@ -1,6 +1,6 @@
 # Open banking
 
-How a Reef Bank customer shares their data with another company, such as a budgeting app. It’s the bank’s duty under the Consumer Data Right. All Australian banks have to take part. Nobody has agreed to the design yet, apart from what a law or a scheme asks for. Nothing here has been built, tested or approved by anyone.
+How a Reef Bank customer shares their data with another company, such as a budgeting app. It’s the bank’s duty under the Consumer Data Right. All Australian banks have to take part.
 
 ## Design
 
@@ -10,7 +10,7 @@ How a Reef Bank customer shares their data with another company, such as a budge
 | The way in | One set of interfaces to the national Consumer Data Standards, behind Cloudflare and the central edge. Both sides prove who they are with certificates |
 | Consent | The customer is sent to Reef Bank’s own app, signs in there, sees who wants what and for how long, and says yes or no. The bank never asks for a password on the other company’s site |
 | What’s shared | Customer details, accounts, up to two years of transactions and regular payments. Only the kinds the customer picked |
-| Where it comes from | Core banking and Customer records, read only. The interface has no copy of its own, and the other company never reaches a database ([STD-018.1](../standards/std-018-trusted-access.md)) |
+| Where it comes from | Core banking, Customer records, Lending, and Payments and cards, read only. The interface has no copy of its own, and the other company never reaches a database ([STD-018.1](../standards/std-018-trusted-access.md)) |
 | Dashboard | In the app: who has access, to what, since when and until when, with a button to stop it. Stopping any other way takes effect within 2 business days |
 | Joint accounts | Each holder has the dashboard, and any of them can turn sharing off. The bank can skip a notice to the others where it could put someone at risk of harm |
 | Business customers | Only people the business has nominated can share |

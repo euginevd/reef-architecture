@@ -72,6 +72,8 @@ What must not happen, and the main control for each. Each solution adds the thre
 | Data leaving the group | Data perimeter, private endpoints, one way out | Confidential |
 | Lost evidence | Logs locked in accounts nobody can write to | Accountable |
 | Ransomware ([RISK-09](../risk/risks.md#risk-09)) | Alerts watched day and night, separate networks, locked vaults, and a recovery account with no network path | Available |
+| Someone on the inside, by accident or on purpose | Checks before they start, split duties, access that ends by itself, and Restricted data logged by name ([POL-003](../policies/pol-003-access-control.md)) | Confidential |
+| Someone walks into a data centre, office or branch | Only people who need to be there get in, and visits are recorded ([POL-003](../policies/pol-003-access-control.md)). Disks are encrypted, so a stolen one is no use | Confidential |
 | An agent out of control | Tool gateway policy, approved models, kill switch | Bounded |
 | A provider failing | Recovery tiers, a second Australian region, exit plans | Available |
 

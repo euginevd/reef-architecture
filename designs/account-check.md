@@ -1,11 +1,11 @@
 # Account check
 
-With the customer’s consent, UnderCover asks Reef Bank whether their account is valid, and the bank says yes or no. It’s the first use of [PAT-001](../patterns/pat-001-interface.md). Nobody has agreed to the design yet, apart from what a law or a scheme asks for. Nothing here has been built, tested or approved by anyone.
+With the customer’s consent, UnderCover asks Reef Bank whether their account is valid, and the bank says yes or no. It’s the first use of [PAT-001](../patterns/pat-001-interface.md).
 
 ![One company asks a small question and gets a small answer](../docs/images/interface.svg)
 
 - **Use it for:** checking a customer’s bank account with another company in the group.
-- **Used by:** UnderCover, which asks, and Reef Bank, which answers.
+- **Used by:** UnderCover, which asks, and Reef Bank, which answers. The first use would be sending back a premium when a customer cancels.
 
 ## Design
 

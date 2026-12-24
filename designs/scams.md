@@ -1,6 +1,6 @@
 # Scams
 
-How Reef Bank stops a customer losing money to a scam, and what it does when one gets through. The Scams Prevention Framework covers the bank only, not UnderCover or Health Assist. Nobody has agreed to the design yet, apart from what a law or a scheme asks for. Nothing here has been built, tested or approved by anyone.
+How Reef Bank stops a customer losing money to a scam, and what it does when one gets through. The Scams Prevention Framework covers the bank only, not UnderCover or Health Assist.
 
 ![A payment is checked before it leaves, and chased when it was a scam](../docs/images/scams.svg)
 
@@ -8,7 +8,7 @@ How Reef Bank stops a customer losing money to a scam, and what it does when one
 
 | Step | What happens | Where | How fast |
 | --- | --- | --- | --- |
-| 1. Check the name | Before a transfer goes, the customer sees whether the name matches the account. If it doesn’t, they get a warning and the chance to stop | Payments and cards, which asks the other bank | Just before the transfer |
+| 1. Check the name | Before a transfer goes, the customer sees whether the name matches the account. If it doesn’t, they get a warning and the chance to stop | Payments and cards, which asks the other bank. Until the API gateway is in, it reaches the financial crime systems over a direct link inside the data centre | Just before the transfer |
 | 2. Watch | Payments get a scam check, and so do account changes such as a new phone number or sign-in | Financial crime systems | Before the money goes |
 | 3. Step in | A high-risk payment gets a warning, a hold or a limit, in proportion to the risk | Payments and cards | A first payment to someone new can be held for up to 24 hours |
 | 4. Ask | The bank contacts the customer to find out if it’s a scam | The scams team | As soon as practicable |
@@ -18,7 +18,7 @@ How Reef Bank stops a customer losing money to a scam, and what it does when one
 
 **When the money lands in a Reef Bank account:** it answers the other bank and restricts the account within 1 business hour, helps reverse the payment within 21 business days, and reports back a business day later. BPAY, SWIFT and credit card payments don’t have the 3-hour limit, only “as soon as practicable”.
 
-- **Yearly sign-off:** a senior officer of the bank certifies its scam policies in writing. *Proposed* as Reef Bank’s chief executive. Those records are kept for at least six years.
+- **Yearly sign-off:** a senior officer of the bank certifies its scam policies in writing. At Reef Bank that’s the chief executive. Those records are kept for at least six years.
 - **Customers can:** report a scam at any hour, complain to the bank, then go to the Australian Financial Complaints Authority (AFCA).
 - **Kept apart from aml-agents:** it looks at money laundering alerts, not scams. If a scam also looks like laundering, the case goes to that team as well. What the bank tells the customer never mentions a suspicious matter report ([STD-010.2](../standards/std-010-interfaces.md)).
 - **Where customers see it:** in the app, on the website, by phone and in branches ([Customer channels](channels.md)).
@@ -26,7 +26,7 @@ How Reef Bank stops a customer losing money to a scam, and what it does when one
 
 ## What it uses
 
-- **Blueprint:** none. It’s built into systems in the data centres.
+- **Blueprint:** [Data-centre system](../blueprints/data-centre-system.md).
 - **Patterns:** [PAT-002](../patterns/pat-002-integration.md) for the events, [PAT-003](../patterns/pat-003-sign-in.md) for the second check, and [PAT-011](../patterns/pat-011-safe-failure.md).
 - **Standards:** [STD-010.2](../standards/std-010-interfaces.md), [STD-028](../standards/std-028-human-oversight.md), [STD-038](../standards/std-038-immutable-logging.md) and [STD-051](../standards/std-051-apis.md).
 

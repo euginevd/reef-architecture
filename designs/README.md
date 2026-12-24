@@ -2,6 +2,8 @@
 
 A design shows how one system or service is really put together, using the rules and [blueprints](../blueprints/README.md) above it.
 
+None of these designs has been built, tested or approved. Nobody has agreed to them either, apart from what a law or a scheme asks for. Some cover systems that are in use today, and the page says so.
+
 ![A design is approved twice, then kept up to date](../docs/images/design-loop.svg)
 
 ## The eleven designs here

@@ -1,6 +1,6 @@
 # Lending
 
-How someone applies for a home loan or a personal loan with Reef Bank, and how the bank decides. Nobody has agreed to the design yet, apart from what a law or a scheme asks for. Nothing here has been built, tested or approved by anyone.
+How someone applies for a home loan or a personal loan with Reef Bank, and how the bank decides.
 
 ![A computer gathers and checks, and a person decides the loan](../docs/images/lending.svg)
 

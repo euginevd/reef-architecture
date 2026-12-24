@@ -21,7 +21,7 @@ Every doc describes the target. These four levels say how far each control has g
 3. **Tested with mocks:** has a test that runs without a cloud account.
 4. **Proven live:** tested in a real cloud.
 
-The platform’s controls are tested with mocks, the split between companies included. landing-zones has code for four of the seven [blueprints](../blueprints/README.md): base, web app, data platform and AI agent. The other three are only designed, and so are the API gateway and the event stream. The bank’s account check ([Application 2.1](../designs/account-check.md)) is only designed. Proving them live is the last step, and it needs the platform running in a real cloud.
+The platform’s controls are tested with mocks, the split between companies included. landing-zones has code for four of the nine [blueprints](../blueprints/README.md): base, web app, data platform and AI agent. The other five are only designed, and so are the API gateway and the event stream. The bank’s account check ([Account check](../designs/account-check.md)) is only designed. Proving them live is the last step, and it needs the platform running in a real cloud.
 
 ## 4. Design reviews
 
@@ -45,7 +45,7 @@ It asks five questions, the last one only at the second review:
 2. Does it meet the 11 requirements, and at what evidence level?
 3. Does it meet the standards, with the group’s tools and approved models ([Standards](standards.md), [Technology 1](technology.md#1-tools) and [2](technology.md#2-ai-models))?
 4. If it has an AI agent, does it meet the AI policy ([POL-002](../policies/pol-002-responsible-ai.md))?
-5. Does the build follow every accepted decision, and none that’s been replaced ([Decisions 4](../decisions/README.md#the-five-lines))?
+5. Does the build follow every accepted decision, and none that’s been replaced ([The five lines](../decisions/README.md#the-five-lines))?
 
 The second review starts from the [go-live checklist](../templates/go-live.md). Each review ends in go, go with conditions, or not yet. The answers go in the project’s own Assurance tab.
 
@@ -64,7 +64,7 @@ The board counts the designs changed at the first review, because each one was f
 
 *Example only. Neither review has been held, and nothing has been built.*
 
-This is the account check in [Application 2.1](../designs/account-check.md), taken through both reviews. The first five lines are the ones every record starts with ([Decisions 4](../decisions/README.md#the-five-lines)).
+This is the account check in [Account check](../designs/account-check.md), taken through both reviews. The first five lines are the ones every record starts with ([The five lines](../decisions/README.md#the-five-lines)).
 
 | Question | Review 1, at design | Review 2, before go-live |
 | --- | --- | --- |
@@ -74,7 +74,7 @@ This is the account check in [Application 2.1](../designs/account-check.md), tak
 | Signed by | Nobody yet. The review board’s chair signs it | Nobody yet. The review board’s chair signs it |
 | Good until | The design changes | The design changes |
 | Principles | Follows all ten, with nothing to record | Still follows all ten, and it’s built as drawn |
-| Requirements | Meets [REQ-01](requirements.md#req-01) with one narrow, approved interface. Evidence level: designed | All four tests in [Application 2.1](../designs/account-check.md) have dated results |
+| Requirements | Meets [REQ-01](requirements.md#req-01) with one narrow, approved interface. Evidence level: designed | All four tests in [Account check](../designs/account-check.md) have dated results |
 | Tools and models | Uses the platform’s hub and firewall, with no AI model | Nothing new was added |
 | AI policy | Doesn’t apply, because there’s no agent | Still doesn’t apply |
 | Decisions | Not asked until review 2 | The bank answers only yes or no, as [DEC-01](../decisions/dec-01-bank-answers.md) says |
@@ -98,7 +98,7 @@ Once a month, the enterprise architect goes through the group’s records and li
 
 ## 10. Foundations
 
-The Australian Signals Directorate (ASD) names ten foundations for a design that can be defended, and doesn’t rank them. This is where the group stands on 22 December 2026, going by what’s in the landing-zones repo. The target is 3 for all ten.
+The Australian Signals Directorate (ASD) names ten foundations for a design that can be defended, and doesn’t rank them. The scores are from 22 December 2026, going by what’s in the landing-zones repo. The target is 3 for all ten.
 
 | Score | Means | Evidence level ([section 2](#2-evidence-levels)) |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ Tested with mocks stays at 2, because it shows that the code is right and not th
 | 9. Comprehensive validation and assurance | 2 | Tests for every module and policy, run without a cloud account | Live checks and a recovery test, with dates |
 | 10. Continuous and actionable monitoring | 1 | Locked logs (GR-06) are tested with mocks. Alerts from AWS and Microsoft Defender don’t reach Sentinel yet | Every alert in Sentinel, and one followed through to a fix |
 
-Reaching 3 needs the platform running in a real cloud, so there’s an order but no date ([Roadmap 2](roadmap.md#2-steps)). Device checks aren’t on that roadmap yet.
+Reaching 3 needs the platform running in a real cloud, so there’s an order but no date ([Roadmap 2](roadmap.md#2-steps)).
 
 **Credit:** the names and numbers are from ASD’s [Foundations for modern defensible architecture](https://www.cyber.gov.au/business-government/secure-design/secure-by-design/modern-defensible-architecture/foundations-for-modern-defensible-architecture), used under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The scale and the scores aren’t ASD’s.
 
