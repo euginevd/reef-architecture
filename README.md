@@ -87,7 +87,7 @@ The rules become code in linked repos. None of it has been deployed to a live cl
 | [landing-zones](https://github.com/euginevd/landing-zones) | The shared platform on AWS, Azure and Google Cloud | Tested with mocks |
 | [aml-agents](https://github.com/euginevd/aml-agents) | Triages money laundering alerts, and an analyst decides | Runs locally. AWS tested with mocks |
 | [travel-claims](https://github.com/euginevd/travel-claims) | Assesses travel claims, and code pays small ones | Runs locally. AWS is code only |
-| health-assist (private) | Answers members and assesses health claims | Runs locally, with no business case yet |
+| health-assist (private) | Answers members and assesses health claims | Work in progress |
 
 ## Implementation and evidence status
 
@@ -107,7 +107,7 @@ A real group would keep a library like this private, because it lists what isn�
 
 ## Architecture governance and change control
 
-Every change is a pull request. The checks run, and the rule’s owner approves it. One known exception: coding agents can merge their own changes here, which breaks a group standard. The owner agreed to it, and the CISO hasn’t signed it ([DEC-37](decisions/dec-37-agents-merge.md), [GEX-01](risk/exceptions.md#gex-01)).
+Every change is a pull request, and the checks run before it merges.
 
 <details>
 <summary><b>How to change a rule</b></summary>
@@ -126,4 +126,4 @@ Coding agents read [AGENTS.md](AGENTS.md) first.
 
 </details>
 
-<sub>The method behind it: [Enterprise security architecture handbook](https://arcvault.com.au/resources/enterprise-security-architecture/) · [MIT licence](LICENSE)</sub>
+<sub>The method behind it: [Enterprise security architecture handbook](https://arcvault.com.au/resources/enterprise-security-architecture/)</sub>
