@@ -43,14 +43,15 @@ One vendor could turn out to supply more than one system. No provider has been a
 
 | Supplier | Why it isn’t material |
 | --- | --- |
-| CyberArk | Not settled. The emergency accounts work without it, and nobody has checked whether payments or core banking fetch passwords from it. That’s due by 31 March 2027 |
+| CyberArk | Not settled. The emergency accounts work without it, and nobody has checked whether payments or core banking fetch passwords from it. That’s due by 31 May 2027 |
 | SailPoint | If it stops, access stays as it is, and managers ask by hand |
 | Venafi, Illumio, JFrog and Apptio | Certificates, network rules and running apps carry on if they stop, and only changes wait |
 | Wiz, Qualys and Datadog | They find problems. Nothing a customer uses stops without them |
-| The payment company UnderCover and Health Assist use | Not settled. Nobody has said which one it is, or whether claims are paid through it ([Card data](../designs/cards.md)). That’s due by 31 March 2027 |
+| The payment company UnderCover and Health Assist use | Not settled. Nobody has said which one it is, or whether claims are paid through it ([Card data](../designs/cards.md)). That’s due by 31 May 2027 |
+| Phone and network carriers | Not settled. Branches, payments and the link between the data centres need one, and nobody has named any. That’s due by 31 May 2027 |
 | Finance and people system vendors | No critical operation relies on them within its tolerance |
 
-**Named by CPS 230:** its section on material service providers counts these as material unless the company can justify leaving them out. Each company’s chief executive settles the unknown ones by 31 March 2027.
+**Named by CPS 230:** its section on material service providers counts these as material unless the company can justify leaving them out. Each company’s chief executive settles the unknown ones by 31 May 2027.
 
 | Service | For | Here |
 | --- | --- | --- |

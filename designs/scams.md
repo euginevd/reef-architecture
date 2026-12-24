@@ -55,6 +55,7 @@ No test has been run. A test should show: a wrong name brings up a warning, a hi
 - How scams get reported to the Australian Competition and Consumer Commission (ACCC), because those rules aren’t made yet.
 - What happens to payments when the scam check is down: stop, wait or go through. The head of payments decides by 31 March 2027.
 - How many payments it has to check at the busiest time, and how fast. The head of payments finds out by 31 March 2027.
+- How the bank handles a payment the customer didn’t make, such as one with a stolen card or sign-in. That’s fraud and not a scam ([RISK-11](../risk/risks.md#risk-11)), and the ePayments Code covers who pays. The head of financial crime writes it down by 31 May 2027.
 - Whether Reef Bank has joined AFCA for this, which has been required since 1 September 2026.
 
 ## Sources

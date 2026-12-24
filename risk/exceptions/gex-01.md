@@ -8,7 +8,7 @@
 - **Project:** aml-agents, travel-claims and this repo
 - **Company:** Reef Bank, UnderCover and the group
 
-*A draft allows nothing. It’s on the [risk and exception form](../../templates/exception-request.md).*
+*A draft allows nothing in aml-agents and travel-claims. For this repo, see [Who agreed](#who-agreed). It’s on the [risk and exception form](../../templates/exception-request.md).*
 
 ## Standard
 
@@ -36,7 +36,11 @@ A wrong or harmful change goes in with nobody looking. **Medium** while nothing 
 
 ## Who agreed
 
-Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.
+**This repo:** Eugine, as its owner, on 24 December 2026, until 23 December 2027. That’s Eugine’s choice for this repo, and nobody has signed the exception for the group.
+
+**aml-agents and travel-claims:** nobody yet.
+
+The chief information security officer approves all three, and the business owner accepts what’s left.
 
 ## What’s left
 

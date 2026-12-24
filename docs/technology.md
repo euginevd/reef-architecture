@@ -8,7 +8,7 @@ The group’s tool standards. A project uses these unless the architecture revie
 
 | Area | Group’s choice |
 | --- | --- |
-| [Identity and access](../platforms/identity.md) | Microsoft Entra ID, SailPoint for access reviews, CyberArk for privileged access and secrets. Amazon Cognito for customers and Microsoft Intune for laptops and phones are only proposed |
+| [Identity and access](../platforms/identity.md) | Microsoft Entra ID, SailPoint for access reviews, CyberArk for privileged access and secrets. Amazon Cognito for customers ([DEC-34](../decisions/dec-34-customer-signin.md)). Microsoft Intune for laptops and phones is only proposed |
 | [Integration](../platforms/integration.md) | Amazon API Gateway for APIs, and Amazon EventBridge for events |
 | [Code and pipeline](../platforms/delivery.md) | GitHub with Advanced Security, Terraform, JFrog Artifactory, GitHub Copilot and Claude Code |
 | [Network and edge](../platforms/network.md) | Palo Alto firewalls, Cloudflare, Illumio for older servers |
@@ -18,7 +18,7 @@ The group’s tool standards. A project uses these unless the architecture revie
 
 ## 2. AI models
 
-Every AI model is denied by default, for the whole group. The platform lets these through. They passed the first check below, and **the model risk committee hasn’t rated any of them** ([GEX-12](../risk/exceptions.md#gex-12)), so none can be used for real work yet.
+Every AI model is denied by default, for the whole group. The platform lets these through. They passed the first check below, and **the model risk committee hasn’t rated any of them** ([GEX-12](../risk/exceptions.md#gex-12)), so nothing new can use them for real work. The two coding agents already do.
 
 | Cloud | Allowed, and not rated yet |
 | --- | --- |
@@ -78,10 +78,10 @@ Where each technology is in its life, so nobody starts something new on one that
 
 | Status | What it means | Which ones |
 | --- | --- | --- |
-| Adopt | Use it for anything new | Everything in section 1, apart from Intune, Cognito and the coding agents |
-| Assess | Being looked at, so nothing new should rely on it | The AI models in section 2, until they’re rated. Amazon Cognito, until [DEC-34](../decisions/dec-34-customer-signin.md) is signed. Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)). GitHub Copilot and Claude Code are in use, and not approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
+| Adopt | Use it for anything new | Everything in section 1, apart from Intune, the coding agents, and Cognito at Reef Bank |
+| Assess | Being looked at, so nothing new should rely on it | The AI models in section 2, until they’re rated. Amazon Cognito at Reef Bank, until a test shows sign-in survives losing a region ([DEC-34](../decisions/dec-34-customer-signin.md)). Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)). GitHub Copilot and Claude Code are in use, and not approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
 | Hold | Keep it running, and start nothing new on it | The platform’s own stand-ins for the model gateway and agent identity service from Amazon Web Services (AWS), until LZ-30 replaces them |
-| Retire | Move off it | The old core banking system, Payments and cards, and the data warehouse, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) and [Costs 3](costs.md#3-end-of-life-dates). BeyondTrust and HashiCorp Vault, replaced by CyberArk, which are due off by 30 June 2027 ([GEX-16](../risk/exceptions.md#gex-16)). Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
+| Retire | Move off it | The old core banking system, Payments and cards, and the data warehouse, by the dates in [Costs 3](costs.md#3-end-of-life-dates). BeyondTrust and HashiCorp Vault, replaced by CyberArk, which are due off by 30 June 2027 ([GEX-16](../risk/exceptions.md#gex-16)). Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
 
 ## 8. Cryptography
 

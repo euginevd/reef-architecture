@@ -14,7 +14,7 @@ Amazon Web Services (AWS) is the main cloud. New work goes there unless it needs
 
 - The code for aml-agents and travel-claims is written for it, and its approved Claude models are processed in Sydney and Melbourne.
 - One main cloud means fewer skills to hire and fewer designs to keep safe.
-- Its own API gateway, event service and customer sign-in come built in, so there’s nothing extra to buy or run. That’s why the group uses Amazon API Gateway and EventBridge. Amazon Cognito, for customer sign-in, is still only proposed ([DEC-34](dec-34-customer-signin.md)).
+- Its own API gateway, event service and customer sign-in come built in, so there’s nothing extra to buy or run. That’s why the group uses Amazon API Gateway and EventBridge. Amazon Cognito, for customer sign-in, has its own decision ([DEC-34](dec-34-customer-signin.md)).
 
 ## Turned down
 

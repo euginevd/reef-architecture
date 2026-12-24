@@ -4,7 +4,7 @@ For coding agents working in this repo, and the people who work with them. It’
 
 ## Rules for agents
 
-1. **Merge your own pull request once every check passes,** and never before. That’s Eugine’s choice of 24 December 2026, for this repo. [STD-022.3](standards/std-022-change-control.md) says the opposite and stays the group’s rule, so this is listed as [GEX-01](risk/exceptions.md#gex-01). An agent’s merge signs nothing.
+1. **Merge your own pull request once every check passes,** and never before. That’s Eugine’s choice of 24 December 2026, for this repo. [STD-022.3](standards/std-022-change-control.md) says the opposite and stays the group’s rule, so this is listed as [GEX-01](risk/exceptions.md#gex-01), which Eugine agreed to for this repo until 23 December 2027. An agent’s merge signs nothing.
 2. **Never invent a fact.** If something isn’t known, leave it blank and list it in the pull request. A blank in systems/, risk/ or compliance/ is fine. A guess isn’t. The one exception is yearly-cost and end-of-life in systems/: most are made up, and [Costs](docs/costs.md) says which.
 3. **Keep one list of what’s proposed.** Anything Eugine hasn’t agreed to goes on [docs/proposed.md](docs/proposed.md), and nowhere else. Take it off only when Eugine agrees.
 4. **Write it once.** Each fact has one home. Link to it from anywhere else.

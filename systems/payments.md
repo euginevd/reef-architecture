@@ -14,4 +14,4 @@ plan: replace
 
 Sends and receives the bank’s payments, and runs its cards.
 
-See also: [Scams](../designs/scams.md) and [Card data](../designs/cards.md).
+See also: [Replacing Payments and cards](../designs/payments.md), [Scams](../designs/scams.md) and [Card data](../designs/cards.md).

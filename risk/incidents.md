@@ -29,7 +29,7 @@ What to do when something goes wrong, whether it’s an attack, a data breach or
 
 ## Is it material?
 
-The CISO and the company’s risk team decide together, within four hours, and write down why. The chief risk officer settles it if they disagree. Treat it as material if any of these is true:
+The CISO, or the chief information officer for an outage, decides with the company’s risk team, within four hours, and writes down why. The chief risk officer settles it if they disagree. Treat it as material if any of these is true:
 
 - a critical operation stopped, or could have ([Risk 6](critical-operations.md#ops-01))
 - Restricted data about many customers was seen, lost or changed by someone who shouldn’t have had it, or one person could be seriously harmed

@@ -22,7 +22,7 @@ Eighteen of the group’s 22 systems are in use today. Nobody has checked them, 
 | Recovery | [PRI-008](../principles/pri-008-failure.md) | The date of the last test, and the time it took |
 | Supplier | [STD-042](../standards/std-042-supplier-risk.md) | A dated assessment, and a rehearsed exit plan if it’s critical |
 
-None has been checked. What’s already known to fail is in [the exceptions](../risk/exceptions.md#51-register).
+None has been checked. **Settings** is asked from 31 May 2027, once there are approved ones to compare with ([GEX-22](../risk/exceptions.md#gex-22)). Systems checked before then answer it by 30 June. What’s already known to fail is in [the exceptions](../risk/exceptions.md#51-register).
 
 **Left for later:** the other must rules, such as test data, how long records are kept and accessibility. Each system’s owner checks those at its yearly check.
 

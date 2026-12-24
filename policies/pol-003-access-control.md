@@ -26,6 +26,6 @@ We commit to:
 
 Answers to: [CPS 234](../compliance/rules.md#1-rules).
 
-Risks: [RISK-01](../risk/risks.md#risk-01) and [RISK-09](../risk/risks.md#risk-09)
+Risks: [RISK-01](../risk/risks.md#risk-01), [RISK-09](../risk/risks.md#risk-09) and [RISK-11](../risk/risks.md#risk-11)
 
 Standards: [STD-013](../standards/std-013-sign-on.md), [STD-014](../standards/std-014-read-only.md), [STD-015](../standards/std-015-credentials.md) and [STD-018](../standards/std-018-trusted-access.md)

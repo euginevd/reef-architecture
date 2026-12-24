@@ -22,7 +22,7 @@ One page for the group risk committee every quarter, then the group board. Each 
 
 | Ask | Answer |
 | --- | --- |
-| The three biggest risks, and whether each is getting better or worse | Customer data, financial crime and cyber attack, out of seven that are Too high. This is the first count, so there’s no trend |
+| The biggest risks, and whether each is getting better or worse | Customer data, service outages, financial crime and cyber attack. They’re the likely ones that were Too high from the start, out of seven that are Too high today. This is the first count, so there’s no trend |
 | Any critical operation that went past its tolerance | Not measured |
 | The worst incident, and what was learnt ([Incidents](incidents.md)) | None recorded |
 | Any finding by a regulator or an auditor that’s still open | None recorded |

@@ -2,8 +2,8 @@
 
 - **Number:** DEC-34
 - **Owner:** Enterprise security architect
-- **Status:** Draft
-- **Signed by:** Nobody yet
+- **Status:** Accepted
+- **Signed by:** Eugine, by choosing it on 24 December 2026. The reasons below are still proposed. A coding agent wrote this record
 - **Good until:** A new decision replaces it
 
 [DEC-33](dec-33-aws-reasons.md) picked Cognito along with the main cloud. It’s the hardest part to leave, and payments and deposits would rely on it, so it gets a decision of its own.

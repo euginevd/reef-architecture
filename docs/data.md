@@ -96,7 +96,7 @@ Which system holds the master copy of each kind of data, and which ones only use
 | Financial crime systems | Alerts, case notes and decisions | Payments, by API before they go. Transactions and customers, by event |
 | Data warehouse | Nothing. It holds copies, for reports | Overnight files from the bank’s main systems |
 | aml-agents | Its findings and draft reports | Alerts, customers and transactions, read only |
-| Policy system | Policies |  |
+| Policy system | Policies. Nobody has said what holds UnderCover’s customer records, and it’s due by 31 January 2027 |  |
 | travel-claims | Travel claims, decisions and payouts, once it’s live. Nobody has said what holds them today, and it’s due by 31 January 2027 | Policies |
 | Member system | Members and their cover |  |
 | Health claims system | Claims, invoices and benefits | Members and cover. Hospital claims, through ECLIPSE ([Hospitals and Medicare](../designs/hospitals.md)) |

@@ -31,5 +31,5 @@ Everything the group runs, who owns it and when it needs replacing.
 
 - **Plan:** keep, replace or retire. Three are being replaced: core banking, payments and the data warehouse ([Roadmap 2](../docs/roadmap.md#2-steps)).
 - **End of life:** the first day its support, contract or AI model could end. Most are made up, and [Costs 3](../docs/costs.md#3-end-of-life-dates) says which. Keeping a system still means renewing it before that day.
-- **Payments:** its support ends in 2029. The head of payments recommends what comes next by the end of 2027, and until then it stays put ([DEC-30](../decisions/dec-30-own-centres.md)).
+- **Payments:** its support ends in 2029. The head of payments recommends what comes next by 30 June 2027 ([the design](../designs/payments.md)), and until it’s replaced it stays put ([DEC-30](../decisions/dec-30-own-centres.md)).
 - **Blank:** health-assist, because it has no business case yet.
