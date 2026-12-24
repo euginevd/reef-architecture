@@ -9,6 +9,7 @@ data-class: Restricted, health
 recovery-tier: Important
 yearly-cost:
 end-of-life:
+plan: keep
 ---
 
 Agents that answer members and assess health claims. It has no business case yet.

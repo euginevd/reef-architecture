@@ -4,47 +4,41 @@ The group’s own choices, and why. Each platform and solution keeps its own in 
 
 ## Records
 
-Eugine’s choices of 21 to 24 December 2026. [DEC-01](dec-01-bank-answers.md) is an example, and stays a draft.
+Twenty decisions in force, in the same six groups as the standards. [DEC-01](dec-01-bank-answers.md) is an example, and stays a draft.
 
-| Number | Decision | Status |
-| --- | --- | --- |
-| [DEC-01](dec-01-bank-answers.md) | The bank answers yes or no | Draft, example only |
-| [DEC-02](dec-02-one-group.md) | One fictional group | Accepted |
-| [DEC-03](dec-03-three-companies.md) | Three companies | Accepted |
-| [DEC-04](dec-04-landing-zone.md) | One landing zone | Accepted |
-| [DEC-05](dec-05-outsiders.md) | Companies are outsiders to each other | Accepted |
-| [DEC-06](dec-06-ai-models.md) | AI models denied by default | Accepted |
-| [DEC-07](dec-07-group-facts.md) | Group facts live here | Accepted |
-| [DEC-08](dec-08-no-glossary.md) | No glossary | Accepted |
-| [DEC-09](dec-09-folders.md) | Repo name and folders | Accepted |
-| [DEC-10](dec-10-team-template.md) | Start from the team template | Accepted |
-| [DEC-11](dec-11-arch-desk.md) | arch-desk reviews designs | Accepted |
-| [DEC-12](dec-12-irap.md) | IRAP doesn’t apply | Accepted |
-| [DEC-13](dec-13-sharing.md) | Very low appetite for sharing customer data | Accepted |
-| [DEC-14](dec-14-methods.md) | Methods named only as sources | Accepted |
-| [DEC-15](dec-15-common-names.md) | Common architecture names | Accepted |
-| [DEC-16](dec-16-business-led.md) | Business-led security | Accepted |
-| [DEC-17](dec-17-seven-attributes.md) | Seven attributes | Accepted |
-| [DEC-18](dec-18-rules-here.md) | Rules here, builds elsewhere | Accepted |
-| [DEC-19](dec-19-pipeline-only.md) | Only the pipeline makes changes | Accepted |
-| [DEC-20](dec-20-own-keys.md) | The group holds its own keys | Accepted |
-| [DEC-21](dec-21-logs.md) | Logs kept for seven years | Accepted |
-| [DEC-22](dec-22-cryptography.md) | Old cryptography gone by 2030 | Accepted |
-| [DEC-23](dec-23-risk-levels.md) | Risk levels, not scores | Accepted |
-| [DEC-24](dec-24-iso-27001.md) | No ISO 27001 certification | Accepted |
-| [DEC-25](dec-25-master-copy.md) | One master copy | Accepted |
+| Group | Number | Decision | Status |
+| --- | --- | --- | --- |
+| Security | [DEC-05](dec-05-outsiders.md) | Companies are outsiders to each other | Accepted |
+|  | [DEC-16](dec-16-business-led.md) | Business-led security | Accepted |
+|  | [DEC-20](dec-20-own-keys.md) | The group holds its own keys | Accepted |
+|  | [DEC-21](dec-21-logs.md) | Logs kept for seven years | Accepted |
+|  | [DEC-23](dec-23-risk-levels.md) | Risk levels, not scores | Accepted |
+|  | [DEC-24](dec-24-iso-27001.md) | No ISO 27001 certification | Accepted |
+|  | [DEC-31](dec-31-own-soc.md) | Security watched in-house by day | Accepted |
+| Integration | [DEC-01](dec-01-bank-answers.md) | The bank answers yes or no | Draft, example only |
+|  | [DEC-26](dec-26-api-gateway.md) | One API gateway for the whole group | Accepted |
+|  | [DEC-27](dec-27-core-banking.md) | Core banking replaced step by step | Accepted |
+| Data | [DEC-28](dec-28-data-warehouse.md) | The data warehouse moves to the new platform | Accepted |
+| AI | [DEC-06](dec-06-ai-models.md) | AI models denied by default | Accepted |
+|  | [DEC-11](dec-11-arch-desk.md) | arch-desk reviews designs | Accepted |
+|  | [DEC-29](dec-29-first-agents.md) | AI agents start with two uses | Accepted |
+| Resilience | [DEC-30](dec-30-own-centres.md) | Core banking and payments stay put for now | Accepted |
+| Delivery | [DEC-04](dec-04-landing-zone.md) | One landing zone | Accepted |
+|  | [DEC-18](dec-18-rules-here.md) | Rules here, builds elsewhere | Accepted |
+|  | [DEC-19](dec-19-pipeline-only.md) | Only the pipeline makes changes | Accepted |
+|  | [DEC-25](dec-25-master-copy.md) | One master copy | Accepted |
+|  | [DEC-32](dec-32-aws-main.md) | AWS is the main cloud | Accepted |
 
-[DEC-16](dec-16-business-led.md) to [DEC-24](dec-24-iso-27001.md) are the choices behind the group’s security design.
+An accepted record’s choice is never edited. A new decision replaces it. On 24 December 2026 some records that belonged together were joined, and each one kept its words and its number.
 
-These parts are *proposed*: the numbers, the file names, the owners, how long each one is good for, and any reason marked that way in its record.
+**No longer in force,** and kept so nobody uses the number again:
 
-The maturity ratings, data owners, assumption owners and RACI split are proposals until each company agrees to them ([Business 1.1](../docs/business.md#11-maturity), [Data 5](../docs/data.md#5-data-owners), [Context 4.1](../docs/context.md#41-assumptions) and [Roles 3](../docs/roles.md#3-raci)).
-
-An accepted record is never edited. A new decision replaces it.
+- **Joined into another:** [DEC-10](dec-10-team-template.md) into [DEC-04](dec-04-landing-zone.md), [DEC-17](dec-17-seven-attributes.md) into [DEC-16](dec-16-business-led.md), [DEC-22](dec-22-cryptography.md) into [DEC-20](dec-20-own-keys.md), [DEC-13](dec-13-sharing.md) into [DEC-23](dec-23-risk-levels.md), [DEC-12](dec-12-irap.md) into [DEC-24](dec-24-iso-27001.md), [DEC-07](dec-07-group-facts.md) into [DEC-25](dec-25-master-copy.md), [DEC-09](dec-09-folders.md) into [DEC-25](dec-25-master-copy.md).
+- **Ended:** [DEC-02](dec-02-one-group.md), [DEC-03](dec-03-three-companies.md), [DEC-08](dec-08-no-glossary.md), [DEC-14](dec-14-methods.md), [DEC-15](dec-15-common-names.md). They were about how these docs are written, or facts about the made-up group.
 
 ## Tools
 
-What each area uses is in [Technology 1](../docs/technology.md#1-tools). Each has an architecture decision record (ADR), a short file that says what was chosen and why. The records are in the [landing-zones repo](https://github.com/euginevd/landing-zones/tree/main/docs/decisions), so they’re linked here and not copied.
+What each area uses is in [Technology 1](../docs/technology.md#1-tools). Each has an architecture decision record (ADR), a short file that says what was chosen and why. Most of the records are in the [landing-zones repo](https://github.com/euginevd/landing-zones/tree/main/docs/decisions), so they’re linked here and not copied. The three Amazon tools come from decisions above.
 
 | Decision | Why | Record |
 | --- | --- | --- |
@@ -67,6 +61,9 @@ What each area uses is in [Technology 1](../docs/technology.md#1-tools). Each ha
 | A dated plan for post-quantum cryptography | Old algorithms retire by 2030 | [0057](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0057-post-quantum.md) |
 | CyberArk for privileged access and secrets, replacing BeyondTrust and HashiCorp Vault | One vendor and one trail | [0061](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0061-pam.md), [0062](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0062-secrets.md) |
 | Cloudflare in front of all three clouds | One rule set for every public app | [0063](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0063-waf-ddos.md) |
+| Amazon API Gateway for every API | It’s built into the main cloud | [DEC-26](dec-26-api-gateway.md) |
+| Amazon EventBridge for events | It’s built into the main cloud, with nothing to run | [DEC-32](dec-32-aws-main.md) |
+| Amazon Cognito for customer sign-in | It’s built into the main cloud, and travel-claims already uses it. Staff stay on Microsoft Entra ID | [DEC-32](dec-32-aws-main.md) |
 | Microsoft Purview for data loss prevention | Built into what staff already use | [0064](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0064-dlp.md) |
 | ServiceNow for requests, changes, assets and risk | One record links an app to its owner and risks | [0065](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0065-itsm.md) |
 

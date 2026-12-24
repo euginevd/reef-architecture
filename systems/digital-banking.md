@@ -9,8 +9,9 @@ data-class: Restricted
 recovery-tier: Critical
 yearly-cost: 12000000
 end-of-life: 2030-12-31
+plan: keep
 ---
 
-The bank’s app and website.
+The bank’s app and website, where most customers bank.
 
 See also: [Customer channels](../designs/channels.md), [Scams](../designs/scams.md) and [Open banking](../designs/sharing.md).

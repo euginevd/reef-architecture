@@ -1,4 +1,4 @@
-# Exception request
+# Risk and exception
 
 - **Number:**
 - **Owner:**
@@ -11,8 +11,9 @@
 | When to use it | Who fills it in | Who signs | Asked for by |
 | --- | --- | --- | --- |
 | A design can’t meet a rule yet | Business owner | Whoever [Risk 5](../risk/exceptions.md#5-exceptions) names | [Risk 5](../risk/exceptions.md#5-exceptions) |
+| Some risk is left after the design passes | Risk owner | The person at that level | [Risk 3](../risk/strategy.md#3-levels) |
 
-If something isn’t known yet, write “Not known yet”. arch-desk has its own version of this form, and this one uses its headings.
+If something isn’t known yet, write “Not known yet”. One form for both, because each is a risk someone carries for a while. If no rule is broken, skip “Standard” and “Why”. arch-desk has its own version for exceptions, and the first six parts use its headings.
 
 ## Standard
 
@@ -28,13 +29,13 @@ Answer:
 
 ## Risk
 
-*What could happen while it isn’t met, and its level.*
+*What could happen, and its level before anything is done.*
 
 Answer:
 
 ## In the meantime
 
-*What’s really in place to lower it.*
+*What’s really in place to lower it, and whether each control is proven.*
 
 Answer:
 
@@ -47,5 +48,17 @@ Answer:
 ## Who agreed
 
 *A person, and not a team.*
+
+Answer:
+
+## What’s left
+
+*The risk that remains, its level, and why it’s that one.*
+
+Answer:
+
+## Comes back early if
+
+*The changes that reopen it.*
 
 Answer:

@@ -1,28 +1,37 @@
 # Standards
 
-The rules every company and project follows, security included. [Requirements 1](requirements.md#1-coverage) says which rules check each requirement, and [Policies 13](../policies/README.md#13-coverage) says which policy each one puts into practice. Sections 1 to 9 are the group’s nine sets of security rules. CISO is short for chief information security officer.
+The 30 standards and 12 patterns every company and project follows, security included. A standard is a rule a design has to meet. A pattern is the approved way to solve one problem, and it links to the standards it meets.
 
-A must rule holds up a design until it’s fixed or has an exception ([Risk 5](../risk/exceptions.md#5-exceptions)). A should rule can wait, with a condition and a date.
+- **Must:** holds up a design until it’s fixed or has an exception ([Risk 5](../risk/exceptions.md#5-exceptions)).
+- **Should:** can wait, with a condition and a date.
+- **Parts:** many standards have numbered parts, each with its own must or should. [STD-003.2](../standards/std-003-encrypted-everywhere.md) means part 2 of STD-003.
+- **Reviewed:** every year, and after a major incident or a change in the law. Before one changes, an impact assessment lists what depends on it ([Requirements 2](requirements.md#2-impact-assessment)).
 
-The rules are the group’s own. [What’s still proposed](proposed.md) lists the parts that keep that mark.
+Each policy lists the standards under it, and [Requirements 1](requirements.md#1-coverage) says which rules check each requirement. CISO is short for chief information security officer.
 
-| Section | Standards | Owner |
+## Standards
+
+| Group | Standards | Owner |
 | --- | --- | --- |
-| <a id="standards-1"></a>1. Data and keys | [STD-001 Customer data stays in Australia](../standards/std-001-residency.md)<br>[STD-002 AI data keeps its class](../standards/std-002-ai-class.md)<br>[STD-003 Encrypted everywhere](../standards/std-003-encrypted-everywhere.md)<br>[STD-004 Group-held encryption keys](../standards/std-004-group-keys.md)<br>[STD-005 No real data in testing](../standards/std-005-test-data.md)<br>[STD-006 Data loss prevention](../standards/std-006-data-loss.md)<br>[STD-007 Data retention](../standards/std-007-data-retention.md)<br>[STD-008 Short agent memory](../standards/std-008-agent-memory.md) | CISO |
-| <a id="standards-2"></a>2. Separation | [STD-009 Company isolation](../standards/std-009-company-isolation.md)<br>[STD-010 Approved interfaces only](../standards/std-010-interfaces.md)<br>[STD-011 Prohibited data sharing](../standards/std-011-no-sharing.md)<br>[STD-012 Restricted group access](../standards/std-012-group-access.md) | CISO |
-| <a id="standards-3"></a>3. Identity | [STD-013 Single sign-on](../standards/std-013-sign-on.md)<br>[STD-014 Read-only access](../standards/std-014-read-only.md)<br>[STD-015 No long-lived keys](../standards/std-015-credentials.md)<br>[STD-016 Least privilege](../standards/std-016-least-privilege.md)<br>[STD-017 Emergency access](../standards/std-017-emergency-access.md)<br>[STD-018 Trusted access only](../standards/std-018-trusted-access.md)<br>[STD-050 Managed devices](../standards/std-050-managed-devices.md) | CISO |
-| <a id="standards-4"></a>4. Network | [STD-019 Private by default](../standards/std-019-private.md)<br>[STD-020 Central ingress and egress](../standards/std-020-gateways.md)<br>[STD-021 Environment separation](../standards/std-021-environment-separation.md) | CISO |
-| <a id="standards-5"></a>5. Delivery | [STD-022 Change control](../standards/std-022-change-control.md)<br>[STD-023 Checked before merge](../standards/std-023-merge-checks.md)<br>[STD-024 Software supply chain](../standards/std-024-supply-chain.md)<br>[STD-025 Coding agents never merge](../standards/std-025-coding-agents.md) | CISO |
-| <a id="standards-6"></a>6. AI agents | [STD-026 Agent ownership](../standards/std-026-agent-ownership.md)<br>[STD-027 Agent inventory](../standards/std-027-agent-inventory.md)<br>[STD-028 Human oversight](../standards/std-028-human-oversight.md)<br>[STD-029 Approved models only](../standards/std-029-approved-models.md)<br>[STD-030 Data minimisation](../standards/std-030-data-minimisation.md)<br>[STD-031 Agent evaluation](../standards/std-031-agent-evaluation.md)<br>[STD-032 Fairness testing](../standards/std-032-fairness-testing.md)<br>[STD-033 Agent traceability](../standards/std-033-agent-traceability.md)<br>[STD-034 Agent identity](../standards/std-034-agent-identity.md)<br>[STD-035 Agent kill switch](../standards/std-035-kill-switch.md)<br>[STD-036 Prompt injection defence](../standards/std-036-prompt-injection.md)<br>[STD-037 Tool restriction](../standards/std-037-tool-restriction.md) | Chief risk officer for [STD-026](../standards/std-026-agent-ownership.md) to [STD-035](../standards/std-035-kill-switch.md), and CISO for the last two |
-| <a id="standards-7"></a>7. Detection and recovery | [STD-038 Immutable logging](../standards/std-038-immutable-logging.md)<br>[STD-039 Central monitoring](../standards/std-039-central-monitoring.md)<br>[STD-040 Incident response](../standards/std-040-incident-response.md)<br>[STD-041 Immutable backups](../standards/std-041-immutable-backups.md)<br>[STD-049 Vulnerability management](../standards/std-049-vulnerability-management.md) | CISO |
-| <a id="standards-8"></a>8. Suppliers | [STD-042 Third-party risk assessment](../standards/std-042-supplier-risk.md)<br>[STD-043 Exit planning](../standards/std-043-exit-planning.md)<br>[STD-044 No training on our content](../standards/std-044-no-training.md) | CISO |
-| <a id="standards-9"></a>9. Crypto readiness | [STD-045 Post-quantum in time](../standards/std-045-post-quantum.md) | CISO |
-| <a id="standards-10"></a>10. Running | [STD-046 Application register](../standards/std-046-application-register.md)<br>[STD-047 Budget](../standards/std-047-budget.md)<br>[STD-048 Speed target](../standards/std-048-speed-target.md) | Architecture review board |
+| <a id="security"></a>Security | [STD-003 Encryption and keys](../standards/std-003-encrypted-everywhere.md)<br>[STD-009 Companies and environments kept apart](../standards/std-009-company-isolation.md)<br>[STD-013 Sign-in](../standards/std-013-sign-on.md)<br>[STD-014 Privileged access](../standards/std-014-read-only.md)<br>[STD-015 No long-lived keys](../standards/std-015-credentials.md)<br>[STD-018 Trusted networks and devices](../standards/std-018-trusted-access.md)<br>[STD-019 Private by default, one way in and out](../standards/std-019-private.md)<br>[STD-038 Logging and monitoring](../standards/std-038-immutable-logging.md)<br>[STD-049 Vulnerability management](../standards/std-049-vulnerability-management.md) | CISO |
+| <a id="integration"></a>Integration | [STD-010 Sharing inside the group](../standards/std-010-interfaces.md)<br>[STD-051 Every API has an owner](../standards/std-051-apis.md) | CISO for [STD-010](../standards/std-010-interfaces.md), and the architecture review board for [STD-051](../standards/std-051-apis.md) |
+| <a id="data"></a>Data | [STD-001 Customer data stays in Australia](../standards/std-001-residency.md)<br>[STD-002 AI data](../standards/std-002-ai-class.md)<br>[STD-005 No real data in testing](../standards/std-005-test-data.md)<br>[STD-006 Data loss prevention](../standards/std-006-data-loss.md)<br>[STD-007 Keeping data](../standards/std-007-data-retention.md) | CISO |
+| <a id="ai"></a>AI | [STD-026 Agent ownership and inventory](../standards/std-026-agent-ownership.md)<br>[STD-028 Human oversight](../standards/std-028-human-oversight.md)<br>[STD-029 Approved models, no training](../standards/std-029-approved-models.md)<br>[STD-031 Testing and fairness](../standards/std-031-agent-evaluation.md)<br>[STD-033 Agent identity and tracing](../standards/std-033-agent-traceability.md)<br>[STD-035 Agent kill switch](../standards/std-035-kill-switch.md)<br>[STD-036 Prompt injection and tools](../standards/std-036-prompt-injection.md) | Chief risk officer, and CISO for [STD-036](../standards/std-036-prompt-injection.md) |
+| <a id="resilience"></a>Resilience | [STD-040 Incident response](../standards/std-040-incident-response.md)<br>[STD-041 Immutable backups](../standards/std-041-immutable-backups.md)<br>[STD-042 Supplier checks and exit plans](../standards/std-042-supplier-risk.md) | CISO |
+| <a id="delivery"></a>Delivery | [STD-022 Change control](../standards/std-022-change-control.md)<br>[STD-024 Software supply chain](../standards/std-024-supply-chain.md)<br>[STD-046 Application register and budget](../standards/std-046-application-register.md)<br>[STD-052 Old systems switched off](../standards/std-052-switch-off.md) | CISO for [STD-022](../standards/std-022-change-control.md) and [STD-024](../standards/std-024-supply-chain.md), and the architecture review board for the other two |
 
-- **Separation:** the platform is shared. Customer data stays with the company that holds it, as if the others were outside the group.
-- **AI agents:** the first ten put the group’s AI policy into practice ([POL-002](../policies/pol-002-responsible-ai.md)). The last two are security rules on top of it.
-- **Crypto readiness:** post-quantum cryptography uses algorithms that future quantum computers can’t break. The Australian Signals Directorate (ASD) advises moving off traditional public-key cryptography by the end of 2030.
-- **Not repeated here:** what the principles already cover. That’s an owner, a company and a class for every data set ([PRI-005](../principles/pri-005-data-owners.md)), the group’s own tools ([PRI-004](../principles/pri-004-reuse-first.md)), everything as code ([PRI-006](../principles/pri-006-as-code.md)) and a tested recovery tier ([PRI-008](../principles/pri-008-failure.md)).
+**Not repeated here:** what the principles already cover, such as an owner for every data set ([PRI-005](../principles/pri-005-data-owners.md)), everything as code ([PRI-006](../principles/pri-006-as-code.md)) and a tested recovery tier ([PRI-008](../principles/pri-008-failure.md)).
+
+## Patterns
+
+| Group | Patterns | Owner |
+| --- | --- | --- |
+| Security | [PAT-003 Customer sign-in](../patterns/pat-003-sign-in.md)<br>[PAT-004 Zero trust access for staff](../patterns/pat-004-zero-trust.md) | CISO |
+| Integration | [PAT-001 Share through one approved interface](../patterns/pat-001-interface.md)<br>[PAT-002 Integration inside one company](../patterns/pat-002-integration.md)<br>[PAT-005 API gateway](../patterns/pat-005-api-gateway.md)<br>[PAT-006 Replacing old systems step by step](../patterns/pat-006-step-wise.md) | CISO for [PAT-001](../patterns/pat-001-interface.md), and the architecture review board for the rest |
+| Data | [PAT-007 Data platform for reporting](../patterns/pat-007-data-platform.md) | Architecture review board |
+| AI | [PAT-008 AI agents using tools, with a person approving](../patterns/pat-008-agent-tools.md)<br>[PAT-009 AI answering from the group’s own documents](../patterns/pat-009-document-answers.md) | Chief risk officer |
+| Resilience | [PAT-010 Failing over between two regions](../patterns/pat-010-two-regions.md)<br>[PAT-011 Handling failures safely](../patterns/pat-011-safe-failure.md) | Architecture review board |
+| Delivery | [PAT-012 Secure delivery pipeline](../patterns/pat-012-secure-pipeline.md) | CISO |
 
 ## Fix times
 
@@ -34,6 +43,23 @@ How fast a known security hole has to be fixed ([STD-049](../standards/std-049-v
 | On anything that faces the internet | Two weeks |
 | Everything else | A month |
 
-The clock starts when a fix is available (*proposed*). If there isn’t one yet, something else has to lower the risk in the same time.
+The clock starts when a fix is available. If there isn’t one yet, something else has to lower the risk in the same time.
 
 **How it compares:** the Australian Signals Directorate’s [Essentials for enterprise IT](https://www.cyber.gov.au/sites/default/files/2026-10/ASD%20Essentials%20for%20enterprise%20IT.pdf) lets each organisation set its own times by risk, so these fit. Its [December 2026 manual](https://www.cyber.gov.au/ism/2026-12/guidelines-for-system-management), written for government systems, is faster in places: 24 hours when a system is being attacked, or faces the internet and has a known way in, seven days for the other holes that face the internet, and two weeks for the rest.
+
+## Where the old numbers went
+
+Fifty standards became 30 on 24 December 2026, by joining the ones that belong together. An old number is never used again.
+
+| Old | Now | Old | Now | Old | Now |
+| --- | --- | --- | --- | --- | --- |
+| 004 | [STD-003.2](../standards/std-003-encrypted-everywhere.md) | 020 | [STD-019.2](../standards/std-019-private.md) | 037 | [STD-036.2](../standards/std-036-prompt-injection.md) |
+| 008 | [STD-007.2](../standards/std-007-data-retention.md) | 021 | [STD-009.2](../standards/std-009-company-isolation.md) | 039 | [STD-038.2](../standards/std-038-immutable-logging.md) |
+| 011 | [STD-010.2](../standards/std-010-interfaces.md) | 023 | [STD-022.2](../standards/std-022-change-control.md) | 043 | [STD-042.2](../standards/std-042-supplier-risk.md) |
+| 012 | [STD-010.3](../standards/std-010-interfaces.md) | 025 | [STD-022.3](../standards/std-022-change-control.md) | 044 | [STD-029.2](../standards/std-029-approved-models.md) |
+| 016 | [STD-014.2](../standards/std-014-read-only.md) | 027 | [STD-026.2](../standards/std-026-agent-ownership.md) | 045 | [STD-003.3](../standards/std-003-encrypted-everywhere.md) |
+| 017 | [STD-014.3](../standards/std-014-read-only.md) | 030 | [STD-002.2](../standards/std-002-ai-class.md) | 047 | [STD-046.2](../standards/std-046-application-register.md) |
+| 050 | [STD-018.2](../standards/std-018-trusted-access.md) | 032 | [STD-031.2](../standards/std-031-agent-evaluation.md) | 048 | Dropped. Each solution sets its own speed ([Requirements 3](requirements.md#3-non-functional)) |
+|  |  | 034 | [STD-033.1](../standards/std-033-agent-traceability.md) |  |  |
+
+Two principles went the same way: PRI-002 is now part of [PRI-001](../principles/pri-001-secure.md), and PRI-004 part of [PRI-003](../principles/pri-003-buy-first.md).

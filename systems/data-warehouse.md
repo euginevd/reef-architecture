@@ -9,4 +9,9 @@ data-class: Restricted
 recovery-tier: Standard
 yearly-cost: 7000000
 end-of-life: 2028-06-30
+plan: replace
 ---
+
+Holds copies of the bank’s data for reports. It has no master copy of anything.
+
+See also: [Data](../platforms/data.md), which replaces it.

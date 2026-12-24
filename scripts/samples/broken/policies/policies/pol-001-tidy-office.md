@@ -18,4 +18,6 @@ We commit to:
 
 Answers to: [the rule](../compliance/obligations.md).
 
-Standards: [its row in the README](README.md#1-coverage)
+Risks: [RISK-01](../risk/risks.md)
+
+Standards: STD-001 and STD-002

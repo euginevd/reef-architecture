@@ -24,4 +24,6 @@ We commit to:
 
 Answers to: [CPS 234](../compliance/rules.md#1-rules) and [the Privacy Act](../compliance/rules.md#1-rules).
 
-Standards: [its row in the README](README.md#pol-004)
+Risks: [RISK-01](../risk/risks.md#risk-01)
+
+Standards: [STD-001](../standards/std-001-residency.md), [STD-002](../standards/std-002-ai-class.md), [STD-005](../standards/std-005-test-data.md), [STD-006](../standards/std-006-data-loss.md) and [STD-007](../standards/std-007-data-retention.md)

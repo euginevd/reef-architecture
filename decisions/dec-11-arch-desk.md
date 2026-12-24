@@ -12,4 +12,4 @@ arch-desk reviews designs against the group’s rules. The staff knowledge assis
 
 ## Why
 
-They do different jobs for different people. *This reason is proposed.*
+They do different jobs for different people.

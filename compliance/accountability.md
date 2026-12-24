@@ -2,7 +2,7 @@
 
 ## 4. Accountability
 
-Who answers for what under the Financial Accountability Regime. The people are made up, so these are roles. The split is *proposed*, and follows [Context 3](../docs/context.md#3-organisation) and Roles.
+Who answers for what under the Financial Accountability Regime. The people are made up, so these are roles. The split follows [Context 3](../docs/context.md#3-organisation) and [Roles](../docs/roles.md).
 
 | Role | Answers for | Reports to |
 | --- | --- | --- |

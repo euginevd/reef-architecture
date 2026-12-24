@@ -13,4 +13,21 @@ A clean copy of everything that matters, that nobody can delete. **Owner:** head
 - **After ransomware:** critical systems come back in a clean account with no link to the old one.
 - **Rules:** [STD-041](../standards/std-041-immutable-backups.md) and [PRI-008](../principles/pri-008-failure.md).
 - **Detail:** [standards/backup](https://github.com/euginevd/landing-zones/blob/main/docs/standards/backup.md) and [standards/resilience](https://github.com/euginevd/landing-zones/blob/main/docs/standards/resilience.md) in landing-zones.
-- **Not designed yet:** backup for Microsoft 365, ServiceNow and GitHub, which the group buys as a service.
+
+## Microsoft 365, ServiceNow and GitHub
+
+The group buys these as a service, and each supplier keeps its own service running. That doesn’t help if someone deletes the group’s data, or if the supplier does. So the group keeps its own copy. *Designed only.*
+
+| Service | What’s copied | What isn’t | How often |
+| --- | --- | --- | --- |
+| Microsoft 365 | Mailboxes, SharePoint, OneDrive and Teams | Settings, which are kept as code | Every day |
+| ServiceNow | Records and attachments | Its own system tables, unless they’re added | Every day |
+| GitHub | Repos, with pull requests | Issues, permissions and secrets, so those need an export of their own | Every day |
+
+- **The tool:** Commvault, which says it covers all three.
+- **Out of the supplier’s reach:** the copies go to a locked vault in a separate AWS account in Sydney, with a second copy in Melbourne. The keys are the group’s, no supplier has a sign-in there, and nobody can shorten the time a copy is kept.
+- **Kept for:** 35 days of daily copies, then monthly ones for a year.
+- **Tested:** one of each is restored every year, with the date written down.
+- **To check first:** whether Commvault covers GitHub when its data stays in Australia, and what it costs.
+
+**Sources,** read on 24 December 2026: Commvault’s pages for [Microsoft 365](https://documentation.commvault.com/saas/backup_and_recovery_for_microsoft_365_apps.html), [ServiceNow](https://documentation.commvault.com/11.46/software/protect_servicenow_data.html) and [GitHub](https://documentation.commvault.com/saas/github.html).

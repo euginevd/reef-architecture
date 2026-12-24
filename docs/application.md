@@ -4,7 +4,7 @@ The main systems in each company, and the one way they may share data.
 
 ## 1. Application portfolio
 
-Every main system, with who owns it, what it holds and where it is in its life. Each one has its own file in systems/. The owners and recovery tiers are *proposed*, except for aml-agents, travel-claims and health-assist, which their own docs set. A blank there means nobody has settled it yet.
+Every main system, with who owns it, what it holds and where it is in its life. Each one has its own file, and [systems/](../systems/README.md) lists them with their owners, recovery tiers and plans.
 
 | Company | Systems |
 | --- | --- |
@@ -14,7 +14,7 @@ Every main system, with who owns it, what it holds and where it is in its life. 
 | Group | [arch-desk](../systems/arch-desk.md) |
 | Every company | [Microsoft 365](../systems/microsoft-365.md), [ServiceNow](../systems/servicenow.md), [GitHub](../systems/github.md), [Contact centre](../systems/contact-centre.md), [Finance system](../systems/finance-system.md), [People system](../systems/people-system.md) |
 
-Every app also has a record in ServiceNow ([STD-046](../standards/std-046-application-register.md)), and so does every AI agent ([STD-027](../standards/std-027-agent-inventory.md)).
+Every app also has a record in ServiceNow ([STD-046.1](../standards/std-046-application-register.md)), and so does every AI agent ([STD-026.2](../standards/std-026-agent-ownership.md)).
 
 - **Lifecycle:** blueprint, being built, in use, being retired or retired. A retired system stays on the list, so its code is never used again.
 - **Cost and end of life:** each file has a yearly cost and the date its support or contract runs out. [Costs](costs.md) adds them up.
@@ -26,19 +26,19 @@ Every app also has a record in ServiceNow ([STD-046](../standards/std-046-applic
 
 ## 2. Sharing between companies
 
-This is the group’s first pattern: [PAT-001](../patterns/pat-001-interface.md), Share through one approved interface. It’s a must, owned by the chief information security officer (*proposed*, like its ID and examples). Some data can never be shared at all ([STD-011](../standards/std-011-no-sharing.md)).
+[PAT-001](../patterns/pat-001-interface.md) is the only way: share through one approved interface. Some data can never be shared at all ([STD-010.2](../standards/std-010-interfaces.md)).
 
 ### 2.1 Account check
 
-The first interface that follows it is the [account check](../reference/account-check.md). It’s designed, and no repo has it yet.
+The first interface that follows it is the [account check](../designs/account-check.md). It’s designed, and no repo has it yet.
 
 ## 3. Interfaces
 
-The connections between systems that matter at group level. The IDs are *proposed*. An interface inside one app stays in that app’s doc.
+The connections between systems that matter at group level. Inside one company, [PAT-002](../patterns/pat-002-integration.md) says whether to use an API, an event or a file. An interface inside one app stays in that app’s doc.
 
 | ID | From | To | What moves | How | Status |
 | --- | --- | --- | --- | --- | --- |
-| <a id="int-01"></a>INT-01 | UnderCover | Reef Bank | The account check ([Application 2.1](../reference/account-check.md)) | The platform’s hub and firewall | Designed |
+| <a id="int-01"></a>INT-01 | UnderCover | Reef Bank | The account check ([Application 2.1](../designs/account-check.md)) | The platform’s hub and firewall | Designed |
 | <a id="int-02"></a>INT-02 | aml-agents | Core banking, Customer records and Financial crime systems | Alerts, customers and transactions, read only. Drafts go back to the case | Private link, through the tool gateway | Stand-ins only |
 | <a id="int-03"></a>INT-03 | travel-claims | Policy system | Policies and cover, read only | Private link, through the tool gateway | Stand-ins only |
 | <a id="int-04"></a>INT-04 | travel-claims | The customer’s PayID | Payouts | Code only, never an agent | Simulated |
@@ -51,4 +51,9 @@ The connections between systems that matter at group level. The IDs are *propose
 | <a id="int-11"></a>INT-11 | UnderCover | Its underwriter | Policies sold, claims, claims too big to approve, and bad news ([UnderCover and its underwriter](../designs/underwriter.md)) | The platform’s hub and firewall | Designed |
 | <a id="int-12"></a>INT-12 | Hospitals and Medicare, both ways | Health Assist | Cover checks, claims, payments and treatment data ([Hospitals and Medicare](../designs/hospitals.md)) | ECLIPSE, the hub Services Australia runs | Designed |
 | <a id="int-13"></a>INT-13 | People system | SailPoint | Who joins, moves and leaves ([Back office](../designs/office.md)) |  | Designed |
-| <a id="int-14"></a>INT-14 | Each company’s main systems | Finance system | Daily totals only, with no customer names |  | Designed |
+| <a id="int-14"></a>INT-14 | Each company’s main systems | Finance system | Daily totals only, with no customer names | Overnight file | Designed |
+| <a id="int-15"></a>INT-15 | Payments and cards | Core banking | Each payment, checked against the balance and posted to the account | API | Designed |
+| <a id="int-16"></a>INT-16 | Payments and cards | Financial crime systems | Each payment, checked for scams before it goes | API to check, then an event once it’s sent | Designed |
+| <a id="int-17"></a>INT-17 | Core banking, Lending and Customer records | The rest of the bank’s systems | What changed: an account, a loan or a customer’s details | Events | Designed |
+| <a id="int-18"></a>INT-18 | Digital banking | Core banking, Lending, Customer records and Payments and cards | What a customer sees and asks for | APIs | Designed |
+| <a id="int-19"></a>INT-19 | The bank’s main systems | Data warehouse, then the data platform | Copies for reports | Overnight file, with a count and a total | Designed |

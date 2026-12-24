@@ -9,6 +9,7 @@ data-class: Internal
 recovery-tier:
 yearly-cost: 1200
 end-of-life: 2030-06-30
+plan: keep
 ---
 
 Lets people in.

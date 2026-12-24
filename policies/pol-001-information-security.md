@@ -30,7 +30,9 @@ We commit to:
 
 Answers to: [CPS 234](../compliance/rules.md#1-rules).
 
-Standards: [its row in the README](README.md#pol-001)
+Risks: [RISK-01](../risk/risks.md#risk-01), [RISK-04](../risk/risks.md#risk-04) and [RISK-09](../risk/risks.md#risk-09)
+
+Standards: [STD-003](../standards/std-003-encrypted-everywhere.md), [STD-009](../standards/std-009-company-isolation.md), [STD-019](../standards/std-019-private.md), [STD-022](../standards/std-022-change-control.md), [STD-024](../standards/std-024-supply-chain.md), [STD-038](../standards/std-038-immutable-logging.md), [STD-046](../standards/std-046-application-register.md), [STD-049](../standards/std-049-vulnerability-management.md), [STD-051](../standards/std-051-apis.md) and [STD-052](../standards/std-052-switch-off.md)
 
 These are the 12 clauses that were in landing-zones, word for word.
 

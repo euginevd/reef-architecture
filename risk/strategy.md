@@ -1,8 +1,8 @@
 # Risk strategy
 
-How the group finds risk, decides how much it can live with and keeps track of it. The levels, who accepts each one and the exception rules were already agreed. The registers, their IDs and their owners are *proposed*. A blank means nobody has settled it, and it stays blank until someone does.
+How the group finds risk, decides how much it can live with and keeps track of it. The policy behind it is [POL-010](../policies/pol-010-risk-management.md).
 
-ServiceNow holds the day-to-day records ([STD-027](../standards/std-027-agent-inventory.md), [STD-046](../standards/std-046-application-register.md)). These registers are the group view that a board or a regulator would ask for.
+ServiceNow holds the day-to-day records ([STD-026.2](../standards/std-026-agent-ownership.md), [STD-046.1](../standards/std-046-application-register.md)). These registers are the group view that a board or a regulator would ask for.
 
 ## 1. Strategy
 
@@ -14,15 +14,17 @@ Each company runs its own risk, inside limits the group sets. Three lines keep e
 | Second | The chief risk officer, governance, risk and compliance (GRC), and model risk | Set the rules, challenge the first line and report to the risk committee |
 | Third | Internal audit | Checks both, and reports to the audit committee |
 
-Every risk goes through the same five steps:
+Every risk goes round the same seven steps ([the picture](README.md)):
 
-1. **Find:** at design, after an incident, when a law changes and at the yearly review.
-2. **Rate:** at its level before controls, then after them ([section 3](#3-levels)).
-3. **Treat:** fix it, avoid it, share it with an insurer or a supplier, or accept it.
-4. **Accept:** by the person at that level, with an end date.
-5. **Watch:** in the monthly health check ([Assurance 6](../docs/assurance.md#6-health-check)), with a report to the group risk committee every quarter.
+1. **Set the limit:** the board says how much risk the group will take ([Risk 2](appetite.md#2-appetite)).
+2. **Find it:** anyone can, at any time. The usual ones are at design, after an incident, when a law changes and at the yearly review.
+3. **Own it and rate it:** one named business owner rates it before controls, then after them ([section 3](#3-levels)).
+4. **Challenge it:** the risk team questions the rating, then it goes on [the register](risks.md).
+5. **Treat it:** the owner fixes it, avoids it, shares it with an insurer or a supplier, or has it accepted at the right level with an end date.
+6. **Watch it:** the health check runs every month ([Assurance 6](../docs/assurance.md#6-health-check)), and the risk committee gets [a report](board-report.md) every quarter.
+7. **Check it all works:** internal audit does, every year.
 
-- **Reviewed:** internal audit looks at the whole approach every year, and someone independent does a deeper review at least every three years. APRA’s risk management standard, CPS 220, asks for both.
+- **Deeper review:** someone independent does one at least every three years, on top of internal audit’s yearly look. APRA’s risk management standard, CPS 220, asks for both.
 - **Approved:** the group board approves this strategy and the appetite in [Risk 2](appetite.md#2-appetite). Neither has been approved, because the group is made up.
 
 ## 3. Levels

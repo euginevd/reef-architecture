@@ -30,6 +30,8 @@ BROKEN = {
     "systems": ("systems", "top lines must be"),
     "systems-cost": ("systems", "yearly-cost must be whole dollars"),
     "systems-date": ("systems", "end-of-life must be a day"),
+    "systems-plan": ("systems", "plan must be keep, replace or retire"),
+    "systems-list": ("systems", "front-door: Plan doesn't match its file"),
     "costs": ("costs", "Total is A$1,300, and the pages add up to A$1,200"),
     "decisions": ("decisions", "must start with"),
     "policies": ("policies", "must have Purpose, Covers"),

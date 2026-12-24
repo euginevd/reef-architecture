@@ -1,6 +1,6 @@
 # Costs and dates
 
-Every cost here is made up, for a made-up group, and so are the dates apart from those in [3.1](#31-published-dates). This page adds up what each system costs a year, and says where the published end-of-life dates come from. The numbers, the format and the page are *proposed*.
+Every cost here is made up, for a made-up group, and so are the dates apart from those in [3.1](#31-published-dates). This page adds up what each system costs a year, and says where the published end-of-life dates come from. 
 
 ## 1. Totals
 

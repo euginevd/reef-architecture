@@ -1,6 +1,6 @@
 # Third-party lifecycle
 
-How the group picks a supplier, runs it and leaves it. Banks call the whole run the third-party lifecycle, and the picking part sourcing or procurement. What a supplier has to meet is in [POL-006](../policies/pol-006-service-providers.md), and the ones the group has are in [Risk 7](../risk/service-providers.md#7-service-providers). The steps are *proposed*.
+How the group picks a supplier, runs it and leaves it. Banks call the whole run the third-party lifecycle, and the picking part sourcing or procurement. What a supplier has to meet is in [POL-006](../policies/pol-006-service-providers.md), and the ones the group has are in [Risk 7](../risk/service-providers.md#7-service-providers).
 
 ![A supplier is checked before it’s signed, watched while it runs, and can always be left](images/suppliers.svg)
 
@@ -8,7 +8,7 @@ How the group picks a supplier, runs it and leaves it. Banks call the whole run 
 | --- | --- | --- | --- |
 | 1. Requirements | Say what’s needed and how critical it is, then compare buying with building ([PRI-003](../principles/pri-003-buy-first.md)) | Business owner | [Business requirements document](../templates/requirements.md) (BRD), and a [business impact analysis](../templates/business-impact.md) if a critical operation relies on it |
 | 2. Tender | Ask the market who’s out there with a request for information (RFI). Send a shortlist the requirements in a request for proposal (RFP) | Procurement | The RFP and the answers |
-| 3. Scoring | Score every answer the same way, then see a demo or a trial from the top two. A trial uses made-up data | Business owner, with architecture and security | [Vendor scoring sheet](../templates/scoring.md) |
+| 3. Scoring | Score every answer the same way, then see a demo or a trial from the top two. A trial uses made-up data | Business owner, with architecture and security | Part 2 of the [business requirements document](../templates/requirements.md) |
 | 4. Risk check | Look at the supplier’s security, its finances, the companies it relies on and how the group would leave. It can stop the top scorer | Risk, and not the people who scored | [Supplier risk assessment](../templates/supplier.md), and a [privacy impact assessment](../templates/privacy-impact.md) if it holds personal information |
 | 5. Sign-off | Recommend one, agree the contract and tell the regulator if it’s material ([Compliance 3](../compliance/deadlines.md#3-deadlines)) | Business owner recommends, and the chief risk officer signs the risk | Signed contract, exit plan and a row in the register ([Risk 7](../risk/service-providers.md#7-service-providers)) |
 | 6. Running | Watch the service, the risks and the contract, and check again when any of them changes | Relationship owner | Reports, and an updated register |
@@ -16,7 +16,7 @@ How the group picks a supplier, runs it and leaves it. Banks call the whole run 
 
 - **Size it:** [Approvals](approvals.md) says which path a buy takes. The short path skips the tender, the middle one takes two or three quotes, and a material service provider always takes the full path.
 - **Criteria first:** the weights are set before anyone reads an answer, and scorers declare any conflict of interest.
-- **Exit starts early:** the plan is written before the contract is signed, and tested while the service runs ([STD-043](../standards/std-043-exit-planning.md)).
+- **Exit starts early:** the plan is written before the contract is signed, and tested while the service runs ([STD-042.2](../standards/std-042-supplier-risk.md)).
 
 ## Worked example
 

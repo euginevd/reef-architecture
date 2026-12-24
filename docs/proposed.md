@@ -1,24 +1,36 @@
 # What’s still proposed
 
-These parts keep that mark until Eugine agrees to them:
+Everything on this page is a proposal until Eugine agrees to it. It’s the only list, so other pages don’t repeat the mark. Anything not here was agreed, or is a fact from somewhere else.
 
-- **Rules:** every ID, and the file names. For the principles, the examples. For the standards, the whys, the must or should, the examples, the owners of sections 6 and 10, and [STD-046](../standards/std-046-application-register.md) to [STD-048](../standards/std-048-speed-target.md) as standards, because they turn group minimums into rules. For [PAT-001](../patterns/pat-001-interface.md), the ID, its owner, that it’s a must, and the examples.
-- **Standard names:** the names architects use, from [STD-004](../standards/std-004-group-keys.md) to [STD-046](../standards/std-046-application-register.md). The IDs and each rule’s words are unchanged.
-- **New parts:** [STD-049](../standards/std-049-vulnerability-management.md), apart from its times, which Eugine agreed on 24 December 2026. When the clock starts is still proposed. So are the owner and proof of [REQ-11](requirements.md#req-11).
-- **Systems:** the file format, the names of Health Assist’s [member system](../systems/member-system.md) and [claims system](../systems/health-claims.md), and the owners and recovery tiers in [Application 1](application.md#1-application-portfolio), apart from aml-agents, travel-claims and health-assist.
-- **Decisions:** the numbers, the file names, the owners, how long each is good for, and any reason marked that way in its record.
-- **Business and data:** the maturity ratings ([Business 1.1](business.md#11-maturity)) and the data owners ([Data 5](data.md#5-data-owners)).
-- **Governance:** the assumption owners ([Context 4.1](context.md#41-assumptions)), the RACI split ([Roles 3](roles.md#3-raci)), and how arch-desk fits into design reviews ([Assurance 4](assurance.md#4-design-reviews)).
-- **Policies:** the words, owners, approvers and dates of all nine, apart from the 12 clauses of [POL-001](../policies/pol-001-information-security.md), which are in use. Eugine agreed to the first eight by name. The ninth, [POL-009](../policies/pol-009-privacy.md), is proposed as a whole, and so is the format ([Policies 3](../policies/README.md#3-format)).
-- **Risk:** the registers, their IDs and their owners, the levels in [Risk 4](../risk/risks.md#4-risks), the tolerance levels in [Risk 6](../risk/critical-operations.md#6-critical-operations), the limits in [Risk 2](../risk/appetite.md#2-appetite) and what its last four appetites mean, the end date of [GEX-04](../risk/exceptions.md#gex-04), and which suppliers to assess next ([Risk 7](../risk/service-providers.md#7-service-providers)).
-- **Compliance:** everything apart from the first five rules, the deadlines for the Australian Prudential Regulation Authority (APRA) and the one for an eligible data breach. That takes in the accountability split ([Compliance 4](../compliance/accountability.md#4-accountability)), and the practice incident, the last five rows and the “Who tests” column in [Compliance 5](../compliance/testing.md#5-testing).
-- **Designs:** everything in [designs/](../designs), apart from what a law or a scheme asks for, and who can see medical details at the [underwriter](../designs/underwriter.md), which Eugine decided on 24 December 2026. That takes in [STD-050](../standards/std-050-managed-devices.md) and the card marker in [Data 1](data.md#1-classes).
-- **Platforms:** [delivery](../platforms/delivery.md) and [operations](../platforms/operations.md) as areas of their own, the security operations centre in [monitoring](../platforms/monitoring.md), its size and how fast alerts are picked up, and what each page says beyond the tools. Eugine picked the folder name and the grouping.
-- **Costs and dates:** the numbers, the format and the [page](costs.md).
-- **Approvals:** the paths, the limits and who looks after the [page](approvals.md).
-- **Whole group:** [customer channels](../designs/channels.md), the [back office](../designs/office.md), and the owners and tiers of their six systems, [one rule followed to its proof](example.md), and the line under each project’s title.
-- **Suppliers:** the steps, the picture and the file name of the [third-party lifecycle](suppliers.md).
-- **Forms:** the list, the questions and who signs ([Templates 1](../templates/README.md#1-how-they-work)).
-- **Data, application and technology:** the data model and data by system ([Data 6](data.md#6-data-model) and [7](data.md#7-data-by-system)), the interface IDs ([Application 3](application.md#3-interfaces)), the technology status list ([Technology 7](technology.md#7-status)) and Microsoft Intune ([Technology 1](technology.md#1-tools)).
-- **This repo:** calling it the group’s enterprise architecture and GRC repository, the paragraph on what it’s for in the [README](../README.md), Eugine standing in for every owner, the “Who reads what” table in the [README](../README.md#who-reads-what), the folder, file names and format of the diagrams, and the file name of this page.
-- **Roles and governance:** who pays for the enterprise architect’s role ([Roles 2](roles.md#2-who-they-work-with)), the enterprise architect owning the target state and the roadmap ([Roadmap 1](roadmap.md#1-current-and-target)), the privacy officer’s part ([Roles 2](roles.md#2-who-they-work-with)), late policies and registers in the health check ([Assurance 6](assurance.md#6-health-check)), and the count of designs changed at the first review going to the chief information officer ([Assurance 4](assurance.md#4-design-reviews)).
+**Rules**
+
+- **Principles, standards and patterns:** the IDs, file names, whys, examples and owners, which are must and which are should, and how each merged rule is split into parts. The step-by-step detail in the ten new patterns. The names and the merge itself were agreed.
+- **[STD-049](../standards/std-049-vulnerability-management.md):** when the clock starts. Its times were agreed.
+- **Policies:** the words, owners, approvers and dates of all ten, apart from the 12 clauses of [POL-001](../policies/pol-001-information-security.md), which are in use.
+- **Requirements:** the owner and proof of [REQ-11](requirements.md#req-11).
+
+**Risk and compliance**
+
+- **Registers:** the IDs, owners and levels in [Risk 4](../risk/risks.md#4-risks), the limits in [Risk 2](../risk/appetite.md#2-appetite) and what its last four appetites mean, the tolerance levels in [Risk 6](../risk/critical-operations.md#6-critical-operations), and which supplier to assess next.
+- **Exceptions:** every draft, with its owner, what lowers the risk, and its end date. [GEX-06](../risk/exceptions.md#gex-06) and [GEX-07](../risk/exceptions.md#gex-07) are new.
+- **Board report:** the ten measures, their owners and their targets.
+- **Compliance:** the owner of each obligation, the accountability split, who tests what, and how often. The first five rules, APRA’s deadlines and the one for an eligible data breach were agreed. So were the laws themselves, which are real.
+
+**Design**
+
+- **Designs:** everything in [designs/](../designs/README.md), apart from what a law or a scheme asks for, and who can see medical details at the [underwriter](../designs/underwriter.md).
+- **Blueprints:** the patterns and standards each one names, and the detail in the three with no code yet.
+- **Platforms:** [delivery](../platforms/delivery.md) and [operations](../platforms/operations.md) as areas of their own, the owner of the [AI](../platforms/ai.md), [data](../platforms/data.md) and [integration](../platforms/integration.md) pages, the size and speed of the [security operations centre](../platforms/monitoring.md), the [backup](../platforms/backup.md) of the three bought services, and Microsoft Intune.
+- **Systems:** the owners, tiers, names, costs, dates and plans, apart from what the three solutions’ own docs set. The classes of Microsoft 365, ServiceNow and GitHub.
+- **Data and connections:** the data model, the data owners, which system holds what, and the interface list.
+- **Decisions:** the numbers, the owners, and how long each is good for. The reasons, what was turned down and the downsides in [DEC-26](../decisions/dec-26-api-gateway.md) to [DEC-32](../decisions/dec-32-aws-main.md), and the reasons in [DEC-06](../decisions/dec-06-ai-models.md), [DEC-11](../decisions/dec-11-arch-desk.md) and [DEC-25](../decisions/dec-25-master-copy.md), and in the older records DEC-03, 07, 08, 09, 10 and 13.
+
+**How the group runs it**
+
+- **Review board:** who’s on it, how often it meets, who has to be there, who settles a disagreement, and how arch-desk fits in ([Assurance 4](assurance.md#4-design-reviews)).
+- **Roles:** the RACI split, who pays for the enterprise architect, the privacy officer’s part, the owners of the assumptions, and the enterprise architect owning the roadmap.
+- **Money and suppliers:** the paths and limits in [Approvals](approvals.md), and the steps in the [third-party lifecycle](suppliers.md).
+- **Forms:** the list, the questions and who signs.
+- **Ratings:** how well each capability works today, and its target ([Business 1.1](business.md#11-maturity)).
+- **Roadmap:** the order, the rough dates, and when each stage is reached.
+- **This repo:** calling it the group’s enterprise architecture and GRC repository, the file formats, the pictures, and the “Who reads what” table.

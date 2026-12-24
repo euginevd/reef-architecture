@@ -26,6 +26,8 @@ We commit to:
 
 Answers to: [the Privacy Act 1988](../compliance/rules.md#1-rules).
 
-Standards: [its row in the README](README.md#pol-009)
+Risks: [RISK-01](../risk/risks.md#risk-01) and [RISK-06](../risk/risks.md#risk-06)
+
+Standards: [STD-010](../standards/std-010-interfaces.md)
 
 Each company also publishes its own privacy policy for customers. This one is for staff.

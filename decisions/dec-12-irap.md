@@ -2,9 +2,9 @@
 
 - **Number:** DEC-12
 - **Owner:** Enterprise architect
-- **Status:** Accepted
+- **Status:** Replaced
 - **Signed by:** Eugine, by merging the pull request that adds this record
-- **Good until:** A new decision replaces it
+- **Good until:** 24 December 2026, when it was joined into [DEC-24](dec-24-iso-27001.md)
 
 ## We chose
 

@@ -1,0 +1,45 @@
+# GEX-06
+
+- **Number:** GEX-06
+- **Owner:** Chief risk officer
+- **Status:** Draft
+- **Signed by:** Nobody yet
+- **Good until:** 23 December 2027, if it’s signed
+- **Project:** Eight material service providers
+- **Company:** Every company
+
+*A draft allows nothing. It’s on the [risk and exception form](../../templates/exception-request.md).*
+
+## Standard
+
+[STD-042](../../standards/std-042-supplier-risk.md): each supplier is assessed before anyone uses it, and a critical workload has a tested exit plan.
+
+## Why
+
+No assessment and no rehearsal is recorded for any of them.
+
+## Risk
+
+A supplier fails, is attacked or changes its terms, and the group finds out then that it can’t leave. **High:** payments and claims rely on them.
+
+## In the meantime
+
+- The register says which operations rely on each one.
+- New suppliers go through the [third-party lifecycle](../../docs/suppliers.md).
+- Staff can do urgent work by hand for a short time.
+
+## End date
+
+23 December 2027. The chief risk officer assesses all eight, in this order: AWS, Microsoft, the bank’s core system vendor, then the rest. Each owner rehearses the exit plan for one critical workload.
+
+## What’s left
+
+High, so it’s accepted by each company’s chief executive, with the fix under way.
+
+## Comes back early if
+
+A provider has a serious outage or breach, changes its terms or is sold.
+
+## Who agreed
+
+Nobody yet. Platform and security approve it, and each company’s chief executive accepts what’s left.

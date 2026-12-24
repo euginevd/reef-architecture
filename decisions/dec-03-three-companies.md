@@ -2,9 +2,9 @@
 
 - **Number:** DEC-03
 - **Owner:** Enterprise architect
-- **Status:** Accepted
+- **Status:** Ended
 - **Signed by:** Eugine, by merging the pull request that adds this record
-- **Good until:** A new decision replaces it
+- **Good until:** 24 December 2026. It describes the made-up group too. [Context 1](../docs/context.md#1-group) has the companies
 
 ## We chose
 
@@ -12,4 +12,4 @@ The companies’ names, sizes and roles stand as written in [Context 1](../docs/
 
 ## Why
 
-Every doc tells the same story. *This reason is proposed.*
+Every doc tells the same story.

@@ -9,8 +9,9 @@ data-class: Restricted, health
 recovery-tier: Important
 yearly-cost: 4000000
 end-of-life: 2029-06-30
+plan: keep
 ---
 
-It holds claims, invoices and benefits.
+Holds Health Assist’s claims, invoices and benefits.
 
 See also: [Hospitals and Medicare](../designs/hospitals.md).

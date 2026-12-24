@@ -31,7 +31,7 @@
   <rect x="100" y="384" width="76" height="44" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
   <text x="138" y="410.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">docs/</text>
   <rect x="184" y="384" width="76" height="44" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
-  <text x="222" y="410.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">reference/</text>
+  <text x="222" y="410.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">blueprints/</text>
   <rect x="268" y="384" width="76" height="44" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
   <text x="306" y="410.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">designs/</text>
   <rect x="352" y="384" width="76" height="44" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>

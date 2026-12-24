@@ -9,8 +9,9 @@ data-class: Restricted
 recovery-tier: Important
 yearly-cost: 800000
 end-of-life: 2030-06-30
+plan: keep
 ---
 
-Where customers get quotes and policies.
+Where customers get quotes and buy travel policies.
 
 See also: [Customer channels](../designs/channels.md).

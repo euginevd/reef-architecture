@@ -5,15 +5,9 @@ docs/application.md: 2.1 Account check
 docs/application.md: 3. Interfaces
 docs/assurance.md: 1. Owners
 docs/assurance.md: 2. Evidence levels
-docs/assurance.md: 3. Regulator deadlines
 docs/assurance.md: 4. Design reviews
 docs/assurance.md: 4.1 Example review
-docs/assurance.md: 5. Sign-off
 docs/assurance.md: 6. Health check
-docs/assurance.md: 7. Security checks
-docs/assurance.md: 8. Risk levels
-docs/assurance.md: 8.1 Before and after
-docs/assurance.md: 9. Security exceptions
 docs/assurance.md: 10. Foundations
 docs/assurance.md: 11. IRAP
 docs/business.md: 1. Capabilities

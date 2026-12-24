@@ -16,7 +16,7 @@ Three questions pick the path:
 | --- | --- | --- | --- | --- |
 | Short | The team’s manager, from their own budget | One quote is enough | A quick security check. A trial uses made-up data and has an end date | None. One paragraph on what it is, why, the cost and when it ends |
 | Middle | The sponsor backs it, and the company’s chief executive approves it. For a group function, it’s the chief information officer | Two or three quotes | The architecture review board checks the design, and the supplier is assessed | [Business requirements document](../templates/requirements.md), [solution design](../templates/solution-design.md) and [supplier risk assessment](../templates/supplier.md) |
-| Full | The sponsor backs it, and the investment committee approves it | A tender, scored | Every step in the [third-party lifecycle](suppliers.md) and every approval in [Context 3](context.md#3-organisation) | The same three, the [vendor scoring sheet](../templates/scoring.md), and a [business impact analysis](../templates/business-impact.md) if a critical operation relies on it |
+| Full | The sponsor backs it, and the investment committee approves it | A tender, scored | Every step in the [third-party lifecycle](suppliers.md) and every approval in [Context 3](context.md#3-organisation) | The same three, with the scoring filled in, and a [business impact analysis](../templates/business-impact.md) if a critical operation relies on it |
 
 The sponsor is the business owner who wants it and answers for the result. An idea to build something skips the quotes and the supplier forms, unless it needs a supplier.
 
@@ -24,10 +24,11 @@ The sponsor is the business owner who wants it and answers for the result. An id
 
 - **Money isn’t the only yes.** Someone still accepts the risk that’s left, at the level in [Risk 3](../risk/strategy.md#3-levels). The change advisory board still says yes before it goes live.
 - **AI:** the model risk committee approves it before anyone uses it, even in a trial ([POL-002](../policies/pol-002-responsible-ai.md), clauses 2 and 3).
-- **Personal information:** a new use needs a privacy impact assessment ([Templates 4](../templates/privacy-impact.md)).
+- **Personal information:** a new use needs a privacy impact assessment ([the form](../templates/privacy-impact.md)).
 - **No splitting:** one buy can’t be cut into smaller ones to stay under a limit.
 - **Not your own:** nobody approves their own request ([POL-003](../policies/pol-003-access-control.md), clause 4).
 - **A trial isn’t a purchase.** If it works, it starts again at question 1.
+- **Before go-live:** the project fills in the [go-live checklist](../templates/go-live.md).
 - **Keep the answer:** the short path is a ServiceNow request. The other two end in a decision record, in the project’s own repo.
 
 **Three examples.** Illumio and Wiz are already the group’s tools ([Technology 1](technology.md#1-tools)), so these show how each one would go, not what happened.
@@ -38,7 +39,7 @@ The sponsor is the business owner who wants it and answers for the result. An id
 | Buy Wiz for every cloud account | The whole group would rely on it | Full |
 | Build an AI agent that reads customer records | It touches Restricted data | Middle at least, and full once it costs more than A$100,000 |
 
-**The limits are made up,** and approximate, for a group this size. The group board sets them, and the head of finance looks after the page (*proposed*).
+**The limits are made up,** and approximate, for a group this size. The group board sets them, and the head of finance looks after the page.
 
 ## Where it comes from
 

@@ -9,6 +9,9 @@ data-class: Restricted, card
 recovery-tier: Critical
 yearly-cost: 16000000
 end-of-life: 2029-12-31
+plan: keep
 ---
+
+Sends and receives the bank’s payments, and runs its cards.
 
 See also: [Scams](../designs/scams.md) and [Card data](../designs/cards.md).

@@ -25,4 +25,6 @@ We commit to:
 
 Answers to: [CPS 230](../compliance/rules.md#1-rules) and [CPS 234](../compliance/rules.md#1-rules).
 
-Standards: [its row in the README](README.md#pol-006)
+Risks: [RISK-03](../risk/risks.md#risk-03)
+
+Standards: [STD-042](../standards/std-042-supplier-risk.md)
