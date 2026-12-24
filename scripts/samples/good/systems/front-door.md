@@ -7,7 +7,8 @@ lifecycle: in use
 runs-on: The office
 data-class: Internal
 recovery-tier:
-yearly-cost:
+yearly-cost: 1200
+end-of-life: 2030-06-30
 ---
 
 Lets people in.

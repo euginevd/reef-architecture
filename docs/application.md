@@ -17,6 +17,7 @@ Every main system, with who owns it, what it holds and where it is in its life. 
 Every app also has a record in ServiceNow ([STD-046](../standards/std-046-application-register.md)), and so does every AI agent ([STD-027](../standards/std-027-agent-inventory.md)).
 
 - **Lifecycle:** blueprint, being built, in use, being retired or retired. A retired system stays on the list, so its code is never used again.
+- **Cost and end of life:** each file has a yearly cost and the date its support or contract runs out. [Costs](costs.md) adds them up.
 - **Shadow IT:** a tool or agent someone uses that isn’t on the list. It gets an owner and a record, or it’s switched off. Wiz already looks for agents nobody registered.
 
 ### 1.1 System map

@@ -31,6 +31,10 @@ docs/context.md: 5.1 Documents
 docs/context.md: 5.2 Sources
 docs/context.md: 5.3 Stakeholders
 docs/context.md: 5.4 Metamodel
+docs/costs.md: 1. Totals
+docs/costs.md: 2. What each cost pays for
+docs/costs.md: 3. End-of-life dates
+docs/costs.md: 3.1 Published dates
 docs/data.md: 1. Classes
 docs/data.md: 2. Retention
 docs/data.md: 3. Loss prevention

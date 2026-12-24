@@ -7,7 +7,8 @@ lifecycle: in use
 runs-on: The group’s data centres, behind Cloudflare
 data-class: Restricted
 recovery-tier: Important
-yearly-cost:
+yearly-cost: 800000
+end-of-life: 2030-06-30
 ---
 
 Where customers get quotes and policies.

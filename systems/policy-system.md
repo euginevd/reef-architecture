@@ -7,7 +7,8 @@ lifecycle: in use
 runs-on: The group’s data centres
 data-class: Restricted
 recovery-tier: Important
-yearly-cost:
+yearly-cost: 2500000
+end-of-life: 2029-12-31
 ---
 
 See also: [UnderCover and its underwriter](../designs/underwriter.md).

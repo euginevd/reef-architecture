@@ -8,6 +8,7 @@ runs-on: Landing zone, AWS
 data-class: Restricted, health
 recovery-tier: Important
 yearly-cost:
+end-of-life:
 ---
 
 Agents that answer members and assess health claims. It has no business case yet.

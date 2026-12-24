@@ -5,7 +5,7 @@ For coding agents working in this repo, and the people who work with them. It’
 ## Rules for agents
 
 1. **Merge your own pull request once every check passes,** and never before. That’s Eugine’s choice of 24 December 2026, for this repo. [STD-025](standards/std-025-coding-agents.md) says the opposite and stays the group’s rule, so this is listed as [GEX-01](risk/exceptions.md#gex-01). An agent’s merge signs nothing.
-2. **Never invent a fact.** If something isn’t known, leave it blank and list it in the pull request. A blank in systems/, risk/ or compliance/ is fine. A guess isn’t.
+2. **Never invent a fact.** If something isn’t known, leave it blank and list it in the pull request. A blank in systems/, risk/ or compliance/ is fine. A guess isn’t. The one exception is yearly-cost and end-of-life in systems/: most are made up, and [Costs](docs/costs.md) says which.
 3. **Keep the mark.** Anything marked *proposed* keeps that mark until Eugine agrees to it.
 4. **Write it once.** Each fact has one home. Link to it from anywhere else.
 5. **Never reuse an ID,** even after its file is gone.
@@ -121,13 +121,16 @@ lifecycle: being built
 runs-on: Landing zone, AWS
 data-class: Restricted, tipping-off
 recovery-tier: Important
-yearly-cost:
+yearly-cost: 194400
+end-of-life: 2027-09-22
 ---
 
 Agents that triage money laundering alerts, with an analyst deciding each one.
 ```
 
 - **Lifecycle:** blueprint, being built, in use, being retired or retired. A retired system stays, so its code is never used again.
+- **Yearly cost:** whole Australian dollars, with no sign or commas. [Costs](docs/costs.md) adds them up.
+- **End of life:** the exact day its support, contract or AI model could end. [Costs 3](docs/costs.md#3-end-of-life-dates) says which, and where a published one comes from.
 - **Blanks:** keep the line and leave it empty. The checks list each one, and arch-desk shows it as a gap.
 
 ## Records
@@ -180,7 +183,8 @@ python3 scripts/test_check.py   # the checks themselves, on good and broken samp
 | owner | It’s one of the three roles that own rules |
 | ids | Each one is unique, starts its file name with one or two words after it, and was never used by a file that’s gone |
 | requirements | All 11 have at least one rule, each rule named there exists, and every need in Security 3.1 leads to one |
-| systems | Every line in the format is there. A blank is allowed, and gets listed |
+| systems | Every line in the format is there, and a cost or end-of-life date is written the right way. A blank is allowed, and gets listed |
+| costs | The totals in docs/costs.md match the pages in systems/ |
 | decisions | Each record starts with the five lines |
 | policies | Each one has every line in the format, its ID starts its file name, and an approved one has an approval date |
 | coverage | Every standard is listed once in policies/README.md, under a policy or under “No policy” |

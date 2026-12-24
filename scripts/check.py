@@ -13,12 +13,16 @@ import argparse
 import re
 import subprocess
 import sys
+from datetime import date
 from pathlib import Path
 
 RULE_FOLDERS = {"principles": ("principle", "PRI"), "standards": ("standard", "STD"), "patterns": ("pattern", "PAT")}
 RULE_KEYS = ["id", "name", "owner", "type", "strength"]
 OWNERS = {"Chief information security officer", "Chief risk officer", "Architecture review board"}
-SYSTEM_KEYS = ["name", "code", "company", "owner", "lifecycle", "runs-on", "data-class", "recovery-tier", "yearly-cost"]
+SYSTEM_KEYS = ["name", "code", "company", "owner", "lifecycle", "runs-on", "data-class", "recovery-tier", "yearly-cost", "end-of-life"]
+YEARLY_COST = r"[1-9]\d*"  # Australian dollars
+COSTS = "docs/costs.md"
+SHARED = {"Group", "Every company"}  # added up together, as "Shared by the group"
 RECORD_LINES = ["Number", "Owner", "Status", "Signed by", "Good until"]
 RECORD_STATUSES = {"Draft", "Accepted", "Replaced", "Ended"}
 REQUIREMENTS = [f"REQ-{n:02}" for n in range(1, 12)]
@@ -58,6 +62,14 @@ def front_matter(text):
         key, _, value = line.partition(":")
         pairs.append((key.strip(), value.split(" #")[0].strip()))
     return pairs, match[2]
+
+
+def real_day(text):
+    """Whether it's a day that exists, written like 2031-06-30."""
+    try:
+        return bool(re.fullmatch(DATE, text)) and bool(date.fromisoformat(text))
+    except ValueError:
+        return False
 
 
 def without_code(text):
@@ -272,11 +284,40 @@ class Repo:
             if [key for key, _ in top or []] != SYSTEM_KEYS:
                 self.problem("systems", path, f"top lines must be {', '.join(SYSTEM_KEYS)}, in that order")
                 continue
+            lines = dict(top)
+            if lines["yearly-cost"] and not re.fullmatch(YEARLY_COST, lines["yearly-cost"]):
+                self.problem("systems", path, "yearly-cost must be whole dollars, like 24000000, or be blank")
+            if lines["end-of-life"] and not real_day(lines["end-of-life"]):
+                self.problem("systems", path, "end-of-life must be a day, like 2031-06-30, or be blank")
             blank = [key for key, value in top if not value]
             if not body.strip():
                 blank.append("what it does")
             if blank:
                 self.blanks.append((self.name(path), blank))
+
+    def costs_check(self):
+        """The totals in docs/costs.md match the pages in systems/."""
+        want = {}
+        for path in self.systems:
+            top = dict(front_matter(path.read_text(encoding="utf-8"))[0] or [])
+            cost = re.fullmatch(YEARLY_COST, top.get("yearly-cost", ""))
+            if top.get("yearly-cost") and not cost:
+                return  # the systems check says so
+            if cost:
+                company = "Shared by the group" if top.get("company") in SHARED else top.get("company")
+                for name in (company, "Total"):
+                    want[name] = want.get(name, 0) + int(cost[0])
+        page = self.root / COSTS
+        if not page.is_file():
+            if want:
+                self.problem("costs", COSTS, "is missing, so nothing adds up the costs in systems/")
+            return
+        rows = re.findall(r"^\|\s*\**([^|*]+?)\**\s*\|\s*\**A\$([\d,]+)\**\s*\|\s*$", page.read_text(encoding="utf-8"), re.M)
+        have = {name: int(cost.replace(",", "")) for name, cost in rows}
+        for name in sorted({*want, *have}):
+            if want.get(name) != have.get(name):
+                says, adds = (f"A${n:,}" if n is not None else "nothing" for n in (have.get(name), want.get(name)))
+                self.problem("costs", COSTS, f"{name} is {says}, and the pages add up to {adds}")
 
     def decisions_check(self):
         """Each record starts with the five lines."""
@@ -508,6 +549,7 @@ CHECKS = {
     "ids": Repo.ids,
     "requirements": Repo.requirements,
     "systems": Repo.systems_check,
+    "costs": Repo.costs_check,
     "decisions": Repo.decisions_check,
     "policies": Repo.policies_check,
     "coverage": Repo.coverage,
