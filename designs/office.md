@@ -9,6 +9,8 @@ The two systems every company needs to run, whatever it sells. [Business 1](../d
 | Finance system, for the accounts, invoices and buying | Head of finance | Bought as a service, in Australia | Confidential | Important |
 | People system, for staff records and payroll | Head of people | Bought as a service, in Australia | Confidential | Important |
 
+Both are blueprints, and neither is built.
+
 **Joining, moving and leaving starts in the people system:**
 
 | When | What happens | By when |
@@ -23,6 +25,7 @@ This is how [POL-003](../policies/pol-003-access-control.md) clauses 2 and 5 get
 **Money rules:**
 
 - **Two people:** nobody can add a supplier and pay it, or change their own pay ([POL-003](../policies/pol-003-access-control.md), clause 4).
+- **Staff pay:** the people team prepares it, finance approves it, and nobody approves their own.
 - **New bank details:** a change to where a supplier gets paid is checked by ringing a number already on file, never one in the request.
 - **No customer names:** each company’s main systems send finance daily totals only ([STD-012](../standards/std-012-group-access.md)).
 - **Separate books:** each company has its own, and the group adds them up.
@@ -43,5 +46,3 @@ No test has been run. A test should show: a leaver’s sign-in is off the same d
 ## Not known yet
 
 - The vendors, because none is named.
-- How the group’s own pay is approved.
-- Whether either system is in use.
