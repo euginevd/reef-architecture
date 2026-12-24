@@ -91,7 +91,7 @@ Once a month, the enterprise architect goes through the group’s records and li
 | Exceptions | One is past its end date, or ends in the next 30 days |
 | Sign-offs | One is past its good until date, or something that brings it back early has happened ([Risk 3.1](../risk/strategy.md#31-sign-off)) |
 | Decisions | One is still a draft after 30 days |
-| Yearly reviews, such as interfaces between companies | One is past its date |
+| Yearly reviews, such as the standards, and interfaces between companies | One is past its date |
 | Requirements and controls | A requirement has no test, or a control has no reason ([Requirements 1](requirements.md#1-coverage)) |
 | Tests | One has no result, or is past the date it’s next due ([Compliance 5](../compliance/testing.md#5-testing)) |
 | Technical debt | The change that clears it is done, and it’s still on the list ([Roadmap 4](roadmap.md#4-technical-debt)) |
@@ -129,4 +129,4 @@ Reaching 3 needs the platform running in a real cloud, due by 30 June 2027 ([the
 
 ## 11. IRAP
 
-The Infosec Registered Assessors Program (IRAP) checks systems against the Australian Government’s Information Security Manual (ISM) before they hold its data. **It doesn’t apply to this group,** whose companies hold none. The ISM mapping, and any sample assessment, is shown for educational purposes.
+The Infosec Registered Assessors Program checks systems that hold Australian Government data, and the group holds none, so it doesn’t apply. In landing-zones, its mapping is for educational purposes.

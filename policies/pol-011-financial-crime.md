@@ -11,7 +11,7 @@ review-by: 2027-12-24
 
 Purpose: nobody uses the group to launder money, dodge sanctions or commit fraud, and customers don’t lose theirs to a scam.
 
-Covers: clauses 1 to 7 are Reef Bank’s. Clauses 8 and 9 are for every company, its staff and anyone who works for it.
+Covers: clauses 1 to 7 are Reef Bank’s. Clauses 8 and 9 are for every company, its staff and anyone who works for it, and the chief risk officer looks after them.
 
 We commit to:
 

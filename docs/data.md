@@ -61,7 +61,7 @@ Each data owner decides who may see their data, how long it’s kept (inside [se
 | Policy wording and claims manual | UnderCover | Internal | Head of policy operations |
 | Members, claims and invoices | Health Assist | Restricted, health | Head of member services, with the privacy officer for any new use |
 | Security logs | Group | Restricted where they hold customer data, and Confidential once it’s masked | Chief information security officer |
-| Staff records | Group | Confidential | Head of people |
+| Staff records | Group | Confidential. Bank details, tax file numbers and background checks are Restricted | Head of people |
 
 ## 6. Data model
 

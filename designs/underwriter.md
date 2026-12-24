@@ -37,6 +37,7 @@ UnderCover’s head of claims operations.
 ## Rules it meets
 
 - [POL-006](../policies/pol-006-service-providers.md), because the underwriter is a supplier too
+- [OBL-03](../compliance/obligations.md#obl-03), [OBL-11](../compliance/obligations.md#obl-11) and [OBL-19](../compliance/obligations.md#obl-19), for suppliers, privacy and claims
 
 ## Expected test results
 

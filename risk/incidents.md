@@ -35,6 +35,7 @@ The CISO and the company’s risk team decide together, within four hours, and w
 - Restricted data about many customers was seen, lost or changed by someone who shouldn’t have had it, or one person could be seriously harmed
 - customers lost money, or could
 - another regulator has to be told
+- the news could move the share price. The group chief executive hears straight away, and decides what the market is told
 
 Then send each notice in [Compliance 3](../compliance/deadlines.md#3-deadlines). A first notice can say what isn’t known yet.
 

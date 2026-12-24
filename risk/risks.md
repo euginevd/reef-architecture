@@ -20,18 +20,16 @@ The group’s risk register. Seven are Too high today, so they come first: custo
 
 Nobody has accepted any of these, so the last column is blank. RISK-07 and RISK-10 are Reef Bank’s alone, and the rest touch all three companies.
 
-**Seven are Too high today.** Nobody below a board can accept one, so each has a fix with a date:
+**Seven are Too high today.** Nobody below a board can accept one, so each has a fix, and [the 2027 plan](../compliance/plan.md) has its date:
 
-| Risk | What isn’t there yet | What brings it down, and by when |
+| Risk | What isn’t there yet | What brings it down |
 | --- | --- | --- |
-| [RISK-01](#risk-01) | Proof that live systems keep data in Australia and companies apart. Nothing stops a Restricted file leaving ([GEX-09](exceptions.md#gex-09)) | The [live system checks](../compliance/baseline.md), from February to September 2027. Microsoft Purview labels files by 31 March, warns by 30 June and blocks by 30 September |
-| [RISK-02](#risk-02) | A recovery test, or a continuity plan ([GEX-17](exceptions.md#gex-17)). The bank has about 2 million customers | Payments and core banking tested by 30 June 2027 and the rest by 30 September. Continuity plans by 31 March |
-| [RISK-03](#risk-03) | Any supplier assessed, or any exit plan tested ([GEX-06](exceptions.md#gex-06)) | The first six suppliers by 31 March 2027, and the rest by 30 September with one exit rehearsed. An exit for each other Critical operation by 23 December |
-| [RISK-05](#risk-05) | Any AI model or system rated, with two coding agents already in use ([GEX-12](exceptions.md#gex-12)) | The models rated by 28 February 2027, and both agents by 30 June |
-| [RISK-06](#risk-06) | A lawyer’s view on which gaps are real | A lawyer’s advice by 31 January 2027, and a regulator told if one has to be |
-| [RISK-07](#risk-07) | The scam controls, and the bank’s written money laundering program | The [scams design](../designs/scams.md) by 1 July 2027, and the program by 31 March. It’s High once both are working, and the bank’s board decides whether that’s enough |
-| [RISK-09](#risk-09) | Anyone watching at night, managed laptops ([GEX-08](exceptions.md#gex-08)) and clean servers to recover on. Without those servers, core banking and payments could be down for days, and their limit is four hours. With them, the aim is still three days | On call from January 2027, a provider picked by 31 March, clean servers by 30 September, and managed laptops for admins by 30 June and everyone by 30 November |
-
-The dates are from [the 2027 plan](../compliance/plan.md).
+| [RISK-01](#risk-01) | Proof that live systems keep data in Australia and companies apart. Nothing stops a Restricted file leaving ([GEX-09](exceptions.md#gex-09)) | The [live system checks](../compliance/baseline.md), and Microsoft Purview blocking Restricted files |
+| [RISK-02](#risk-02) | A recovery test, or a continuity plan ([GEX-17](exceptions.md#gex-17)). The bank has about 2 million customers | A recovery test for payments, core banking and then the rest, and a continuity plan for each company |
+| [RISK-03](#risk-03) | Any supplier assessed, or any exit plan tested ([GEX-06](exceptions.md#gex-06)) | The first six suppliers assessed, then the rest, and an exit rehearsed for each Critical operation |
+| [RISK-05](#risk-05) | Any AI model or system rated, with two coding agents already in use ([GEX-12](exceptions.md#gex-12)) | The models rated, then both agents |
+| [RISK-06](#risk-06) | A lawyer’s view on which gaps are real | A lawyer’s advice, and a regulator told if one has to be |
+| [RISK-07](#risk-07) | The scam controls, and the bank’s written money laundering program | The [scams design](../designs/scams.md) live, and the program written. It’s High once both are working, and the bank’s board decides whether that’s enough |
+| [RISK-09](#risk-09) | Anyone watching at night, managed laptops ([GEX-08](exceptions.md#gex-08)) and clean servers to recover on. Without those servers, core banking and payments could be down for days, and their limit is four hours. With them, the aim is still three days | Someone on call, then a provider, clean servers and managed laptops |
 
 **Left out:** credit, market, liquidity and insurance risk. A real group has them, and CPS 220 asks for them, but finance and actuaries own them and they don’t shape a design.

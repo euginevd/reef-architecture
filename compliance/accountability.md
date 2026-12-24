@@ -12,6 +12,7 @@ Who answers for what under the Financial Accountability Regime. The people are m
 | Chief risk officer | The risk strategy and compliance, and the rules for models and service providers. Challenges both | Group chief executive, and the risk committee |
 | Chief information officer | Technology, the systems critical operations rely on, and the risk from models and suppliers | Group chief executive |
 | Chief information security officer | Security across the group, and incident response | Chief information officer, and the risk committee |
+| Privacy officer | Privacy, and telling people about a data breach | Not set yet |
 | AML/CTF compliance officer | Reef Bank’s money laundering program and its reports | Reef Bank’s chief executive |
 | Head of finance | The accounts, and the group’s financial resources | Group chief executive |
 | Head of people | Hiring, conduct, pay and training | Group chief executive |

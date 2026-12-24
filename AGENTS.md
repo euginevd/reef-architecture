@@ -212,6 +212,8 @@ python3 scripts/test_check.py   # the checks themselves, on good and broken samp
 | registers | Every ID in risk/ and compliance/ is unique. A blank is allowed, and gets listed |
 | exceptions | Each draft ends when the register says it does, and its owner isn’t the one who approves it |
 | obligations | Each one names what covers it, or its gap |
+| testing | Each standard is on the testing page, with its test or as one that has none |
+| designs | Each design names an obligation, and the blueprint it uses lists it |
 | templates | Each form names a policy, standard or page that asks for it, and that exists |
 | headings | No numbered heading on a docs/ page has gone or changed, going by scripts/headings.txt |
 | links | Every link to another file works, and so does the section it points to |

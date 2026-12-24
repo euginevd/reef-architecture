@@ -7,7 +7,7 @@ How Reef Bank’s reports move to the [data platform](../platforms/data.md) befo
 | Step | What happens | By |
 | --- | --- | --- |
 | 1. List | Every report, who uses it and the tables behind it. One nobody has opened in a year isn’t moved | 28 February 2027 |
-| 2. Set up | The bank’s own area on the platform, with an owner, a class and a time limit for each table | 30 June 2027 |
+| 2. Set up | The bank’s own area on the platform, with an owner, a class and a time limit for each table | 31 May 2027 |
 | 3. First reports | A few with no customer names | 30 September 2027 |
 | 4. Reports for regulators | Old and new run side by side for two reporting periods, and the figures have to match | 31 March 2028 |
 | 5. The rest | One team at a time | 31 May 2028 |

@@ -55,6 +55,7 @@ Each system’s business owner, in its file.
 
 - [STD-013.2](../standards/std-013-sign-on.md), for how customers sign in
 - [STD-009.1](../standards/std-009-company-isolation.md), because each company has its own sign-in
+- [OBL-01](../compliance/obligations.md#obl-01), [OBL-11](../compliance/obligations.md#obl-11) and [OBL-27](../compliance/obligations.md#obl-27), for staying up, privacy and access for everyone
 
 ## Expected test results
 

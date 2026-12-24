@@ -46,6 +46,7 @@ The head of finance owns the finance system, and the head of people owns the peo
 
 - [POL-003](../policies/pol-003-access-control.md), clauses 2, 4 and 5
 - [STD-010.3](../standards/std-010-interfaces.md), because finance only gets daily totals
+- [OBL-06](../compliance/obligations.md#obl-06) and [OBL-11](../compliance/obligations.md#obl-11), for staff records
 
 ## Expected test results
 
