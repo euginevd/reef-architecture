@@ -3,7 +3,7 @@ name: Contact centre
 code:
 company: Every company
 owner: Chief information officer
-lifecycle: blueprint
+lifecycle: in use
 runs-on: Bought as a service, in Australia
 data-class: Restricted, health
 recovery-tier: Important

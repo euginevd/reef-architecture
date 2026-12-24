@@ -3,7 +3,7 @@ name: Finance system
 code:
 company: Every company
 owner: Head of finance
-lifecycle: blueprint
+lifecycle: in use
 runs-on: Bought as a service, in Australia
 data-class: Confidential
 recovery-tier: Important
