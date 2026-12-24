@@ -17,7 +17,7 @@ How it works:
 
 1. **Set up:** a new laptop is enrolled before anyone signs in, with encryption, a screen lock and only approved software.
 2. **Checked every time:** Entra ID asks whether the device is healthy before it lets the person in. An old or unencrypted one is refused.
-3. **Watched:** Cortex XDR runs on every laptop and sends its alerts to Sentinel. Purview stops Restricted files leaving ([STD-006](../standards/std-006-data-loss-prevention.md)).
+3. **Watched:** Cortex XDR runs on every laptop and sends its alerts to Sentinel. Purview stops Restricted files leaving ([STD-006](../standards/std-006-data-loss.md)).
 4. **Patched:** by the times in [STD-049](../standards/std-049-vulnerability-management.md).
 5. **Lost:** the person reports it straight away ([POL-005](../policies/pol-005-acceptable-use.md)). It’s signed out and wiped within an hour of the report (*proposed*).
 6. **Overseas:** a device that leaves Australia can’t open Confidential or Restricted data until it’s back (*proposed*). It’s the same rule as for staff who work there ([landing-zones, decision 0081](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0081-overseas-access.md)).
@@ -32,7 +32,7 @@ The chief information security officer (CISO) owns the rule. The head of cloud l
 
 ## Rules it meets
 
-- [STD-050](../standards/std-050-managed-devices.md), [STD-006](../standards/std-006-data-loss-prevention.md), [STD-013](../standards/std-013-single-sign-on.md) and [STD-049](../standards/std-049-vulnerability-management.md)
+- [STD-050](../standards/std-050-managed-devices.md), [STD-006](../standards/std-006-data-loss.md), [STD-013](../standards/std-013-sign-on.md) and [STD-049](../standards/std-049-vulnerability-management.md)
 - [POL-005](../policies/pol-005-acceptable-use.md), for how people use them
 
 ## Expected test results

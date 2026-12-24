@@ -19,8 +19,8 @@ How the group sees trouble, and who acts on it. **Owner:** CISO for security, an
 **The security operations centre** (*proposed*):
 
 - **Weekdays:** a small team in the group watches Sentinel and owns every incident.
-- **Nights and weekends:** a managed provider watches, and rings the group’s person on call. None is named or picked. It would go through the [third-party lifecycle](../docs/third-party-lifecycle.md), then on the register ([Risk 7](../risk/service-providers.md#7-service-providers)).
-- **In Australia only:** the provider’s people work here, because the security logs are Confidential and nobody overseas can read those ([decision 0081](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0081-overseas-access.md)). Customer data is masked before they see it ([STD-012](../standards/std-012-restricted-group-access.md)).
+- **Nights and weekends:** a managed provider watches, and rings the group’s person on call. None is named or picked. It would go through the [third-party lifecycle](../docs/suppliers.md), then on the register ([Risk 7](../risk/service-providers.md#7-service-providers)).
+- **In Australia only:** the provider’s people work here, because the security logs are Confidential and nobody overseas can read those ([decision 0081](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0081-overseas-access.md)). Customer data is masked before they see it ([STD-012](../standards/std-012-group-access.md)).
 
 | From alert to incident | Who |
 | --- | --- |
@@ -32,7 +32,7 @@ How the group sees trouble, and who acts on it. **Owner:** CISO for security, an
 | 6. Review it within five working days ([STD-040](../standards/std-040-incident-response.md)) | Security operations |
 
 - **A project gets:** alerts, health dashboards and scanning from its first day.
-- **Rules:** [STD-012](../standards/std-012-restricted-group-access.md), [STD-038](../standards/std-038-immutable-logging.md) to [STD-040](../standards/std-040-incident-response.md), and [STD-049](../standards/std-049-vulnerability-management.md).
+- **Rules:** [STD-012](../standards/std-012-group-access.md), [STD-038](../standards/std-038-immutable-logging.md) to [STD-040](../standards/std-040-incident-response.md), and [STD-049](../standards/std-049-vulnerability-management.md).
 - **Detail:** [spec/tooling 3](https://github.com/euginevd/landing-zones/blob/main/docs/spec/tooling.md#3-security) and [runbooks/incident-response](https://github.com/euginevd/landing-zones/blob/main/docs/runbooks/incident-response.md) in landing-zones.
 - **Not there yet:** Wiz is still to be switched on, and alerts from AWS and Microsoft Defender don’t reach Sentinel ([Assurance 10](../docs/assurance.md#10-foundations)).
 - **Not known yet:** how fast each kind of alert has to be picked up, and how many people the team has.

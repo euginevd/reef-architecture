@@ -43,7 +43,7 @@ Each system’s business owner, in the table above.
 ## Rules it meets
 
 - [STD-009](../standards/std-009-company-isolation.md), because each company has its own sign-in
-- **No standard covers this yet.** [STD-013](../standards/std-013-single-sign-on.md) is for staff.
+- **No standard covers this yet.** [STD-013](../standards/std-013-sign-on.md) is for staff.
 
 ## Expected test results
 
@@ -51,7 +51,7 @@ No test has been run. A test should show: a password alone is refused, a new pay
 
 ## Not known yet
 
-- **Tool:** not picked. travel-claims already uses Amazon Cognito for its customers, in code. The rest goes through the [third-party lifecycle](../docs/third-party-lifecycle.md).
+- **Tool:** not picked. travel-claims already uses Amazon Cognito for its customers, in code. The rest goes through the [third-party lifecycle](../docs/suppliers.md).
 - Whether each of the four systems is in use, and what each one keeps.
 
 ## Source

@@ -30,4 +30,4 @@ Answers to: [CPS 230](../compliance/rules.md#1-rules), [CPS 234](../compliance/r
 
 Standards: [its row in the README](README.md#pol-002)
 
-The ten rules every agent has to pass are standards, [STD-026](../standards/std-026-agent-ownership.md) to [STD-035](../standards/std-035-agent-kill-switch.md).
+The ten rules every agent has to pass are standards, [STD-026](../standards/std-026-agent-ownership.md) to [STD-035](../standards/std-035-kill-switch.md).

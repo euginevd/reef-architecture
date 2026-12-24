@@ -43,10 +43,9 @@ PHONE = r"(?<![\w-])(?:\+61\s?|0)[2-478](?:[\s-]?\d){8}(?![\w-])"
 CARD = r"(?<![\w-])\d(?:[ -]?\d){12,18}(?![\w-])"
 
 
-def slug(text):
-    """A name as it appears in a file name: lower case, with dashes."""
-    text = re.sub(r"['’]", "", text.lower())
-    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+def short_name(path, file_id):
+    """Whether a file name is its ID, then one or two words, in lower case with dashes."""
+    return re.fullmatch(re.escape(file_id.lower()) + r"(?:-[a-z0-9]+){1,2}\.md", path.name)
 
 
 def front_matter(text):
@@ -172,20 +171,20 @@ class Repo:
                 self.problem("owner", path, f"owner {top.get('owner')!r} isn't one of: {', '.join(sorted(OWNERS))}")
 
     def ids(self):
-        """Each ID is unique, matches its file name, and was never used by a file that's gone."""
+        """Each ID is unique, starts its file name with one or two words after it, and was never used by a file that's gone."""
         seen = {}
         for path, top in self.rule_tops():
             rule_id = top.get("id", "")
             prefix = RULE_FOLDERS[self.name(path).split("/")[0]][1]
             if not re.fullmatch(prefix + r"-\d{3}", rule_id):
                 self.problem("ids", path, f"ID {rule_id!r} should be {prefix} and three digits")
-            if path.stem != slug(f"{rule_id} {top.get('name', '')}"):
-                self.problem("ids", path, f"file name should be {slug(rule_id + ' ' + top.get('name', ''))}.md")
+            if not short_name(path, rule_id):
+                self.problem("ids", path, f"file name should be {rule_id.lower()}, then one or two words")
             seen.setdefault(rule_id, []).append((path, top.get("name")))
         for path in self.decisions:
-            match = re.match(r"(dec-\d{2,})-[a-z0-9-]+\.md$", path.name)
-            if not match:
-                self.problem("ids", path, "file name should be its number and a few plain words, such as dec-04-one-landing-zone.md")
+            match = re.match(r"(dec-\d{2,})-", path.name)
+            if not match or not short_name(path, match[1]):
+                self.problem("ids", path, "file name should be its number, then one or two words, such as dec-04-landing-zone.md")
                 continue
             number = re.search(r"^- \*\*Number:\*\* *(\S+)", path.read_text(encoding="utf-8"), re.M)
             if not number or number[1].lower() != match[1]:
@@ -296,7 +295,7 @@ class Repo:
                 self.problem("decisions", path, f"status {found[2][2]!r} isn't draft, accepted, replaced or ended")
 
     def policies_check(self):
-        """Each policy has every line in the format, its ID matches its file name, and an approved one has a date."""
+        """Each policy has every line in the format, its ID starts its file name, and an approved one has a date."""
         if not self.policies:
             self.problem("policies", "policies/", "has no policies")
         for path in self.policies:
@@ -305,8 +304,8 @@ class Repo:
                 self.problem("policies", path, f"top lines must be {', '.join(POLICY_KEYS)}, in that order")
                 continue
             values = dict(top)
-            if not re.fullmatch(r"POL-\d{3}", values["id"]) or path.name != slug(f"{values['id']} {values['name']}") + ".md":
-                self.problem("policies", path, f"file name should be {slug(values['id'] + ' ' + values['name'])}.md")
+            if not re.fullmatch(r"POL-\d{3}", values["id"]) or not short_name(path, values["id"]):
+                self.problem("policies", path, f"file name should be {values['id'].lower()}, then one or two words")
             for key, value in top:
                 if not value and key != "approved-on":
                     self.problem("policies", path, f"{key} is blank")

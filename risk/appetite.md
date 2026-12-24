@@ -11,7 +11,7 @@ How much risk the group is willing to take. Each company adds its own, and can o
 | Outages | Low | Critical services come back in time | Each tier’s times ([Technology 3](../docs/technology.md#3-recovery-tiers)), and the tolerance levels in [Risk 6](critical-operations.md#6-critical-operations) |
 | Change | Moderate | Worth taking if it’s tested and can be undone | No go-live with a must-fix condition open |
 | Service providers | Low | A supplier is checked first, and can be left | No critical workload without a tested exit plan ([STD-043](../standards/std-043-exit-planning.md)) |
-| Model risk, AI included | Low | AI recommends, and a person decides anything material | No unapproved model ([STD-029](../standards/std-029-approved-models-only.md)) |
+| Model risk, AI included | Low | AI recommends, and a person decides anything material | No unapproved model ([STD-029](../standards/std-029-approved-models.md)) |
 | Financial crime | Very low | Every alert is looked at, and every report goes in on time | No report past its legal deadline |
 | Treating customers unfairly | Very low | Nobody loses out to a wrong or biased decision | No claim declined without a person ([STD-028](../standards/std-028-human-oversight.md)) |
 

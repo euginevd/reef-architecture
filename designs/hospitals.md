@@ -16,7 +16,7 @@ How Health Assist deals with hospitals and Medicare. In Australia this goes thro
 - **Data class:** Restricted, with the health marker. The reply to a hospital has only what it asked for.
 - **Medicare:** Health Assist gets Medicare’s answer, never its records.
 - **If the hub is down:** claims wait in line. Nobody’s care waits on the check, because the hospital can ring the fund (*proposed*).
-- **Bought, not built:** the connection comes with the [health claims system](../systems/health-claims-system.md), and the vendor looks after it.
+- **Bought, not built:** the connection comes with the [health claims system](../systems/health-claims.md), and the vendor looks after it.
 
 ## Who owns it
 

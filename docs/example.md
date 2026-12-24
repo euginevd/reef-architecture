@@ -8,8 +8,8 @@ A single rule, taken from the law to its proof. It’s the quickest way to see h
 | --- | --- | --- |
 | 1. Law | Protect personal information properly | [OBL-11](../compliance/obligations.md#obl-11), from the Privacy Act |
 | 2. Risk | Customer data is stolen, leaked or mixed between companies | [RISK-01](../risk/risks.md#risk-01) |
-| 3. Policy | Every piece of information has a class, and the class decides how it’s treated | [POL-004](../policies/pol-004-data-classification-and-handling.md) |
-| 4. Standard | Confidential and Restricted data is stored and processed in Sydney and Melbourne only | [STD-001](../standards/std-001-customer-data-stays-in-australia.md) |
+| 3. Policy | Every piece of information has a class, and the class decides how it’s treated | [POL-004](../policies/pol-004-data-handling.md) |
+| 4. Standard | Confidential and Restricted data is stored and processed in Sydney and Melbourne only | [STD-001](../standards/std-001-residency.md) |
 | 5. Requirement | Restricted data stays in Sydney and Melbourne | [REQ-02](requirements.md#req-02) |
 | 6. Control | GR-01 allows Sydney, Melbourne and Singapore, and nowhere else. GR-08 keeps Restricted data out of Singapore too | landing-zones, [guardrails.md](https://github.com/euginevd/landing-zones/blob/main/docs/standards/guardrails.md) |
 | 7. Solution | aml-agents only accepts Sydney as its region, and keeps its copies in Melbourne | aml-agents, [variables.tf](https://github.com/euginevd/aml-agents/blob/main/infra/variables.tf) and [providers.tf](https://github.com/euginevd/aml-agents/blob/main/infra/providers.tf) |
@@ -18,4 +18,4 @@ A single rule, taken from the law to its proof. It’s the quickest way to see h
 
 **What isn’t proven:** nobody has tried it in a live cloud. The checks run on made-up plans, and the workflows that would run them on a real change are switched off. There’s no test date here, because none is recorded.
 
-**What following it turned up:** [STD-001](../standards/std-001-customer-data-stays-in-australia.md) covers Confidential data as well as Restricted. In landing-zones, Confidential data in Singapore is refused when a team asks for its accounts, but GR-08 in the cloud only covers Restricted. So one layer is missing. The fix is a change to a guardrail, so it needs its own go-ahead.
+**What following it turned up:** [STD-001](../standards/std-001-residency.md) covers Confidential data as well as Restricted. In landing-zones, Confidential data in Singapore is refused when a team asks for its accounts, but GR-08 in the cloud only covers Restricted. So one layer is missing. The fix is a change to a guardrail, so it needs its own go-ahead.

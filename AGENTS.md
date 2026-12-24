@@ -4,7 +4,7 @@ For coding agents working in this repo, and the people who work with them. It’
 
 ## Rules for agents
 
-1. **Merge your own pull request once every check passes,** and never before. That’s Eugine’s choice of 24 December 2026, for this repo. [STD-025](standards/std-025-coding-agents-never-merge.md) says the opposite and stays the group’s rule, so this is listed as [GEX-01](risk/exceptions.md#gex-01). An agent’s merge signs nothing.
+1. **Merge your own pull request once every check passes,** and never before. That’s Eugine’s choice of 24 December 2026, for this repo. [STD-025](standards/std-025-coding-agents.md) says the opposite and stays the group’s rule, so this is listed as [GEX-01](risk/exceptions.md#gex-01). An agent’s merge signs nothing.
 2. **Never invent a fact.** If something isn’t known, leave it blank and list it in the pull request. A blank in systems/, risk/ or compliance/ is fine. A guess isn’t.
 3. **Keep the mark.** Anything marked *proposed* keeps that mark until Eugine agrees to it.
 4. **Write it once.** Each fact has one home. Link to it from anywhere else.
@@ -37,7 +37,7 @@ For coding agents working in this repo, and the people who work with them. It’
 
 arch-desk reads every file in principles/, standards/ and patterns/, so keep anything that isn’t a rule out of those three. That includes a README.
 
-- **Names with numbers:** “[Vision 1](docs/vision.md#1-principles)” means section 1 of docs/vision.md, and so on. Always make it a link. “[Standards 6](docs/standards.md#standards-6)” is a row in docs/standards.md. “[Risk 4](risk/risks.md#4-risks)” and “[Compliance 2](compliance/obligations.md#2-obligations)” are sections in those folders, so a file there can start at 4. “[Templates 4](templates/privacy-impact-assessment.md)” is a form.
+- **Names with numbers:** “[Vision 1](docs/vision.md#1-principles)” means section 1 of docs/vision.md, and so on. Always make it a link. “[Standards 6](docs/standards.md#standards-6)” is a row in docs/standards.md. “[Risk 4](risk/risks.md#4-risks)” and “[Compliance 2](compliance/obligations.md#2-obligations)” are sections in those folders, so a file there can start at 4. “[Templates 4](templates/privacy-impact.md)” is a form.
 - **Headings with numbers:** one on a docs/ page never changes, because the handbook and other repos link to it. If its words move, the heading stays with a pointer to their new home. A new one also goes in [scripts/headings.txt](scripts/headings.txt).
 - **Requirements** aren’t rules by themselves. Each one is checked through the rules listed in [Requirements 1](docs/requirements.md#1-coverage).
 - **Tools:** the choices already have records in the landing-zones repo, so link to those and don’t copy them.
@@ -65,7 +65,7 @@ Fails: customer notes go to an AI model in another country.
 ```
 
 - **ID:** PRI for a principle, STD for a standard and PAT for a pattern, then three digits. It never changes, and is never used twice.
-- **File name:** the ID and the name, in lower case with dashes, such as `std-001-customer-data-stays-in-australia.md`.
+- **File name:** the ID, then one or two words, in lower case with dashes, such as `std-001-residency.md`. The title can be longer.
 - **Owner:** Chief information security officer, Chief risk officer or Architecture review board.
 - **Type:** principle, standard or pattern, to match the folder.
 - **Strength:** must or should.
@@ -97,7 +97,7 @@ Answers to: the rules in compliance/ that it meets.
 Standards: a link to its row in the README.
 ```
 
-- **File name:** the ID and the name, in lower case with dashes, such as `pol-003-access-control.md`.
+- **File name:** the ID, then one or two words, in lower case with dashes, such as `pol-003-access-control.md`. The title can be longer.
 - **Status:** draft, in use or approved. An approved one needs an approval date, and only a real approval gives it one.
 - **The rest:** [Policies 3](policies/README.md#3-format) has it. A new standard also goes under its policy in [Policies 13](policies/README.md#13-coverage).
 
@@ -132,7 +132,7 @@ Agents that triage money laundering alerts, with an analyst deciding each one.
 
 ## Records
 
-Each decision is one file, named by its number and a few plain words, such as `dec-04-one-landing-zone.md`. It starts with the same five lines:
+Each decision is one file, named by its number and a few plain words, such as `dec-04-landing-zone.md`. It starts with the same five lines:
 
 ```
 # DEC-04: One landing zone
@@ -178,11 +178,11 @@ python3 scripts/test_check.py   # the checks themselves, on good and broken samp
 | parts | Every rule file has its five top lines, the rule, one “Why”, one “Passes” and one “Fails” |
 | kind | The type matches the folder, and the strength is must or should |
 | owner | It’s one of the three roles that own rules |
-| ids | Each one is unique, matches its file name, and was never used by a file that’s gone |
+| ids | Each one is unique, starts its file name with one or two words after it, and was never used by a file that’s gone |
 | requirements | All 11 have at least one rule, each rule named there exists, and every need in Security 3.1 leads to one |
 | systems | Every line in the format is there. A blank is allowed, and gets listed |
 | decisions | Each record starts with the five lines |
-| policies | Each one has every line in the format, its ID matches its file name, and an approved one has an approval date |
+| policies | Each one has every line in the format, its ID starts its file name, and an approved one has an approval date |
 | coverage | Every standard is listed once in policies/README.md, under a policy or under “No policy” |
 | registers | Every ID in risk/ and compliance/ is unique. A blank is allowed, and gets listed |
 | obligations | Each one names what covers it, or its gap |

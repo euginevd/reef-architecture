@@ -69,7 +69,7 @@ This is the account check in [Application 2.1](../reference/account-check.md), t
 | Requirements | Meets [REQ-01](requirements.md#req-01) with one narrow, approved interface. Evidence level: designed | All four tests in [Application 2.1](../reference/account-check.md) have dated results |
 | Tools and models | Uses the platform’s hub and firewall, with no AI model | Nothing new was added |
 | AI policy | Doesn’t apply, because there’s no agent | Still doesn’t apply |
-| Decisions | Not asked until review 2 | The bank answers only yes or no, as [DEC-01](../decisions/dec-01-the-bank-answers-yes-or-no.md) says ([Decisions 3](../decisions/dec-01-the-bank-answers-yes-or-no.md)) |
+| Decisions | Not asked until review 2 | The bank answers only yes or no, as [DEC-01](../decisions/dec-01-bank-answers.md) says ([Decisions 3](../decisions/dec-01-bank-answers.md)) |
 | Residual risk, the risk left after the controls | Low: someone guesses account numbers | The system owner has accepted it ([Risk 3.1](../risk/strategy.md#31-sign-off)) |
 | Outcome | Example: go, with one must-fix condition. The bank’s system owner sets UnderCover’s daily cap before the build starts. The proof is the cap, written into the design | Go if every test passes and the condition is closed. Otherwise, not yet |
 

@@ -23,7 +23,7 @@ BROKEN = {
     "kind": ("kind", "type is 'pattern'"),
     "owner": ("owner", "owner 'The office dog'"),
     "ids": ("ids", "STD-002 is already used by"),
-    "ids-file-name": ("ids", "file name should be std-003-bins-are-emptied.md"),
+    "ids-file-name": ("ids", "file name should be std-003, then one or two words"),
     "requirements": ("requirements", "REQ-10 names STD-099, which doesn't exist"),
     "requirements-none": ("requirements", "REQ-10 has no rule"),
     "requirements-need": ("requirements", "the need 'Bounded' has no requirement"),
@@ -31,7 +31,7 @@ BROKEN = {
     "decisions": ("decisions", "must start with"),
     "policies": ("policies", "must have Purpose, Covers"),
     "policies-approved": ("policies", "has no approval date"),
-    "policies-file-name": ("policies", "file name should be pol-002-clean-office.md"),
+    "policies-file-name": ("policies", "file name should be pol-002, then one or two words"),
     "coverage": ("coverage", "STD-002 must be listed once, and is listed 0 times"),
     "coverage-twice": ("coverage", "STD-002 must be listed once, and is listed 2 times"),
     "registers": ("registers", "RISK-01 is already used"),
@@ -67,11 +67,11 @@ def retired_id(folder):
     git(folder, "init")
     git(folder, "add", ".")
     git(folder, "commit", "-m", "good")
-    old = folder / "standards/std-002-lights-are-off.md"
+    old = folder / "standards/std-002-lights-off.md"
     text = old.read_text(encoding="utf-8")
     old.unlink()
     git(folder, "commit", "-am", "delete a rule")
-    (folder / "standards/std-002-fans-are-off.md").write_text(text.replace("Lights are off", "Fans are off"), encoding="utf-8")
+    (folder / "standards/std-002-fans-off.md").write_text(text.replace("Lights are off", "Fans are off"), encoding="utf-8")
 
 
 def key(folder):

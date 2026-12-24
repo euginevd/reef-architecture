@@ -4,37 +4,37 @@ The group’s own choices, and why. Each platform and solution keeps its own in 
 
 ## Records
 
-Eugine’s choices of 21 to 24 December 2026. [DEC-01](dec-01-the-bank-answers-yes-or-no.md) is an example, and stays a draft.
+Eugine’s choices of 21 to 24 December 2026. [DEC-01](dec-01-bank-answers.md) is an example, and stays a draft.
 
 | Number | Decision | Status |
 | --- | --- | --- |
-| [DEC-01](dec-01-the-bank-answers-yes-or-no.md) | The bank answers yes or no | Draft, example only |
-| [DEC-02](dec-02-one-fictional-group.md) | One fictional group | Accepted |
+| [DEC-01](dec-01-bank-answers.md) | The bank answers yes or no | Draft, example only |
+| [DEC-02](dec-02-one-group.md) | One fictional group | Accepted |
 | [DEC-03](dec-03-three-companies.md) | Three companies | Accepted |
-| [DEC-04](dec-04-one-landing-zone.md) | One landing zone | Accepted |
-| [DEC-05](dec-05-companies-are-outsiders-to-each-other.md) | Companies are outsiders to each other | Accepted |
-| [DEC-06](dec-06-ai-models-denied-by-default.md) | AI models denied by default | Accepted |
-| [DEC-07](dec-07-group-facts-live-here.md) | Group facts live here | Accepted |
+| [DEC-04](dec-04-landing-zone.md) | One landing zone | Accepted |
+| [DEC-05](dec-05-outsiders.md) | Companies are outsiders to each other | Accepted |
+| [DEC-06](dec-06-ai-models.md) | AI models denied by default | Accepted |
+| [DEC-07](dec-07-group-facts.md) | Group facts live here | Accepted |
 | [DEC-08](dec-08-no-glossary.md) | No glossary | Accepted |
-| [DEC-09](dec-09-repo-name-and-folders.md) | Repo name and folders | Accepted |
-| [DEC-10](dec-10-start-from-the-team-template.md) | Start from the team template | Accepted |
-| [DEC-11](dec-11-arch-desk-reviews-designs.md) | arch-desk reviews designs | Accepted |
-| [DEC-12](dec-12-irap-doesnt-apply.md) | IRAP doesn’t apply | Accepted |
-| [DEC-13](dec-13-very-low-appetite-for-sharing-customer-data.md) | Very low appetite for sharing customer data | Accepted |
-| [DEC-14](dec-14-methods-named-only-as-sources.md) | Methods named only as sources | Accepted |
-| [DEC-15](dec-15-common-architecture-names.md) | Common architecture names | Accepted |
-| [DEC-16](dec-16-business-led-security.md) | Business-led security | Accepted |
+| [DEC-09](dec-09-folders.md) | Repo name and folders | Accepted |
+| [DEC-10](dec-10-team-template.md) | Start from the team template | Accepted |
+| [DEC-11](dec-11-arch-desk.md) | arch-desk reviews designs | Accepted |
+| [DEC-12](dec-12-irap.md) | IRAP doesn’t apply | Accepted |
+| [DEC-13](dec-13-sharing.md) | Very low appetite for sharing customer data | Accepted |
+| [DEC-14](dec-14-methods.md) | Methods named only as sources | Accepted |
+| [DEC-15](dec-15-common-names.md) | Common architecture names | Accepted |
+| [DEC-16](dec-16-business-led.md) | Business-led security | Accepted |
 | [DEC-17](dec-17-seven-attributes.md) | Seven attributes | Accepted |
-| [DEC-18](dec-18-rules-here-builds-elsewhere.md) | Rules here, builds elsewhere | Accepted |
-| [DEC-19](dec-19-only-the-pipeline-makes-changes.md) | Only the pipeline makes changes | Accepted |
-| [DEC-20](dec-20-the-group-holds-its-own-keys.md) | The group holds its own keys | Accepted |
-| [DEC-21](dec-21-logs-kept-for-seven-years.md) | Logs kept for seven years | Accepted |
-| [DEC-22](dec-22-old-cryptography-gone-by-2030.md) | Old cryptography gone by 2030 | Accepted |
-| [DEC-23](dec-23-risk-levels-not-scores.md) | Risk levels, not scores | Accepted |
-| [DEC-24](dec-24-no-iso-27001-certification.md) | No ISO 27001 certification | Accepted |
-| [DEC-25](dec-25-one-master-copy.md) | One master copy | Accepted |
+| [DEC-18](dec-18-rules-here.md) | Rules here, builds elsewhere | Accepted |
+| [DEC-19](dec-19-pipeline-only.md) | Only the pipeline makes changes | Accepted |
+| [DEC-20](dec-20-own-keys.md) | The group holds its own keys | Accepted |
+| [DEC-21](dec-21-logs.md) | Logs kept for seven years | Accepted |
+| [DEC-22](dec-22-cryptography.md) | Old cryptography gone by 2030 | Accepted |
+| [DEC-23](dec-23-risk-levels.md) | Risk levels, not scores | Accepted |
+| [DEC-24](dec-24-iso-27001.md) | No ISO 27001 certification | Accepted |
+| [DEC-25](dec-25-master-copy.md) | One master copy | Accepted |
 
-[DEC-16](dec-16-business-led-security.md) to [DEC-24](dec-24-no-iso-27001-certification.md) are the choices behind the group’s security design.
+[DEC-16](dec-16-business-led.md) to [DEC-24](dec-24-iso-27001.md) are the choices behind the group’s security design.
 
 These parts are *proposed*: the numbers, the file names, the owners, how long each one is good for, and any reason marked that way in its record.
 

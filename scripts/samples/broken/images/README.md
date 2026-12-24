@@ -1,5 +1,5 @@
 # A made-up office
 
-This is the good sample. [The first rule](standards/std-001-doors-are-locked.md) and [the coverage](docs/requirements.md#1-coverage).
+This is the good sample. [The first rule](standards/std-001-doors-locked.md) and [the coverage](docs/requirements.md#1-coverage).
 
 ![](docs/images/door.svg)
