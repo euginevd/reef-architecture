@@ -28,6 +28,6 @@ We commit to:
 
 Answers to: [CPS 230](../compliance/rules.md#1-rules), [CPS 234](../compliance/rules.md#1-rules), [the Privacy Act](../compliance/rules.md#1-rules) and [APRA’s letter on AI](https://www.claytonutz.com/insights/2026/may/apras-ai-letter-a-shift-from-framework-to-targeted-expectations). It’s based on Australia’s AI Ethics Principles.
 
-Standards: [its row in the README](README.md#pol-002)
+Risks: [RISK-05](../risk/risks.md#risk-05) and [RISK-08](../risk/risks.md#risk-08)
 
-The ten rules every agent has to pass are standards, [STD-026](../standards/std-026-agent-ownership.md) to [STD-035](../standards/std-035-kill-switch.md).
+Standards: [STD-026](../standards/std-026-agent-ownership.md), [STD-028](../standards/std-028-human-oversight.md), [STD-029](../standards/std-029-approved-models.md), [STD-031](../standards/std-031-agent-evaluation.md), [STD-033](../standards/std-033-agent-traceability.md), [STD-035](../standards/std-035-kill-switch.md) and [STD-036](../standards/std-036-prompt-injection.md)

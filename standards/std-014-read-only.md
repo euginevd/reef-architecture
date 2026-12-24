@@ -1,13 +1,15 @@
 ---
 id: STD-014
-name: Read-only access
+name: Privileged access
 owner: Chief information security officer
 type: standard
 strength: must
 ---
 
-People have read-only access to the cloud outside Sandbox. Changes go through the pipeline.
+1. **Read-only (must):** people have read-only access to the cloud outside Sandbox. Changes go through the pipeline.
+2. **Least privilege (must):** managers approve access and review it every quarter. Admin roles last only as long as the job.
+3. **Emergency access (must):** break-glass accounts are for when sign-in or the pipeline is down, and every use raises an alarm.
 
-Why: a stolen login can’t change anything.  
-Passes: an engineer reads a setting in prod, and changes it in Git.  
-Fails: an engineer changes a prod setting in the console.
+Why: a stolen login can’t change anything, old access doesn’t build up, and people can still fix an outage.  
+Passes: an engineer changes a prod setting in Git, an admin role ends by itself, and security gets an alert when a break-glass account is used.  
+Fails: an engineer changes prod in the console, ten people hold a standing admin role, or a break-glass account is used for a routine change.

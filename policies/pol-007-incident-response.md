@@ -26,4 +26,6 @@ We commit to:
 
 Answers to: [CPS 230](../compliance/rules.md#1-rules), [CPS 234](../compliance/rules.md#1-rules), [the Privacy Act](../compliance/rules.md#1-rules) and the [Cyber Security Act](../compliance/rules.md#1-rules).
 
-Standards: [its row in the README](README.md#pol-007)
+Risks: [RISK-06](../risk/risks.md#risk-06) and [RISK-09](../risk/risks.md#risk-09)
+
+Standards: [STD-040](../standards/std-040-incident-response.md)

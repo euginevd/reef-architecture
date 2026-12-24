@@ -38,7 +38,7 @@ Every control starts from a risk or goal the business has, and ends in proof:
 
 | You are | Read first |
 | --- | --- |
-| Designing a solution | [Vision](docs/vision.md), the [standards](docs/standards.md), [Technology](docs/technology.md) and the [reference designs](reference) |
+| Designing a solution | [Vision](docs/vision.md), the [standards](docs/standards.md), [Technology](docs/technology.md) and the [blueprints](blueprints/README.md) |
 | In security | [POL-001](policies/pol-001-information-security.md), then [Security](docs/security.md) and how controls are [tested](compliance/testing.md#5-testing) |
 | In risk or audit | The [policies](policies/README.md), [risks](risk/risks.md) and [obligations](compliance/obligations.md), then [Assurance](docs/assurance.md) |
 | Holding an idea, or something to buy | [Approvals](docs/approvals.md), then the [third-party lifecycle](docs/suppliers.md) if it’s a purchase |
@@ -53,12 +53,21 @@ Every control starts from a risk or goal the business has, and ends in proof:
   <img src="docs/images/library.svg" alt="Every policy is made real by a standard, a design and proof" width="100%">
 </p>
 
+Read it from the top down. Each part is there because of the ones above it.
+
 | Part | What it holds |
 | --- | --- |
-| **Govern** | [Nine policies](policies/README.md), the [risk registers](risk/strategy.md) and the [laws and obligations](compliance/rules.md) |
-| **Rules** | [Eight principles](principles), [50 standards](docs/standards.md) and the [approved patterns](patterns) |
-| **Design** | [Architecture](docs), [reference designs](reference) to copy, the group’s [own designs](designs) and its [shared platforms](platforms) |
-| **Run** | [One file for each system](systems), the [decisions](decisions/README.md) and why, and [twelve forms](templates/README.md) for projects |
+| 1. [Risk](risk/README.md) | What could go wrong, how much is all right, and who owns it |
+| 2. [Policies](policies/README.md) | What the group commits to |
+| 3. [Compliance](compliance/README.md) | The laws, and who shows each one is met |
+| 4. [Principles](docs/vision.md#1-principles) | What the group believes, in ten |
+| 5. [Standards](docs/standards.md) | The 30 rules a design has to meet |
+| 6. [Patterns](docs/standards.md#patterns) | Twelve approved ways to solve one problem |
+| 7. [Blueprints](blueprints/README.md) | Seven whole designs to copy |
+| 8. [Decisions](decisions/README.md) | What the group chose, and why |
+| 9. [Designs](designs/README.md) | How each system or service is put together |
+
+**Supporting folders:** the shared [platforms](platforms/README.md), the list of [systems](systems/README.md), ten [templates](templates/README.md) for projects, and the [docs](docs/README.md) that hold the architecture and how it’s run.
 
 Each rule is one short file with an owner, a reason, an example that passes and one that fails. [STD-001](standards/std-001-residency.md) is a good first one. A **must** holds up a design until it’s fixed or has an [exception](risk/exceptions.md#5-exceptions). A **should** can wait, with a condition and a date.
 
@@ -67,8 +76,8 @@ Each rule is one short file with an owner, a reason, an example that passes and 
 - **Real:** The laws, the code in the linked repos, and the evidence levels.
 - **Fictional:** The group, its people, its figures and the systems it runs.
 - **Tested with mocks:** The platform’s controls. None has run in a live cloud yet ([evidence levels](docs/assurance.md#2-evidence-levels)).
-- **Only designed:** The account check between two companies, and what’s in [designs/](designs). The systems those pages cover can still be in use, and [each one’s file](systems) says so.
-- **Not approved:** Eight of the nine policies are drafts, and no board has approved anything. [What’s still proposed](docs/proposed.md) lists the rest.
+- **Only designed:** The account check between two companies, three of the seven blueprints, the API gateway and what’s in [designs/](designs/README.md). The systems those pages cover can still be in use, and [each one’s file](systems/README.md) says so.
+- **Not approved:** Nine of the ten policies are drafts, and no board has approved anything. [What’s still proposed](docs/proposed.md) lists the rest.
 
 A blank in a register means nobody has settled it yet.
 
@@ -82,6 +91,6 @@ A blank in a register means nobody has settled it yet.
    python3 scripts/check.py
    ```
 
-4. **Open a pull request.** The checks run again, and the rule’s owner approves it. Eugine stands in for every owner (*proposed*). A coding agent can merge its own once the checks pass, which is a [listed exception](risk/exceptions.md#gex-01).
+4. **Open a pull request.** The checks run again, and the rule’s owner approves it. The enterprise architect stands in for every owner. A coding agent can merge its own once the checks pass, which is a [listed exception](risk/exceptions.md#gex-01).
 
 [MIT licence](LICENSE)

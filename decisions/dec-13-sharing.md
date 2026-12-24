@@ -2,9 +2,9 @@
 
 - **Number:** DEC-13
 - **Owner:** Enterprise architect
-- **Status:** Accepted
+- **Status:** Replaced
 - **Signed by:** Eugine, by merging the pull request that adds this record
-- **Good until:** A new decision replaces it
+- **Good until:** 24 December 2026, when it was joined into [DEC-23](dec-23-risk-levels.md)
 
 ## We chose
 
@@ -12,4 +12,4 @@ The risk appetite is very low for customer data reaching another company ([Conte
 
 ## Why
 
-Trust and a clean record are two of the group’s goals. *This reason is proposed.*
+Trust and a clean record are two of the group’s goals.

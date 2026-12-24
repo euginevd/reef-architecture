@@ -9,6 +9,9 @@ data-class: Restricted
 recovery-tier: Critical
 yearly-cost: 24000000
 end-of-life: 2031-06-30
+plan: replace
 ---
 
-See also: [Open banking](../designs/sharing.md).
+Holds the bank’s accounts, deposits and their transactions, and works out interest.
+
+See also: [Replacing core banking](../designs/core-banking.md) and [Open banking](../designs/sharing.md).

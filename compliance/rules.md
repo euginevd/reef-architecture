@@ -1,6 +1,6 @@
 # Rules
 
-The laws and rules each company has to meet, what covers each one, and how the group would prove it. The first five rules, the APRA deadlines and the data breach one were already here. Everything else is *proposed*, and was checked online on 24 December 2026. It’s a map for architects and not legal advice, so a real group’s lawyers would confirm it.
+The laws and rules each company has to meet. They were checked online on 24 December 2026.
 
 ## 1. Rules
 
@@ -17,6 +17,7 @@ The laws and rules each company has to meet, what covers each one, and how the g
 | Scams Prevention Framework | Yes, mostly from 1 July 2027 | No | No |
 | Consumer Data Right, sharing a customer’s data when they ask | Yes | No | No |
 | Corporations Act 2001, the financial services licence | Yes | Yes, its own licence or its underwriter’s | Not checked |
+| National Consumer Credit Protection Act 2009, lending responsibly | Yes | No | No |
 | Private Health Insurance Act 2007 | No | No | Yes |
 | Payment Card Industry Data Security Standard (PCI DSS), a card scheme rule and not a law | Yes | Customers pay on a payment company’s own page, so the card number never reaches it ([Card data](../designs/cards.md)) | The same as UnderCover |
 

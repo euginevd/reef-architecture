@@ -1,6 +1,6 @@
 # Customer channels
 
-How customers reach each company, and how it knows it’s them. The four systems below are in use. How they sign customers in is a *proposed* design, and that part hasn’t been built, tested or approved by anyone.
+How customers reach each company, and how it knows it’s them. The four systems below are in use. How they sign customers in is a new design, and that part hasn’t been built, tested or approved by anyone.
 
 ![Whichever way a customer comes in, the same check happens before anything risky](../docs/images/channels.svg)
 
@@ -23,9 +23,7 @@ All four are in use. Digital banking is Critical because it’s how most payment
 
 **Signing in:**
 
-- **One sign-in for each company.** A customer of two companies has two, because the companies are kept apart ([STD-009](../standards/std-009-company-isolation.md)).
-- **A passkey first.** The app’s own approval comes next, and a texted code is the last resort. A password by itself is never enough.
-- **Check again for the risky things:** paying someone new, a big payment, changing a phone number or address, and sharing data.
+- **The same way everywhere:** [PAT-003](../patterns/pat-003-sign-in.md) says how, from the passkey to the second check for risky things. A customer of two companies has two sign-ins, because the companies are kept apart.
 - **On the phone:** the contact centre sends a prompt to the app. Without the app, the customer answers questions and can’t do the risky things on that call.
 - **Never asked:** staff never ask a customer for a password or a code, and every channel says so.
 - **No smartphone, or locked out:** the customer can go to a branch with ID, or ring. Nobody has to have an app.
@@ -40,14 +38,20 @@ All four are in use. Digital banking is Critical because it’s how most payment
 - **Open banking ([design](../designs/sharing.md)):** the yes and the dashboard are in the bank’s app, with this sign-in.
 - **Card data ([design](../designs/cards.md)):** the app shows the last four digits only, and a contact centre call never records a full card number.
 
+## What it uses
+
+- **Blueprint:** [Web app](../blueprints/web-app.md), for anything new.
+- **Patterns:** [PAT-003](../patterns/pat-003-sign-in.md).
+- **Standards:** [STD-009.1](../standards/std-009-company-isolation.md), [STD-013.2](../standards/std-013-sign-on.md) and [STD-019](../standards/std-019-private.md).
+
 ## Who owns it
 
 Each system’s business owner, in the table above.
 
 ## Rules it meets
 
-- [STD-009](../standards/std-009-company-isolation.md), because each company has its own sign-in
-- **No standard covers this yet.** [STD-013](../standards/std-013-sign-on.md) is for staff.
+- [STD-013.2](../standards/std-013-sign-on.md), for how customers sign in
+- [STD-009.1](../standards/std-009-company-isolation.md), because each company has its own sign-in
 
 ## Expected test results
 

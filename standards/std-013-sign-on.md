@@ -1,13 +1,14 @@
 ---
 id: STD-013
-name: Single sign-on
+name: Sign-in
 owner: Chief information security officer
 type: standard
 strength: must
 ---
 
-Staff use Microsoft Entra ID, with a passkey.
+1. **Staff (must):** they use Microsoft Entra ID, with a passkey.
+2. **Customers (must):** a passkey comes first, and a password alone is never enough. Anything risky, such as paying someone new, needs a second check. Each company has its own sign-in. [PAT-003](../patterns/pat-003-sign-in.md) shows how.
 
-Why: when someone leaves, one switch removes all their access.  
-Passes: the app has no passwords of its own.  
-Fails: the app keeps its own user names and passwords.
+Why: one switch removes a leaver’s access, and a stolen password doesn’t open a customer’s account.  
+Passes: the app has no staff passwords of its own, and a customer’s new payee asks for a second check.  
+Fails: the app keeps its own staff passwords, or a customer gets in with a password alone.

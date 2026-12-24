@@ -18,9 +18,11 @@ How the group knows its controls work, and how often each one is tested over a y
 | Exit plans for critical workloads | Rehearsed | Yearly | Each app’s team |
 | Interfaces between companies | Reviewed for whether they’re still needed | Yearly | The interface’s owner |
 | Security controls, design and operation | An independent specialist tests a sample | Yearly | Someone who didn’t build them |
+| Anything customers can reach | A penetration test, where a specialist tries to break in | Before a new one goes live, then yearly | An outside tester |
+| Staff, on spotting an attack | Security training, with practice phishing emails ([POL-005.7](../policies/pol-005-acceptable-use.md)) | On joining, then yearly. Practice emails run in between | CISO’s team, with the head of people |
 | This plan, the policies and the risk approach | Reviewed | Yearly | Internal audit |
 
-The practice incident, the last five rows and the “Who tests” column are *proposed*. A test that fails goes to the control’s owner. If it can’t be fixed in time, the board hears about it, and APRA may need to ([Compliance 3](deadlines.md#3-deadlines)).
+A test that fails goes to the control’s owner. If it can’t be fixed in time, the board hears about it, and APRA may need to ([Compliance 3](deadlines.md#3-deadlines)).
 
 ## 6. Evidence
 

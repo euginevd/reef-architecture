@@ -9,6 +9,7 @@ data-class: Restricted, tipping-off
 recovery-tier: Important
 yearly-cost: 194400
 end-of-life: 2027-09-22
+plan: keep
 ---
 
 Agents that triage money laundering alerts, with an analyst deciding each one.

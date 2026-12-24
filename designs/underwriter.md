@@ -1,6 +1,6 @@
 # UnderCover and its underwriter
 
-UnderCover sells the insurance and handles the claims. A larger insurer, the underwriter, carries the risk and pays. It’s made up and has no name. The design is *proposed*, apart from what a law or a scheme asks for. Nothing here has been built, tested or approved by anyone.
+UnderCover sells the insurance and handles the claims. A larger insurer, the underwriter, carries the risk and pays. It’s made up and has no name. Nobody has agreed to the design yet, apart from what a law or a scheme asks for. Nothing here has been built, tested or approved by anyone.
 
 ## Design
 
@@ -13,9 +13,15 @@ UnderCover sells the insurance and handles the claims. A larger insurer, the und
 
 - **How:** one interface, from UnderCover to the underwriter only, through the platform’s hub and firewall. Both sides sign in with their own identity, and every message is logged. No email and no spreadsheets.
 - **What comes back:** a yes or no on a big claim, and changes to the policy wording.
-- **Agreement:** it says what’s shared, who can approve how much, and what happens to the data at the end. The underwriter goes on the register, because it’s one of the suppliers to assess next ([Risk 7](../risk/service-providers.md#7-service-providers)).
+- **Agreement:** it says what’s shared, who can approve how much, and what happens to the data at the end. The underwriter is on the register as [SUP-08](../risk/service-providers.md#sup-08), and it hasn’t been assessed yet.
 
-**Medical details, decided by Eugine on 24 December 2026:** the underwriter can see them, but only for the one claim it has to decide. Its assessor reads it inside UnderCover’s own app, with a sign-in UnderCover controls. Nothing is sent or copied, and every look is logged. The details never leave UnderCover, so [STD-011](../standards/std-011-no-sharing.md) holds as it is.
+**Medical details, decided by the enterprise architect on 24 December 2026:** the underwriter can see them, but only for the one claim it has to decide. Its assessor reads it inside UnderCover’s own app, with a sign-in UnderCover controls. Nothing is sent or copied, and every look is logged. The details never leave UnderCover, so [STD-010.2](../standards/std-010-interfaces.md) holds as it is.
+
+## What it uses
+
+- **Blueprint:** [API service](../blueprints/api-service.md).
+- **Patterns:** [PAT-004](../patterns/pat-004-zero-trust.md) for the underwriter’s assessor, [PAT-005](../patterns/pat-005-api-gateway.md) and [PAT-011](../patterns/pat-011-safe-failure.md).
+- **Standards:** [STD-010](../standards/std-010-interfaces.md), [STD-015](../standards/std-015-credentials.md), [STD-018.1](../standards/std-018-trusted-access.md), [STD-042](../standards/std-042-supplier-risk.md) and [STD-051](../standards/std-051-apis.md).
 
 ## Who owns it
 
@@ -23,7 +29,6 @@ UnderCover’s head of claims operations.
 
 ## Rules it meets
 
-- [STD-010](../standards/std-010-interfaces.md), [STD-011](../standards/std-011-no-sharing.md) and [STD-042](../standards/std-042-supplier-risk.md)
 - [POL-006](../policies/pol-006-service-providers.md), because the underwriter is a supplier too
 
 ## Expected test results

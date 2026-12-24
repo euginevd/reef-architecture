@@ -2,9 +2,9 @@
 
 - **Number:** DEC-22
 - **Owner:** Enterprise security architect
-- **Status:** Accepted
+- **Status:** Replaced
 - **Signed by:** Eugine, by merging the pull request that adds this record
-- **Good until:** A new decision replaces it
+- **Good until:** 24 December 2026, when it was joined into [DEC-20](dec-20-own-keys.md)
 
 ## We chose
 

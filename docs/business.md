@@ -12,7 +12,7 @@ Every new project names the capability it serves. It doesn’t need a new compan
 
 ### 1.1 Maturity
 
-The same map as a heat map, showing how well each capability works today and where it needs to be. Every rating is proposed, for the companies to agree.
+The same map as a heat map, showing how well each capability works today and where it needs to be. The ratings are for the companies to agree.
 
 - **Basic:** mostly by hand, or done differently each time.
 - **Steady:** done the same way each time, with the right tools.
@@ -21,7 +21,9 @@ The same map as a heat map, showing how well each capability works today and whe
 | Capability | Company | Current | Target | What moves it |
 | --- | --- | --- | --- | --- |
 | Financial crime | Reef Bank | Basic | Strong | aml-agents |
-| Deposits, lending and payments | Reef Bank | Steady | Steady | Nothing planned |
+| Deposits | Reef Bank | Steady | Strong | New core banking, one product at a time ([DEC-27](../decisions/dec-27-core-banking.md)) |
+| Lending | Reef Bank | Steady | Strong | The [lending design](../designs/lending.md), then loan accounts on new core banking |
+| Payments | Reef Bank | Steady | Strong | Scam checks and faster reversals ([Scams](../designs/scams.md)). The system itself stays for now ([DEC-30](../decisions/dec-30-own-centres.md)) |
 | Claims | UnderCover | Basic | Strong | travel-claims |
 | Policy sales, customer service and underwriter liaison | UnderCover | Steady | Steady | Nothing planned |
 | Extras claims | Health Assist | Basic | Strong | health-assist, once it has a business case |
@@ -31,7 +33,8 @@ The same map as a heat map, showing how well each capability works today and whe
 | Cloud platform and AI platform | Group | Basic | Strong | landing-zones |
 | Security | Group | Steady | Strong | The path to 3 in [Assurance 10](assurance.md#10-foundations) |
 | Software delivery | Group | Steady | Strong | The landing-zones workflows, once they’re on |
-| Data platform and IT operations | Group | Steady | Steady | Nothing planned |
+| Data platform | Group | Basic | Strong | The data warehouse’s move to the new platform ([DEC-28](../decisions/dec-28-data-warehouse.md)) |
+| IT operations | Group | Steady | Steady | Nothing planned |
 | Finance, risk, legal, people, procurement and audit | Group | Steady | Steady | Nothing planned |
 
 ## 2. Banking names

@@ -12,4 +12,4 @@ Every AI model is denied by default, and only approved ones are allowed, from an
 
 ## Why
 
-A model nobody has checked can’t reach customer data. *This reason is proposed.*
+A model nobody has checked can’t reach customer data.

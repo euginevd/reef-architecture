@@ -1,0 +1,46 @@
+# GEX-01
+
+- **Number:** GEX-01
+- **Owner:** Enterprise architect
+- **Status:** Draft
+- **Signed by:** Nobody yet
+- **Good until:** 23 December 2027, if it’s signed
+- **Project:** aml-agents, travel-claims and this repo
+- **Company:** Reef Bank, UnderCover and the group
+
+*A draft allows nothing. It’s on the [risk and exception form](../../templates/exception-request.md).*
+
+## Standard
+
+[STD-022.3](../../standards/std-022-change-control.md): coding agents “open pull requests and never merge them”.
+
+## Why
+
+One person looks after these repos, so nobody else is there to merge. The enterprise architect chose to let agents merge in this repo on 24 December 2026.
+
+## Risk
+
+A wrong or harmful change goes in with nobody looking. **Medium** while nothing is live. It would be **High** in a repo that deploys.
+
+## In the meantime
+
+- Every pull request has to pass its checks first.
+- Git keeps every version, so a change can be undone.
+- Nothing these repos describe is running, and their deploy workflows are switched off.
+- An agent’s merge signs nothing.
+
+## End date
+
+23 December 2027. Before then, AML-08 and TC-08 turn on a rule that a person has to approve each merge. The owner fixes it here when a second person joins.
+
+## What’s left
+
+Medium: a bad change sits in the repo until someone notices.
+
+## Comes back early if
+
+Any of these repos starts deploying to a live account, or a bad change gets through.
+
+## Who agreed
+
+Nobody yet. Platform and security approve it, and the business owner accepts what’s left.

@@ -9,8 +9,9 @@ data-class: Restricted, health
 recovery-tier: Important
 yearly-cost: 1000000
 end-of-life: 2028-12-31
+plan: keep
 ---
 
-The app members use, with its website.
+The app and website Health Assist’s members use.
 
 See also: [Customer channels](../designs/channels.md).

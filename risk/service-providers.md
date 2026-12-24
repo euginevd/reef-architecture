@@ -11,5 +11,8 @@ The group’s material service providers, from its baseline ([Technology 4](../d
 | <a id="sup-03"></a>SUP-03 | Google | Google Cloud, and one approved model | [OPS-07](critical-operations.md#ops-07) |  | Head of cloud |  |  |
 | <a id="sup-04"></a>SUP-04 | ServiceNow | Requests, changes, assets and risk records | [OPS-07](critical-operations.md#ops-07) |  | Chief information officer |  |  |
 | <a id="sup-05"></a>SUP-05 | Each company’s core system vendor | Core banking, payments, the policy system, and Health Assist’s member and claims systems. One vendor could supply both of those | [OPS-01](critical-operations.md#ops-01) to [OPS-06](critical-operations.md#ops-06) |  | Each company’s chief executive |  |  |
+| <a id="sup-06"></a>SUP-06 | Cloudflare | Sits in front of every public app | [OPS-01](critical-operations.md#ops-01), [OPS-02](critical-operations.md#ops-02), [OPS-06](critical-operations.md#ops-06) |  | Head of cloud |  |  |
+| <a id="sup-07"></a>SUP-07 | Palo Alto Networks | Every firewall, and attack detection on servers and laptops | [OPS-01](critical-operations.md#ops-01) to [OPS-07](critical-operations.md#ops-07) |  | Head of cloud |  |  |
+| <a id="sup-08"></a>SUP-08 | UnderCover’s underwriter | Carries the insurance, and decides claims too big for UnderCover | [OPS-06](critical-operations.md#ops-06) |  | UnderCover’s chief executive |  |  |
 
-**To assess next** (*proposed*): Cloudflare, because every public app sits behind it, Palo Alto Networks, because every firewall is theirs, and UnderCover’s underwriter, because it carries the insurance.
+No provider has been assessed and no exit plan has been tested, so the last two columns are blank. **To assess next:** the contact centre’s supplier, because three operations need it. Nobody has named one yet.

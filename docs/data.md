@@ -32,11 +32,11 @@ Prompts, answers, agent memory, embeddings and evaluation sets are data like any
 
 *An embedding is a list of numbers that stands for a piece of text, so an agent can search by meaning.*
 
-The rules for AI data are in [Standards 1](standards.md#standards-1): its class ([STD-002](../standards/std-002-ai-class.md)), where it’s kept ([STD-001](../standards/std-001-residency.md)), how long for ([STD-007](../standards/std-007-data-retention.md)), agent memory ([STD-008](../standards/std-008-agent-memory.md)) and evaluation sets ([STD-005](../standards/std-005-test-data.md)).
+The rules for AI data: its class ([STD-002.1](../standards/std-002-ai-class.md)), where it’s kept ([STD-001](../standards/std-001-residency.md)), how long for ([STD-007.1](../standards/std-007-data-retention.md)), agent memory ([STD-007.2](../standards/std-007-data-retention.md)) and evaluation sets ([STD-005](../standards/std-005-test-data.md)).
 
 ## 5. Data owners
 
-Each data owner decides who may see their data, how long it’s kept and whether it may be shared. The people who run the system look after it day to day, and can’t make those calls. The roles are proposed, apart from UnderCover’s policy wording, which data governance already owns.
+Each data owner decides who may see their data, how long it’s kept and whether it may be shared. The people who run the system look after it day to day, and can’t make those calls. 
 
 | Data set | Company | Class | Data owner |
 | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Each data owner decides who may see their data, how long it’s kept and whether
 
 ## 6. Data model
 
-The main things the group keeps records about, and how they connect. It’s *proposed*, and each solution’s doc has its own detail.
+The main things the group keeps records about, and how they connect. Each solution’s doc has its own detail.
 
 | Company | Record | Linked to |
 | --- | --- | --- |
@@ -70,23 +70,23 @@ The main things the group keeps records about, and how they connect. It’s *pro
 
 ## 7. Data by system
 
-Which system holds the master copy of each kind of data, and which ones only use it. It’s *proposed*. The systems are in [Application 1](application.md#1-application-portfolio).
+Which system holds the master copy of each kind of data, and which ones only use it. The systems are in [Application 1](application.md#1-application-portfolio).
 
 | System | Holds the master copy of | Uses |
 | --- | --- | --- |
-| Core banking | Accounts, deposits and their transactions |  |
-| Payments and cards | Payments, and card details |  |
-| Lending | Loans |  |
-| Customer records | Customers, identity checks and risk ratings |  |
-| Financial crime systems | Alerts, case notes and decisions | Transactions and customers |
-| Data warehouse | Nothing. It holds copies, for reports |  |
+| Core banking | Accounts, deposits and their transactions | Customers, by event. Payments, by API |
+| Payments and cards | Payments, and card details | Balances, by API. Its own copy of customer details, kept current by event |
+| Lending | Loans | Customers and accounts, by API |
+| Customer records | Customers, identity checks and risk ratings | Risk ratings from Financial crime systems, by event |
+| Financial crime systems | Alerts, case notes and decisions | Payments, by API before they go. Transactions and customers, by event |
+| Data warehouse | Nothing. It holds copies, for reports | Overnight files from the bank’s main systems |
 | aml-agents | Its findings and draft reports | Alerts, customers and transactions, read only |
 | Policy system | Policies |  |
 | travel-claims | Travel claims, decisions and payouts | Policies |
 | Member system | Members and their cover |  |
 | Health claims system | Claims, invoices and benefits |  |
 | health-assist |  | Members, cover and claims |
-| Digital banking | Sign-in details, contact choices and activity records | Customers, accounts and payments |
+| Digital banking | Sign-in details, contact choices and activity records | Customers, accounts, loans and payments, by API |
 | UnderCover website | Sign-in details, contact choices and activity records | Policies |
 | Member app | Sign-in details, contact choices and activity records | Members, cover and claims |
 | Contact centre | Its own activity records | Each company’s customers, kept apart |
@@ -97,4 +97,4 @@ Which system holds the master copy of each kind of data, and which ones only use
 | ServiceNow | Records of systems, agents, changes and incidents |  |
 | GitHub | Code, and the documents in these repos |  |
 
-The blanks are real gaps. Nobody has settled what the bank’s own systems share with each other.
+The bank’s rows follow [PAT-002](../patterns/pat-002-integration.md): an API when the answer is needed now, an event when something has happened, and a file overnight for reports. They’re a design, and today’s systems haven’t been checked against them. The connections are in [Application 3](application.md#3-interfaces). A blank means the system uses nobody else’s data.

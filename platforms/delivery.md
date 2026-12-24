@@ -12,5 +12,6 @@ How code gets from a person to production. *Proposed*, because the code tools do
 | GitHub Copilot and Claude Code | The two approved coding agents |
 
 - **Where it reaches:** every team that writes code, whatever it runs on.
-- **Rules:** [STD-022](../standards/std-022-change-control.md) to [STD-025](../standards/std-025-coding-agents.md).
+- **How it works:** [PAT-012](../patterns/pat-012-secure-pipeline.md).
+- **Rules:** [STD-022](../standards/std-022-change-control.md) and [STD-024](../standards/std-024-supply-chain.md).
 - **Detail:** [spec/delivery](https://github.com/euginevd/landing-zones/blob/main/docs/spec/delivery.md) and [spec/tooling 6](https://github.com/euginevd/landing-zones/blob/main/docs/spec/tooling.md#6-delivery) in landing-zones.

@@ -2,9 +2,9 @@
 
 - **Number:** DEC-09
 - **Owner:** Enterprise architect
-- **Status:** Accepted
+- **Status:** Replaced
 - **Signed by:** Eugine, by merging the pull request that adds this record
-- **Good until:** A new decision replaces it
+- **Good until:** 24 December 2026, when it was joined into [DEC-25](dec-25-master-copy.md)
 
 ## We chose
 
@@ -12,4 +12,4 @@ The repo is called reef-architecture, with its rules split into principles, stan
 
 ## Why
 
-People and arch-desk find a rule in the same place. *This reason is proposed.*
+People and arch-desk find a rule in the same place.

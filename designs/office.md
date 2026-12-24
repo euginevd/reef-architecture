@@ -1,6 +1,6 @@
 # Back office
 
-The two systems every company needs to run, whatever it sells. [Business 1](../docs/business.md#1-capabilities) lists finance and people as shared functions. Both are in use. The steps and money rules below are a *proposed* design, and that part hasn’t been built, tested or approved by anyone.
+The two systems every company needs to run, whatever it sells. [Business 1](../docs/business.md#1-capabilities) lists finance and people as shared functions. Both are in use. The steps and money rules below are a new design, and that part hasn’t been built, tested or approved by anyone.
 
 ## Design
 
@@ -25,8 +25,14 @@ This is how [POL-003](../policies/pol-003-access-control.md) clauses 2 and 5 get
 - **Two people:** nobody can add a supplier and pay it, or change their own pay ([POL-003](../policies/pol-003-access-control.md), clause 4).
 - **Staff pay:** the people team prepares it, finance approves it, and nobody approves their own.
 - **New bank details:** a change to where a supplier gets paid is checked by ringing a number already on file, never one in the request.
-- **No customer names:** each company’s main systems send finance daily totals only ([STD-012](../standards/std-012-group-access.md)).
+- **No customer names:** each company’s main systems send finance daily totals only ([STD-010.3](../standards/std-010-interfaces.md)).
 - **Separate books:** each company has its own, and the group adds them up.
+
+## What it uses
+
+- **Blueprint:** none. Both systems are bought as a service.
+- **Patterns:** [PAT-004](../patterns/pat-004-zero-trust.md) for sign-in, and [PAT-002](../patterns/pat-002-integration.md) for the daily totals.
+- **Standards:** [STD-010.3](../standards/std-010-interfaces.md), [STD-013.1](../standards/std-013-sign-on.md), [STD-014](../standards/std-014-read-only.md) and [STD-042](../standards/std-042-supplier-risk.md).
 
 ## Who owns it
 
@@ -35,7 +41,7 @@ The head of finance owns the finance system, and the head of people owns the peo
 ## Rules it meets
 
 - [POL-003](../policies/pol-003-access-control.md), clauses 2, 4 and 5
-- [STD-012](../standards/std-012-group-access.md), because finance only gets daily totals
+- [STD-010.3](../standards/std-010-interfaces.md), because finance only gets daily totals
 
 ## Expected test results
 

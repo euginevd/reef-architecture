@@ -24,4 +24,6 @@ We commit to:
 
 Answers to: [CPS 230](../compliance/rules.md#1-rules).
 
-Standards: [its row in the README](README.md#pol-008)
+Risks: [RISK-02](../risk/risks.md#risk-02) and [RISK-10](../risk/risks.md#risk-10)
+
+Standards: [STD-041](../standards/std-041-immutable-backups.md), with [PRI-008](../principles/pri-008-failure.md) for recovery

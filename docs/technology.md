@@ -4,11 +4,12 @@ What every company uses: the standard tools, the approved AI models, the recover
 
 ## 1. Tools
 
-The group’s tool standards. A project uses these unless the architecture review board agrees otherwise. [Decisions 2](../decisions/README.md#tools) has why each was picked. Each area is a building block, and a product fills it. So a product can be swapped without changing the design. Each area links to its page in platforms/, which says how the shared service works across the group. The clouds have [a page](../platforms/cloud.md) too.
+The group’s tool standards. A project uses these unless the architecture review board agrees otherwise. [Decisions 2](../decisions/README.md#tools) has why each was picked. Each area is a building block, and a product fills it. So a product can be swapped without changing the design. Each area links to its page in [platforms/](../platforms/README.md), which says how the shared service works across the group.
 
 | Area | Group’s choice |
 | --- | --- |
-| [Identity and access](../platforms/identity.md) | Microsoft Entra ID, SailPoint for access reviews, CyberArk for privileged access and secrets, Microsoft Intune for laptops and phones (*proposed*, the group doesn’t have it yet) |
+| [Identity and access](../platforms/identity.md) | Microsoft Entra ID, SailPoint for access reviews, CyberArk for privileged access and secrets. Amazon Cognito for customers. Microsoft Intune for laptops and phones, which the group doesn’t have yet |
+| [Integration](../platforms/integration.md) | Amazon API Gateway for APIs, and Amazon EventBridge for events |
 | [Code and pipeline](../platforms/delivery.md) | GitHub with Advanced Security, Terraform, JFrog Artifactory, GitHub Copilot and Claude Code |
 | [Network and edge](../platforms/network.md) | Palo Alto firewalls, Cloudflare, Illumio for older servers |
 | [Detection](../platforms/monitoring.md) | Microsoft Sentinel, Wiz, Palo Alto Cortex XDR (extended detection and response), Qualys |
@@ -55,25 +56,25 @@ The platform builds the second region for the top two tiers, and each team prove
 What the fictional group already runs, which is its current state. The main systems in each company are in [Application 1](application.md#1-application-portfolio).
 
 - **Data centres:** Sydney and Melbourne, active and standby. The bank’s systems of record and UnderCover’s policy system run here, and so do the Thales key modules. Health Assist has nothing here: its own systems are bought as a service.
-- **Cloud:** the landing zone, with AWS carrying most of it.
+- **Cloud:** the landing zone, with AWS as the main cloud ([DEC-32](../decisions/dec-32-aws-main.md)).
 - **Staff systems:** Entra ID for sign-in, Microsoft 365, ServiceNow and GitHub, all as a service. Microsoft Sentinel runs in Azure.
 - **Material service providers:** their register is in [Risk 7](../risk/service-providers.md#7-service-providers).
 
 ## 5. Reference architectures
 
-Ready-made designs that teams copy, so each one starts from something already reviewed. The platform builds them as blueprints ([landing-zones, blueprints](https://github.com/euginevd/landing-zones/tree/main/blueprints)), and all of them are tested with mocks only.
+Ready-made designs that teams copy, called blueprints. Each one starts from something already worked out, and names the patterns and standards it uses.
 
-| Reference architecture | Use it for | Used by |
+| Blueprint | Use it for | Used by |
 | --- | --- | --- |
-| [Base](../reference/base.md) | Every app: accounts, access, keys, logging, backup and a budget | All three solutions |
-| [AI agent](../reference/ai-agent.md) | An agent with its own identity, a tool gateway, tracing and a kill switch | aml-agents, travel-claims, and health-assist once it has accounts |
-| [Web app](../reference/web-app.md) | A private app behind the central edge | None yet |
-| [Data platform](../reference/data-platform.md) | Storage and queries, with the data class applied | None yet |
-| [Approved interface](../reference/approved-interface.md) | A small answer passed between two companies | The account check, which is only designed ([Application 2.1](../reference/account-check.md)) |
+| [Base](../blueprints/base.md) | Every app: accounts, access, keys, logging, backup and a budget | All three solutions |
+| [Web app](../blueprints/web-app.md) | An app people open in a browser or on a phone | Open banking and lending, once built |
+| [Data platform](../blueprints/data-platform.md) | Reports and analysis, with the data class applied | The data warehouse’s replacement, once built |
+| [AI agent](../blueprints/ai-agent.md) | An agent that gathers and drafts, with a person approving | aml-agents, travel-claims, and health-assist once it has accounts |
+| [API service](../blueprints/api-service.md) | A service other systems call, which also shares events | The account check and new core banking, once built |
+| [AI assistant](../blueprints/ai-assistant.md) | Answers from the group’s own documents | health-assist, for questions about cover |
+| [Critical service](../blueprints/critical-service.md) | A service that has to survive losing a region | New core banking, once built |
 
-A team that needs something else takes its design to the review board. If a second team needs it too, it becomes a new reference architecture.
-
-Each one has its own file in reference/, with its diagram and a link to its blueprint.
+A team that needs something else takes its design to the review board.
 
 ## 6. Network
 
@@ -83,13 +84,13 @@ The network at group level. Each cloud’s own network, its links and its addres
 
 ## 7. Status
 
-Where each technology is in its life, so nobody starts something new on one that’s on its way out. The list is *proposed*.
+Where each technology is in its life, so nobody starts something new on one that’s on its way out. 
 
 | Status | What it means | Which ones |
 | --- | --- | --- |
 | Adopt | Use it for anything new | Everything in sections 1 and 2 |
 | Hold | Keep it running, and start nothing new on it | The platform’s own stand-ins for the model gateway and agent identity service from Amazon Web Services (AWS), until LZ-30 replaces them |
-| Retire | Move off it | BeyondTrust and HashiCorp Vault, replaced by CyberArk. Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
+| Retire | Move off it | The old core banking system and the data warehouse. BeyondTrust and HashiCorp Vault, replaced by CyberArk. Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
 
 ## 8. Cryptography
 

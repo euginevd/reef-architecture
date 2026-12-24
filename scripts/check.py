@@ -19,7 +19,8 @@ from pathlib import Path
 RULE_FOLDERS = {"principles": ("principle", "PRI"), "standards": ("standard", "STD"), "patterns": ("pattern", "PAT")}
 RULE_KEYS = ["id", "name", "owner", "type", "strength"]
 OWNERS = {"Chief information security officer", "Chief risk officer", "Architecture review board"}
-SYSTEM_KEYS = ["name", "code", "company", "owner", "lifecycle", "runs-on", "data-class", "recovery-tier", "yearly-cost", "end-of-life"]
+SYSTEM_KEYS = ["name", "code", "company", "owner", "lifecycle", "runs-on", "data-class", "recovery-tier", "yearly-cost", "end-of-life", "plan"]
+PLANS = {"keep", "replace", "retire"}
 YEARLY_COST = r"[1-9]\d*"  # Australian dollars
 COSTS = "docs/costs.md"
 SHARED = {"Group", "Every company"}  # added up together, as "Shared by the group"
@@ -28,9 +29,10 @@ RECORD_STATUSES = {"Draft", "Accepted", "Replaced", "Ended"}
 REQUIREMENTS = [f"REQ-{n:02}" for n in range(1, 12)]
 POLICY_KEYS = ["id", "name", "owner", "approver", "version", "status", "approved-on", "review-by"]
 POLICY_STATUSES = {"draft", "in use", "approved"}
-POLICY_PARTS = ["Purpose", "Covers", "We commit to", "Answers to", "Standards"]
+POLICY_PARTS = ["Purpose", "Covers", "We commit to", "Answers to", "Risks", "Standards"]
 DATE = r"\d{4}-\d{2}-\d{2}"
 NOTHING = {"", "nothing", "nothing here", "none"}  # an obligation with this in "What covers it" needs a gap
+MOVED_FORM = "risk-acceptance.md"  # a pointer to the form it joined
 HEADINGS = "scripts/headings.txt"
 SAMPLES = "scripts/samples"  # broken on purpose, so left out
 
@@ -128,10 +130,10 @@ class Repo:
         )
         self.pages = [p for p in self.files if p.suffix == ".md"]
         self.rules = [p for p in self.files if self.name(p).split("/")[0] in RULE_FOLDERS]
-        self.systems = [p for p in self.files if self.name(p).startswith("systems/")]
+        self.systems = [p for p in self.files if self.name(p).startswith("systems/") and p.name != "README.md"]
         self.decisions = [p for p in self.files if self.name(p).startswith("decisions/") and p.name != "README.md"]
         self.policies = [p for p in self.files if self.name(p).startswith("policies/") and p.name != "README.md"]
-        self.templates = [p for p in self.files if self.name(p).startswith("templates/") and p.name != "README.md"]
+        self.templates = [p for p in self.files if self.name(p).startswith("templates/") and p.name not in ("README.md", MOVED_FORM)]
         self.registers = [p for p in self.pages if self.name(p).split("/")[0] in ("risk", "compliance")]
 
     def name(self, path):
@@ -276,7 +278,7 @@ class Repo:
                     self.problem("requirements", needs, f"the need {need!r} names {requirement}, which doesn't exist")
 
     def systems_check(self):
-        """Every line in the format is there. A blank is allowed, and gets listed."""
+        """Every line in the format is there, and the list in systems/README.md matches. A blank is allowed, and gets listed."""
         if not self.systems:
             self.problem("systems", "systems/", "has no systems")
         for path in self.systems:
@@ -289,11 +291,39 @@ class Repo:
                 self.problem("systems", path, "yearly-cost must be whole dollars, like 24000000, or be blank")
             if lines["end-of-life"] and not real_day(lines["end-of-life"]):
                 self.problem("systems", path, "end-of-life must be a day, like 2031-06-30, or be blank")
+            if lines["plan"] and lines["plan"] not in PLANS:
+                self.problem("systems", path, "plan must be keep, replace or retire, or be blank")
             blank = [key for key, value in top if not value]
             if not body.strip():
                 blank.append("what it does")
             if blank:
                 self.blanks.append((self.name(path), blank))
+        self.systems_list()
+
+    def systems_list(self):
+        """The table in systems/README.md says what the files say."""
+        page = self.root / "systems/README.md"
+        if not page.is_file():
+            self.problem("systems", "systems/README.md", "is missing")
+            return
+        keys = {"System": "name", "Owner": "owner", "Recovery tier": "recovery-tier", "End of life": "end-of-life", "Plan": "plan"}
+        rows, company = {}, ""
+        for headings, cells in tables(page.read_text(encoding="utf-8")):
+            for row in cells:
+                line = dict(zip(headings, row))
+                company = line.get("Company") or company
+                rows[line.get("System")] = {**line, "Company": company}
+        for path in self.systems:
+            top = dict(front_matter(path.read_text(encoding="utf-8"))[0] or [])
+            row = rows.pop(top.get("name"), None)
+            if row is None:
+                self.problem("systems", page, f"{top.get('name')} isn't on the list")
+                continue
+            for heading, key in {"Company": "company", **keys}.items():
+                if row.get(heading, "").lower() != top.get(key, "").lower():
+                    self.problem("systems", page, f"{top.get('name')}: {heading} doesn't match its file")
+        for name in rows:
+            self.problem("systems", page, f"{name} is on the list, and has no file")
 
     def costs_check(self):
         """The totals in docs/costs.md match the pages in systems/."""
@@ -372,33 +402,20 @@ class Repo:
                 self.problem("policies", path, "its clauses must be numbered from 1, with none missing")
 
     def coverage(self):
-        """Every standard is listed once in policies/README.md, under a policy or under No policy."""
-        page = self.root / "policies/README.md"
-        if not page.exists():
-            self.problem("coverage", "policies/README.md", "is missing")
-            return
+        """Every standard is listed once, on the Standards line of the policy it sits under."""
         standards = {top.get("id") for path, top in self.rule_tops() if self.name(path).startswith("standards/")}
-        policies = {path.stem[:7].upper() for path in self.policies}
-        counts, listed = {}, []
-        for _, rows in tables(section(page.read_text(encoding="utf-8"), "Coverage")):
-            for row in rows:
-                policy = re.match(r"POL-\d{3}|No policy", row[0])
-                if not policy:
-                    self.problem("coverage", page, f"the row {row[0]!r} doesn't start with a policy or No policy")
-                    continue
-                listed.append(policy[0])
-                for first, last in re.findall(r"\bSTD-(\d{3})(?: to STD-(\d{3}))?", row[1]):
-                    for number in range(int(first), int(last or first) + 1):
-                        counts[f"STD-{number:03}"] = counts.get(f"STD-{number:03}", 0) + 1
-        for policy in sorted(policies - set(listed)):
-            self.problem("coverage", page, f"{policy} has no row")
-        for policy in sorted(set(listed) - policies - {"No policy"}):
-            self.problem("coverage", page, f"{policy} has a row, and no file")
-        for standard in sorted(standards | set(counts)):
+        listed = {}
+        for path in self.policies:
+            for line in re.findall(r"^Standards: *(.*)$", plain(path.read_text(encoding="utf-8")), re.M):
+                for standard in re.findall(r"\bSTD-\d{3}\b", line):
+                    listed.setdefault(standard, []).append(path)
+        for standard, paths in sorted(listed.items()):
             if standard not in standards:
-                self.problem("coverage", page, f"{standard} is listed, and doesn't exist")
-            elif counts.get(standard, 0) != 1:
-                self.problem("coverage", page, f"{standard} must be listed once, and is listed {counts.get(standard, 0)} times")
+                self.problem("coverage", paths[0], f"lists {standard}, which doesn't exist")
+        for standard in sorted(standards):
+            count = len(listed.get(standard, []))
+            if count != 1:
+                self.problem("coverage", "policies/", f"{standard} must be listed once, and is listed {count} times")
 
     def registers_check(self):
         """Every ID in risk/ and compliance/ is unique. A blank is allowed, and gets listed."""
@@ -442,8 +459,11 @@ class Repo:
             self.problem("templates", "templates/", "has no forms")
         for path in self.templates:
             text = path.read_text(encoding="utf-8")
-            asked = re.search(r"^\|.*\| *Asked for by *\|\s*\n\|[-| :]+\|\s*\n\|.*\|([^|\n]*)\| *$", text, re.M)
-            goals = re.findall(r"\[([^\]]*)\]\(<?([^)\s>#]+)", asked[1]) if asked else []
+            asked = re.search(r"^\|.*\| *Asked for by *\|\s*\n\|[-| :]+\|\s*\n((?:\|.*\| *(?:\n|\Z))+)", text, re.M)
+            cells = [row.rstrip(" |").split("|")[-1] for row in asked[1].splitlines()] if asked else []
+            if not all("](" in cell for cell in cells):
+                cells = []
+            goals = [goal for cell in cells for goal in re.findall(r"\[([^\]]*)\]\(<?([^)\s>#]+)", cell)]
             if not goals:
                 self.problem("templates", path, "doesn't name what asks for it, with a link")
             for name, target in goals:
