@@ -10,7 +10,7 @@ Every main system, with who owns it, what it holds and where it is in its life. 
 | --- | --- |
 | Reef Bank | [Core banking](../systems/core-banking.md), [Payments and cards](../systems/payments-and-cards.md), [Lending](../systems/lending.md), [Customer records](../systems/customer-records.md), [Financial crime systems](../systems/financial-crime-systems.md), [Data warehouse](../systems/data-warehouse.md), [aml-agents](../systems/aml-agents.md) |
 | UnderCover | [Policy system](../systems/policy-system.md), [travel-claims](../systems/travel-claims.md) |
-| Health Assist | [health-assist](../systems/health-assist.md) |
+| Health Assist | [Member system](../systems/member-system.md), [Health claims system](../systems/health-claims-system.md), [health-assist](../systems/health-assist.md) |
 | Group | [arch-desk](../systems/arch-desk.md) |
 | Every company | [Microsoft 365](../systems/microsoft-365.md), [ServiceNow](../systems/servicenow.md), [GitHub](../systems/github.md) |
 
@@ -44,5 +44,6 @@ The connections between systems that matter at group level. The IDs are *propose
 | <a id="int-05"></a>INT-05 | Reef Bank | The Australian Transaction Reports and Analysis Centre (AUSTRAC) | Suspicious matter reports | A person lodges each one | Outside the repos |
 | <a id="int-06"></a>INT-06 | Every account on the platform | Microsoft Sentinel | Security logs | Built in from the first minute | Code only |
 | <a id="int-07"></a>INT-07 | arch-desk | This repo | Principles, standards, patterns and systems, read only | From a copy of the repo | Rules loaded on 23 December 2026 |
+| <a id="int-08"></a>INT-08 | health-assist | Member system and Health claims system | Cover and claims |  | Designed |
 
 **Not designed yet:** what UnderCover sends its underwriter, and how Health Assist deals with hospitals and Medicare.

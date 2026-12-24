@@ -23,3 +23,17 @@ The rules are the group’s own. [What’s still proposed](proposed.md) lists th
 - **AI agents:** the first ten put the group’s AI policy into practice ([POL-002](../policies/pol-002-responsible-ai.md)). The last two are security rules on top of it.
 - **Crypto readiness:** post-quantum cryptography uses algorithms that future quantum computers can’t break. The Australian Signals Directorate (ASD) advises moving off traditional public-key cryptography by the end of 2030.
 - **Not repeated here:** what the principles already cover. That’s an owner, a company and a class for every data set ([PRI-005](../principles/pri-005-business-owns-its-data.md)), the group’s own tools ([PRI-004](../principles/pri-004-reuse-before-new.md)), everything as code ([PRI-006](../principles/pri-006-everything-as-code.md)) and a tested recovery tier ([PRI-008](../principles/pri-008-design-for-failure.md)).
+
+## Fix times
+
+How fast a known security hole has to be fixed ([STD-049](../standards/std-049-vulnerability-management.md)). The shortest time that fits is the one that counts.
+
+| The hole | Fixed within |
+| --- | --- |
+| Critical, or being attacked | 48 hours |
+| On anything that faces the internet | Two weeks |
+| Everything else | A month |
+
+The clock starts when a fix is available (*proposed*). If there isn’t one yet, something else has to lower the risk in the same time.
+
+**How it compares:** the Australian Signals Directorate’s [Essentials for enterprise IT](https://www.cyber.gov.au/sites/default/files/2026-10/ASD%20Essentials%20for%20enterprise%20IT.pdf) lets each organisation set its own times by risk, so these fit. Its [December 2026 manual](https://www.cyber.gov.au/ism/2026-12/guidelines-for-system-management), written for government systems, is faster in places: 24 hours when a system is being attacked, or faces the internet and has a known way in, seven days for the other holes that face the internet, and two weeks for the rest.

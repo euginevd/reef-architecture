@@ -9,8 +9,8 @@ The class sets where data may live and who may see it.
 | Class | Examples | Who may see it | Where it may live |
 | --- | --- | --- | --- |
 | Public | Published rates, product guides | Anyone, once approved for release | Any approved region |
-| Internal | Policies, system telemetry with no customer data | Staff only | Any approved region |
-| Confidential | Strategy, internal financials, system designs, staff data | Teams that need it | Sydney and Melbourne |
+| Internal | Policies, system telemetry with no customer data, the shared platform’s own designs | Staff only | Any approved region |
+| Confidential | Strategy, internal financials, other system designs, staff data | Teams that need it | Sydney and Melbourne |
 | Restricted | All customer data, claims, transactions, suspicious matter reports | Named roles, logged | Sydney and Melbourne |
 
 Two markers narrow a class further: **tipping-off** for the bank’s suspicious matter data, and **health** for medical details in travel and health claims.
@@ -83,10 +83,12 @@ Which system holds the master copy of each kind of data, and which ones only use
 | aml-agents | Its findings and draft reports | Alerts, customers and transactions, read only |
 | Policy system | Policies |  |
 | travel-claims | Travel claims, decisions and payouts | Policies |
-| health-assist |  |  |
+| Member system | Members and their cover |  |
+| Health claims system | Claims, invoices and benefits |  |
+| health-assist |  | Members, cover and claims |
 | arch-desk | Signed design reviews | This repo’s rules, read only |
 | Microsoft 365 | Staff documents and email |  |
 | ServiceNow | Records of systems, agents, changes and incidents |  |
 | GitHub | Code, and the documents in these repos |  |
 
-The blanks are real gaps. No system is named for Health Assist’s members and claims yet ([Risk 6](../risk/critical-operations.md#6-critical-operations)), and nobody has settled what the bank’s own systems share with each other.
+The blanks are real gaps. Nobody has settled what the bank’s own systems share with each other.

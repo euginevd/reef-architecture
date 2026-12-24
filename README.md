@@ -99,6 +99,17 @@ The same example from the other side: one duty, followed from the law to its pro
 </details>
 
 <details>
+<summary><b>How a supplier is picked, run and left</b></summary>
+
+<p align="center">
+  <img src="docs/images/third-party-lifecycle.svg" alt="A supplier is checked before it’s signed, watched while it runs, and can always be left" width="100%">
+</p>
+
+A supplier is checked before it’s signed, watched while it runs, and can always be left. The [third-party lifecycle](docs/third-party-lifecycle.md) has who leads each step and what it leaves behind.
+
+</details>
+
+<details>
 <summary><b>What each folder holds</b></summary>
 
 <p align="center">
@@ -110,7 +121,7 @@ The same example from the other side: one duty, followed from the law to its pro
 | [policies/](policies/README.md) | What the group commits to: nine policies, one file each, and the policy each standard sits under |
 | [risk/](risk/strategy.md) | How risk is handled, and the registers: risks, exceptions, critical operations, service providers and AI systems |
 | [compliance/](compliance/rules.md) | The laws, what covers each one, the deadlines and how it’s tested |
-| [templates/](templates/README.md) | Ten blank forms for projects to fill in |
+| [templates/](templates/README.md) | Twelve blank forms for projects to fill in |
 | [principles/](principles) | Eight rules every design follows, one file each |
 | [standards/](standards) | 49 rules every company and project follows, security included, one file each. [docs/standards.md](docs/standards.md) lists them by section |
 | [patterns/](patterns) | Approved ways to do something, one file each. There’s one so far |

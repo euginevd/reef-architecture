@@ -40,4 +40,4 @@ Three things to know when reading it:
 
 - **Clause 3 is the minimum.** [STD-001](../standards/std-001-customer-data-stays-in-australia.md) goes further, and keeps Confidential data in Sydney and Melbourne too.
 - **Clause 7 isn’t met on Azure yet.** Those keys are imported, so they live inside Azure ([Roadmap 4](../docs/roadmap.md#4-technical-debt)).
-- **Clause 11 needs its timeframes.** Nobody has set them yet ([STD-049](../standards/std-049-vulnerability-management.md)).
+- **Clause 11’s timeframes** are in [STD-049](../standards/std-049-vulnerability-management.md).

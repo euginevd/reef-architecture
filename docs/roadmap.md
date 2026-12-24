@@ -10,7 +10,7 @@ The gap analysis: where the group is today, where it’s heading, and what close
 | --- | --- | --- | --- |
 | Business | Agents designed for financial crime and travel claims, with none live. Health is a blueprint with no business case yet | Each runs in its company, with people deciding anything material | aml-agents, travel-claims |
 | Data | Four classes defined. The split between companies is in code and tested with mocks | The split is proven live for every company | Steps 1 and 2 |
-| Application | Each solution has its own repo, and the main systems are in the data centres | Solutions run on the platform and reach those systems over private links | Steps 1 and 2 |
+| Application | Each solution has its own repo, and most of the main systems are in the data centres | Solutions run on the platform and reach those systems over private links | Steps 1 and 2 |
 | Technology | The platform is code only in all three clouds. Every change is checked and scanned, and nothing is deployed | Deployed by its own pipeline, with all 14 guardrails blocking wherever the cloud allows it | Step 3 |
 
 The enterprise architect owns the target state and the roadmap, and checks both every quarter (*proposed*).
