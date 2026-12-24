@@ -13,7 +13,7 @@ Restricted gets a third marker in [Data 1](../docs/data.md#1-classes), **card**,
 | One home | Full card numbers live only in Payments and cards, in the data centres, in a network zone of their own |
 | Everywhere else | Other systems get a stand-in number that’s no use to a thief, or the last four digits |
 | Never kept | Security codes, PINs and magnetic stripe data, once a payment is approved. Encrypting them doesn’t make it all right. The one exception is what the bank needs to issue its own cards |
-| Can’t be read | Any stored card number is encrypted with the group’s own keys ([STD-004](../standards/std-004-group-held-encryption-keys.md)) |
+| Can’t be read | Any stored card number is encrypted with the group’s own keys ([STD-004](../standards/std-004-group-keys.md)) |
 | On a screen | At most the bank’s code at the front and the last four digits, unless someone’s job needs more |
 | Remote access | Card numbers can’t be copied out |
 | Cloud and AI | No card numbers on the landing zone, in a prompt or in an agent’s memory. aml-agents already keeps the last four digits only |
@@ -29,7 +29,7 @@ Reef Bank’s head of payments, with the chief information security officer for 
 ## Rules it meets
 
 - [OBL-21](../compliance/obligations.md#obl-21), PCI DSS
-- [STD-003](../standards/std-003-encrypted-everywhere.md), [STD-004](../standards/std-004-group-held-encryption-keys.md), [STD-009](../standards/std-009-company-isolation.md) and [STD-020](../standards/std-020-central-ingress-and-egress.md)
+- [STD-003](../standards/std-003-encrypted-everywhere.md), [STD-004](../standards/std-004-group-keys.md), [STD-009](../standards/std-009-company-isolation.md) and [STD-020](../standards/std-020-gateways.md)
 
 ## Expected test results
 

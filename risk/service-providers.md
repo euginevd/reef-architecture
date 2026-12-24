@@ -2,7 +2,7 @@
 
 ## 7. Service providers
 
-The group’s material service providers, from its baseline ([Technology 4](../docs/technology.md#4-baseline)). APRA gets this register every year. How a supplier gets onto it, and off it, is in the [third-party lifecycle](../docs/third-party-lifecycle.md).
+The group’s material service providers, from its baseline ([Technology 4](../docs/technology.md#4-baseline)). APRA gets this register every year. How a supplier gets onto it, and off it, is in the [third-party lifecycle](../docs/suppliers.md).
 
 | ID | Provider | What it does | Operations that rely on it | Who’s behind it | Owner | Last assessed | Exit plan tested |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -24,7 +24,7 @@ This is how [POL-003](../policies/pol-003-access-control.md) clauses 2 and 5 get
 
 - **Two people:** nobody can add a supplier and pay it, or change their own pay ([POL-003](../policies/pol-003-access-control.md), clause 4).
 - **New bank details:** a change to where a supplier gets paid is checked by ringing a number already on file, never one in the request.
-- **No customer names:** each company’s main systems send finance daily totals only ([STD-012](../standards/std-012-restricted-group-access.md)).
+- **No customer names:** each company’s main systems send finance daily totals only ([STD-012](../standards/std-012-group-access.md)).
 - **Separate books:** each company has its own, and the group adds them up.
 
 ## Who owns it
@@ -34,7 +34,7 @@ The head of finance owns the finance system, and the head of people owns the peo
 ## Rules it meets
 
 - [POL-003](../policies/pol-003-access-control.md), clauses 2, 4 and 5
-- [STD-012](../standards/std-012-restricted-group-access.md), because finance only gets daily totals
+- [STD-012](../standards/std-012-group-access.md), because finance only gets daily totals
 
 ## Expected test results
 

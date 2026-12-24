@@ -10,7 +10,7 @@
 
 | When to use it | Who fills it in | Who signs | Asked for by |
 | --- | --- | --- | --- |
-| When the answers to a request for proposal come in | Everyone who scores |  | [PRI-003](../principles/pri-003-buy-before-build.md) |
+| When the answers to a request for proposal come in | Everyone who scores |  | [PRI-003](../principles/pri-003-buy-first.md) |
 
 If something isn’t known yet, write “Not known yet”.
 

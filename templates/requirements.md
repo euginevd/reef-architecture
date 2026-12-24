@@ -10,7 +10,7 @@
 
 | When to use it | Who fills it in | Who signs | Asked for by |
 | --- | --- | --- | --- |
-| Before going to market | Business owner | Business owner | [PRI-003](../principles/pri-003-buy-before-build.md), [POL-006](../policies/pol-006-service-providers.md) |
+| Before going to market | Business owner | Business owner | [PRI-003](../principles/pri-003-buy-first.md), [POL-006](../policies/pol-006-service-providers.md) |
 
 If something isn’t known yet, write “Not known yet”.
 

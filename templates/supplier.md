@@ -10,7 +10,7 @@
 
 | When to use it | Who fills it in | Who signs | Asked for by |
 | --- | --- | --- | --- |
-| Before signing, and when the service changes | Relationship owner | Chief risk officer | [POL-006.2](../policies/pol-006-service-providers.md), [STD-042](../standards/std-042-third-party-risk-assessment.md), [STD-043](../standards/std-043-exit-planning.md) |
+| Before signing, and when the service changes | Relationship owner | Chief risk officer | [POL-006.2](../policies/pol-006-service-providers.md), [STD-042](../standards/std-042-supplier-risk.md), [STD-043](../standards/std-043-exit-planning.md) |
 
 If something isn’t known yet, write “Not known yet”.
 

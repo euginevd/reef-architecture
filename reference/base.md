@@ -1,6 +1,6 @@
 # Base
 
-![Every app starts with the same base](../docs/images/reference-base.svg)
+![Every app starts with the same base](../docs/images/base.svg)
 
 - **Use it for:** every app: accounts, access, keys, logging, backup and a budget.
 - **Used by:** aml-agents, travel-claims and health-assist.

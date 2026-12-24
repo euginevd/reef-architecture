@@ -1,6 +1,6 @@
 # Web app
 
-![A web app has no public address of its own](../docs/images/reference-web-app.svg)
+![A web app has no public address of its own](../docs/images/web.svg)
 
 - **Use it for:** a private app behind the central edge.
 - **Used by:** nobody yet.

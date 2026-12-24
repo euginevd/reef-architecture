@@ -15,7 +15,7 @@ UnderCover sells the insurance and handles the claims. A larger insurer, the und
 - **What comes back:** a yes or no on a big claim, and changes to the policy wording.
 - **Agreement:** it says what’s shared, who can approve how much, and what happens to the data at the end. The underwriter goes on the register, because it’s one of the suppliers to assess next ([Risk 7](../risk/service-providers.md#7-service-providers)).
 
-**Medical details, decided by Eugine on 24 December 2026:** the underwriter can see them, but only for the one claim it has to decide. Its assessor reads it inside UnderCover’s own app, with a sign-in UnderCover controls. Nothing is sent or copied, and every look is logged. The details never leave UnderCover, so [STD-011](../standards/std-011-prohibited-data-sharing.md) holds as it is.
+**Medical details, decided by Eugine on 24 December 2026:** the underwriter can see them, but only for the one claim it has to decide. Its assessor reads it inside UnderCover’s own app, with a sign-in UnderCover controls. Nothing is sent or copied, and every look is logged. The details never leave UnderCover, so [STD-011](../standards/std-011-no-sharing.md) holds as it is.
 
 ## Who owns it
 
@@ -23,7 +23,7 @@ UnderCover’s head of claims operations.
 
 ## Rules it meets
 
-- [STD-010](../standards/std-010-approved-interfaces-only.md), [STD-011](../standards/std-011-prohibited-data-sharing.md) and [STD-042](../standards/std-042-third-party-risk-assessment.md)
+- [STD-010](../standards/std-010-interfaces.md), [STD-011](../standards/std-011-no-sharing.md) and [STD-042](../standards/std-042-supplier-risk.md)
 - [POL-006](../policies/pol-006-service-providers.md), because the underwriter is a supplier too
 
 ## Expected test results

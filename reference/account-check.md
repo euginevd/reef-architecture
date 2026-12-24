@@ -2,7 +2,7 @@
 
 With the customer’s consent, UnderCover asks Reef Bank whether their account is valid, and the bank says yes or no. It’s designed, and no repo has it yet.
 
-![One company asks a small question and gets a small answer](../docs/images/reference-approved-interface.svg)
+![One company asks a small question and gets a small answer](../docs/images/interface.svg)
 
 - **Use it for:** checking a customer’s bank account with another company in the group.
 - **Used by:** UnderCover, which asks, and Reef Bank, which answers.
@@ -31,4 +31,4 @@ These are the expected test results. None of the tests has been run:
 - **Too many tries:** refused.
 - **Everything in order:** yes or no, and nothing else.
 
-Refused means no answer at all, so nobody can mistake it for a no. The example records for this check are in [DEC-01](../decisions/dec-01-the-bank-answers-yes-or-no.md), [Assurance 4.1](../docs/assurance.md#41-example-review) and [Risk 3.1](../risk/strategy.md#31-sign-off).
+Refused means no answer at all, so nobody can mistake it for a no. The example records for this check are in [DEC-01](../decisions/dec-01-bank-answers.md), [Assurance 4.1](../docs/assurance.md#41-example-review) and [Risk 3.1](../risk/strategy.md#31-sign-off).

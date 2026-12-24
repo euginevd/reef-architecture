@@ -48,7 +48,7 @@ A listed holding company owns all three side by side. Trouble in one is easier t
 
 - **Shared:** the group shares its technology and its rules.
 - **Kept apart:** each company keeps its own customers, data and risk. The companies treat each other as outsiders.
-- **One narrow path:** one company gets data from another only through an approved interface ([PAT-001](patterns/pat-001-share-through-one-approved-interface.md)). Health details, and anything about a suspicious matter report, are never shared ([STD-011](standards/std-011-prohibited-data-sharing.md)).
+- **One narrow path:** one company gets data from another only through an approved interface ([PAT-001](patterns/pat-001-interface.md)). Health details, and anything about a suspicious matter report, are never shared ([STD-011](standards/std-011-no-sharing.md)).
 
 The [context](docs/context.md) has the full picture, with the group’s goals and structure. The laws it works under are in [Compliance 1](compliance/rules.md#1-rules).
 
@@ -90,7 +90,7 @@ The same example from the other side: one duty, followed from the law to its pro
 | Law | The Privacy Act limits who may see personal information | [Compliance 1](compliance/rules.md#1-rules) |
 | Obligation | [OBL-11](compliance/obligations.md#obl-11) | [Compliance 2](compliance/obligations.md#2-obligations) |
 | Policy | One company never sees another’s customers without a lawful reason and approval ([POL-009.5](policies/pol-009-privacy.md)) | [POL-009](policies/pol-009-privacy.md) |
-| Standard | One company gets data from another only through an approved interface ([STD-010](standards/std-010-approved-interfaces-only.md)) | [Standards 2](docs/standards.md#standards-2) |
+| Standard | One company gets data from another only through an approved interface ([STD-010](standards/std-010-interfaces.md)) | [Standards 2](docs/standards.md#standards-2) |
 | Requirement | [REQ-01](docs/requirements.md#req-01), with its control, owner and test | [Requirements](docs/requirements.md) |
 | Control | Separate accounts, networks and keys for each company | [landing-zones](https://github.com/euginevd/landing-zones) |
 | Risk | [RISK-01](risk/risks.md#risk-01), customer data is mixed between companies | [Risk 4](risk/risks.md#4-risks) |
@@ -103,10 +103,10 @@ The same example from the other side: one duty, followed from the law to its pro
 <summary><b>How a supplier is picked, run and left</b></summary>
 
 <p align="center">
-  <img src="docs/images/third-party-lifecycle.svg" alt="A supplier is checked before it’s signed, watched while it runs, and can always be left" width="100%">
+  <img src="docs/images/suppliers.svg" alt="A supplier is checked before it’s signed, watched while it runs, and can always be left" width="100%">
 </p>
 
-A supplier is checked before it’s signed, watched while it runs, and can always be left. The [third-party lifecycle](docs/third-party-lifecycle.md) has who leads each step and what it leaves behind.
+A supplier is checked before it’s signed, watched while it runs, and can always be left. The [third-party lifecycle](docs/suppliers.md) has who leads each step and what it leaves behind.
 
 </details>
 
@@ -134,7 +134,7 @@ A supplier is checked before it’s signed, watched while it runs, and can alway
 | [docs/](docs) | The architecture, background and roles |
 | [scripts/](scripts) | The checks, which anyone can run |
 
-Each rule is one short file. It says who owns the rule, whether it’s a must or a should, why it’s there, one example that passes and one that fails. [STD-001](standards/std-001-customer-data-stays-in-australia.md) is a good first one.
+Each rule is one short file. It says who owns the rule, whether it’s a must or a should, why it’s there, one example that passes and one that fails. [STD-001](standards/std-001-residency.md) is a good first one.
 
 - **Must:** it holds up a design until it’s fixed or has an exception.
 - **Should:** it can wait, with a condition and a date.
@@ -154,7 +154,7 @@ You don’t need any other tool to use this repo. arch-desk is a separate tool t
    python3 scripts/check.py
    ```
 
-4. **Open a pull request.** The checks run again. The owner on the file approves it. A coding agent can merge its own once every check passes, which breaks [STD-025](standards/std-025-coding-agents-never-merge.md), so it’s listed as [GEX-01](risk/exceptions.md#gex-01). The people are made up, so Eugine stands in for all of them (*proposed*).
+4. **Open a pull request.** The checks run again. The owner on the file approves it. A coding agent can merge its own once every check passes, which breaks [STD-025](standards/std-025-coding-agents.md), so it’s listed as [GEX-01](risk/exceptions.md#gex-01). The people are made up, so Eugine stands in for all of them (*proposed*).
 
 A design that can’t meet a rule needs an exception, with an owner and an end date within 12 months. [Risk 5](risk/exceptions.md#5-exceptions) has how that works, and there’s a [form](templates/exception-request.md) for it.
 

@@ -1,6 +1,6 @@
 # Data
 
-The group’s four data classes, who owns each kind of data and which system holds it. The policy behind it is [POL-004](../policies/pol-004-data-classification-and-handling.md). Each app maps its own data to them in its own doc.
+The group’s four data classes, who owns each kind of data and which system holds it. The policy behind it is [POL-004](../policies/pol-004-data-handling.md). Each app maps its own data to them in its own doc.
 
 ## 1. Classes
 
@@ -24,7 +24,7 @@ Three markers narrow a class further: **tipping-off** for the bank’s suspiciou
 
 ## 3. Loss prevention
 
-Microsoft Purview labels documents and email with the same four classes. It stops Restricted ones leaving by email, Teams, SharePoint or a laptop ([STD-006](../standards/std-006-data-loss-prevention.md)).
+Microsoft Purview labels documents and email with the same four classes. It stops Restricted ones leaving by email, Teams, SharePoint or a laptop ([STD-006](../standards/std-006-data-loss.md)).
 
 ## 4. AI data
 
@@ -32,7 +32,7 @@ Prompts, answers, agent memory, embeddings and evaluation sets are data like any
 
 *An embedding is a list of numbers that stands for a piece of text, so an agent can search by meaning.*
 
-The rules for AI data are in [Standards 1](standards.md#standards-1): its class ([STD-002](../standards/std-002-ai-data-keeps-its-class.md)), where it’s kept ([STD-001](../standards/std-001-customer-data-stays-in-australia.md)), how long for ([STD-007](../standards/std-007-data-retention.md)), agent memory ([STD-008](../standards/std-008-short-agent-memory.md)) and evaluation sets ([STD-005](../standards/std-005-no-real-data-in-testing.md)).
+The rules for AI data are in [Standards 1](standards.md#standards-1): its class ([STD-002](../standards/std-002-ai-class.md)), where it’s kept ([STD-001](../standards/std-001-residency.md)), how long for ([STD-007](../standards/std-007-data-retention.md)), agent memory ([STD-008](../standards/std-008-agent-memory.md)) and evaluation sets ([STD-005](../standards/std-005-test-data.md)).
 
 ## 5. Data owners
 

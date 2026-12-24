@@ -131,7 +131,7 @@ Who has an interest in the design, and the part that answers their concern.
 | --- | --- | --- |
 | Company boards and chief executives | What risk they’re accepting, and whether obligations are met | [Section 2](#2-drivers), [Risk 2](../risk/appetite.md#2-appetite) to [4](../risk/risks.md#4-risks), and [Compliance 1](../compliance/rules.md#1-rules) to [4](../compliance/accountability.md#4-accountability) |
 | Chief risk officer and internal audit | Whether every control has a reason and proof | [Risk](../risk/strategy.md), [Compliance](../compliance/rules.md) and [Requirements](requirements.md), then [Assurance 2](assurance.md#2-evidence-levels) and [10](assurance.md#10-foundations) |
-| Privacy officer | Whether people’s details are used fairly, and kept apart | [POL-009](../policies/pol-009-privacy.md), [Data](data.md) and [Templates 4](../templates/privacy-impact-assessment.md) |
+| Privacy officer | Whether people’s details are used fairly, and kept apart | [POL-009](../policies/pol-009-privacy.md), [Data](data.md) and [Templates 4](../templates/privacy-impact.md) |
 | Chief information officer | What to build, in what order, and what it leaves behind | [Business 1](business.md#1-capabilities), [Application 1](application.md#1-application-portfolio) and [Roadmap](roadmap.md) |
 | CISO | Whether security follows from what the business needs | [POL-001](../policies/pol-001-information-security.md), [Security](security.md), [Standards](standards.md) and [Assurance 10](assurance.md#10-foundations) |
 | Head of cloud | What the platform has to offer each company | [Technology](technology.md) and [Requirements](requirements.md), then landing-zones |

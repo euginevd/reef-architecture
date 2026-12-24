@@ -2,10 +2,10 @@
 
 These parts keep that mark until Eugine agrees to them:
 
-- **Rules:** every ID, and the file names. For the principles, the examples. For the standards, the whys, the must or should, the examples, the owners of sections 6 and 10, and [STD-046](../standards/std-046-application-register.md) to [STD-048](../standards/std-048-speed-target.md) as standards, because they turn group minimums into rules. For [PAT-001](../patterns/pat-001-share-through-one-approved-interface.md), the ID, its owner, that it’s a must, and the examples.
-- **Standard names:** the names architects use, from [STD-004](../standards/std-004-group-held-encryption-keys.md) to [STD-046](../standards/std-046-application-register.md). The IDs and each rule’s words are unchanged.
+- **Rules:** every ID, and the file names. For the principles, the examples. For the standards, the whys, the must or should, the examples, the owners of sections 6 and 10, and [STD-046](../standards/std-046-application-register.md) to [STD-048](../standards/std-048-speed-target.md) as standards, because they turn group minimums into rules. For [PAT-001](../patterns/pat-001-interface.md), the ID, its owner, that it’s a must, and the examples.
+- **Standard names:** the names architects use, from [STD-004](../standards/std-004-group-keys.md) to [STD-046](../standards/std-046-application-register.md). The IDs and each rule’s words are unchanged.
 - **New parts:** [STD-049](../standards/std-049-vulnerability-management.md), apart from its times, which Eugine agreed on 24 December 2026. When the clock starts is still proposed. So are the owner and proof of [REQ-11](requirements.md#req-11).
-- **Systems:** the file format, the names of Health Assist’s [member system](../systems/member-system.md) and [claims system](../systems/health-claims-system.md), and the owners and recovery tiers in [Application 1](application.md#1-application-portfolio), apart from aml-agents, travel-claims and health-assist.
+- **Systems:** the file format, the names of Health Assist’s [member system](../systems/member-system.md) and [claims system](../systems/health-claims.md), and the owners and recovery tiers in [Application 1](application.md#1-application-portfolio), apart from aml-agents, travel-claims and health-assist.
 - **Decisions:** the numbers, the file names, the owners, how long each is good for, and any reason marked that way in its record.
 - **Business and data:** the maturity ratings ([Business 1.1](business.md#11-maturity)) and the data owners ([Data 5](data.md#5-data-owners)).
 - **Governance:** the assumption owners ([Context 4.1](context.md#41-assumptions)), the RACI split ([Roles 3](roles.md#3-raci)), and how arch-desk fits into design reviews ([Assurance 4](assurance.md#4-design-reviews)).
@@ -16,7 +16,7 @@ These parts keep that mark until Eugine agrees to them:
 - **Platforms:** [delivery](../platforms/delivery.md) and [operations](../platforms/operations.md) as areas of their own, the security operations centre in [monitoring](../platforms/monitoring.md), and what each page says beyond the tools. Eugine picked the folder name and the grouping.
 - **Approvals:** the paths, the limits and who looks after the [page](approvals.md).
 - **Whole group:** [customer channels](../designs/channels.md), the [back office](../designs/office.md) and their six systems, [one rule followed to its proof](example.md), and the line under each project’s title.
-- **Suppliers:** the steps, the picture and the file name of the [third-party lifecycle](third-party-lifecycle.md).
+- **Suppliers:** the steps, the picture and the file name of the [third-party lifecycle](suppliers.md).
 - **Forms:** the list, the questions and who signs ([Templates 1](../templates/README.md#1-how-they-work)).
 - **Data, application and technology:** the data model and data by system ([Data 6](data.md#6-data-model) and [7](data.md#7-data-by-system)), the interface IDs ([Application 3](application.md#3-interfaces)), the technology status list ([Technology 7](technology.md#7-status)) and Microsoft Intune ([Technology 1](technology.md#1-tools)).
 - **This repo:** calling it the group’s enterprise architecture and GRC repository, the paragraph on what it’s for in the [README](../README.md), Eugine standing in for every owner, the “Who reads what” table in the [README](../README.md#who-reads-what), the folder, file names and format of the diagrams, and the file name of this page.
