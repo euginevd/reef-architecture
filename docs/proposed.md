@@ -39,4 +39,4 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 - **Goals:** how each one is measured ([Context 2](context.md#2-drivers)).
 - **Ratings:** the capabilities, their systems, how well each works today and its target ([Business 1.1](business.md#11-maturity)).
 - **Roadmap:** the order, the rough dates, and when each stage is reached.
-- **This repo:** calling it the group’s enterprise architecture and GRC repository, the file formats, the pictures, and the “Who reads what” table.
+- **This repo:** calling it an enterprise security architecture reference, the file formats and the pictures.

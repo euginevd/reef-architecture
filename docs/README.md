@@ -8,7 +8,7 @@ The architecture, and how the group runs it.
 - **[Vision](vision.md):** The ten principles, and the AI policy.
 - **[Requirements](requirements.md):** Eleven things every design has to meet, and the rules that check them.
 - **[Roadmap](roadmap.md):** Where the group is, where it’s heading, and in what order.
-- **[Example](example.md):** One rule, followed from the law to its proof.
+- **[Example](example.md):** One rule, followed from the duty behind it to its proof.
 - **[Proposed](proposed.md):** What nobody has agreed to yet.
 
 ## Architecture

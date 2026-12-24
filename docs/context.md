@@ -85,7 +85,7 @@ The group uses a small set, each for one job.
 
 ### 5.1 Documents
 
-The [README](../README.md#whats-inside) and [docs](README.md) list every page. These go by another name in some groups:
+The [README](../README.md#architecture-library) and [docs](README.md) list every page. These go by another name in some groups:
 
 | Often called | Here |
 | --- | --- |
