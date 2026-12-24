@@ -67,7 +67,7 @@ Each rule is one short file with an owner, a reason, an example that passes and 
 - **Real:** The laws, the code in the linked repos, and the evidence levels.
 - **Fictional:** The group, its people, its figures and the systems it runs.
 - **Tested with mocks:** The platform’s controls. None has run in a live cloud yet ([evidence levels](docs/assurance.md#2-evidence-levels)).
-- **Only designed:** The account check between two companies, and everything in [designs/](designs).
+- **Only designed:** The account check between two companies, and what’s in [designs/](designs). The systems those pages cover can still be in use, and [each one’s file](systems) says so.
 - **Not approved:** Eight of the nine policies are drafts, and no board has approved anything. [What’s still proposed](docs/proposed.md) lists the rest.
 
 A blank in a register means nobody has settled it yet.

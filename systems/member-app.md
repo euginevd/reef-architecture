@@ -3,7 +3,7 @@ name: Member app
 code:
 company: Health Assist
 owner: Head of member services
-lifecycle: blueprint
+lifecycle: in use
 runs-on: Bought as a service, in Australia
 data-class: Restricted, health
 recovery-tier: Important

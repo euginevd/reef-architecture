@@ -1,6 +1,6 @@
 # Customer channels
 
-How customers reach each company, and how it knows it’s them. The design is *proposed*. Nothing here has been built, tested or approved by anyone.
+How customers reach each company, and how it knows it’s them. The four systems below are in use. How they sign customers in is a *proposed* design, and that part hasn’t been built, tested or approved by anyone.
 
 ![Whichever way a customer comes in, the same check happens before anything risky](../docs/images/channels.svg)
 
@@ -12,14 +12,14 @@ How customers reach each company, and how it knows it’s them. The design is *p
 | UnderCover | Website for quotes and policies, the travel-claims portal for claims, and contact centre |
 | Health Assist | Member app and website, and contact centre |
 
-| New system | Business owner | Where it runs | Data class | Recovery tier |
+| System | Business owner | Where it runs | Data class | Recovery tier |
 | --- | --- | --- | --- | --- |
 | Digital banking, the bank’s app and website | Head of customer operations | The group’s data centres, behind Cloudflare | Restricted | Critical |
 | UnderCover website | Head of policy operations | The group’s data centres, behind Cloudflare | Restricted | Important |
 | Member app, with its website | Head of member services | Bought as a service, in Australia | Restricted, health | Important |
 | Contact centre | Chief information officer, for all three | Bought as a service, in Australia | Restricted, health | Important |
 
-All four are blueprints, and none is built. Digital banking is Critical because it’s how most payments start ([OPS-01](../risk/critical-operations.md#ops-01)). The contact centre is one service with a separate area for each company, so nobody at one can see another’s calls.
+All four are in use. Digital banking is Critical because it’s how most payments start ([OPS-01](../risk/critical-operations.md#ops-01)). The contact centre is one service with a separate area for each company, so nobody at one can see another’s calls.
 
 **Signing in:**
 

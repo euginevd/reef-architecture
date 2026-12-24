@@ -3,7 +3,7 @@ name: Digital banking
 code:
 company: Reef Bank
 owner: Head of customer operations
-lifecycle: blueprint
+lifecycle: in use
 runs-on: The group’s data centres, behind Cloudflare
 data-class: Restricted
 recovery-tier: Critical

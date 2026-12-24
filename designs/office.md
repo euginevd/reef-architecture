@@ -1,15 +1,13 @@
 # Back office
 
-The two systems every company needs to run, whatever it sells. [Business 1](../docs/business.md#1-capabilities) lists finance and people as shared functions. The design is *proposed*. Nothing here has been built, tested or approved by anyone.
+The two systems every company needs to run, whatever it sells. [Business 1](../docs/business.md#1-capabilities) lists finance and people as shared functions. Both are in use. The steps and money rules below are a *proposed* design, and that part hasn’t been built, tested or approved by anyone.
 
 ## Design
 
-| New system | Business owner | Where it runs | Data class | Recovery tier |
+| System | Business owner | Where it runs | Data class | Recovery tier |
 | --- | --- | --- | --- | --- |
 | Finance system, for the accounts, invoices and buying | Head of finance | Bought as a service, in Australia | Confidential | Important |
 | People system, for staff records and payroll | Head of people | Bought as a service, in Australia | Confidential | Important |
-
-Both are blueprints, and neither is built.
 
 **Joining, moving and leaving starts in the people system:**
 
