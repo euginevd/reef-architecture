@@ -10,14 +10,51 @@ A living reference built around a fictional Australian financial group.
 
 [![Checks](https://github.com/euginevd/reef-architecture/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/euginevd/reef-architecture/actions/workflows/checks.yml)
 
-[Library](#architecture-library) · [Lifecycle](#security-architecture-lifecycle) · [In practice](#architecture-in-practice) · [Context](#enterprise-context) · [Implementations](#reference-implementations) · [Evidence](#implementation-and-evidence-status)
+[Context](#enterprise-context) · [Lifecycle](#security-architecture-lifecycle) · [In practice](#architecture-in-practice) · [Library](#architecture-library) · [Implementations](#reference-implementations) · [Evidence](#implementation-and-evidence-status)
 
 </div>
 
-Rules trace back to the risk or legal duty behind them, and forward to their evidence, or the gap where there’s none yet.
+Security architects get principles, standards, patterns and blueprints, each traced to a business risk. GRC leads get risks and legal duties, each with an owner, a control, its evidence and its gaps.
 
-- **For enterprise security architects:** principles, standards, patterns and blueprints, each traced to a business risk. Start with [Security](docs/security.md), then the [standards](docs/standards.md) and [blueprints](blueprints/README.md).
-- **For GRC leads:** risks and legal duties, each with an owner, a control, its proof and its gaps. Start with [risk on a page](risk/posture.md), then the [obligations](compliance/obligations.md) and the [2027 plan](compliance/plan.md).
+## Enterprise context
+
+Reef Financial Group owns a bank, a travel insurance business and a health fund, all on one cloud platform. Each has its own obligations and its own customers’ data, so none may see another’s without approval.
+
+<p align="center">
+  <img src="docs/images/big-picture.svg" alt="One listed group, three companies, one shared platform" width="100%">
+</p>
+
+## Security architecture lifecycle
+
+Security architecture starts with strategy and carries through to operations, and what’s learned there feeds back.
+
+<p align="center">
+  <img src="docs/images/lifecycle.svg" alt="Security architecture connects strategy to operations, and what’s learned feeds back" width="100%">
+</p>
+
+## Architecture in practice
+
+Every rule traces back to the risk or legal duty behind it, and forward to its evidence, or the gap where there’s none yet. Here’s data residency, from the law to its test:
+
+<p align="center">
+  <img src="docs/images/example.svg" alt="A duty to protect data ends up as a refused change" width="100%">
+</p>
+
+<details>
+<summary><b>Each step, with its source</b></summary>
+
+| Layer | Data residency |
+| --- | --- |
+| Law | The Privacy Act says to [protect personal information](compliance/obligations.md#obl-11) |
+| Risk | Customer data could be [stolen, leaked or mixed](risk/risks.md#risk-01) |
+| Policy | Reef chooses to [keep Restricted data in Australia](policies/pol-001-information-security.md). The Act has no blanket rule that says so |
+| Standard | [Sydney and Melbourne only](standards/std-001-residency.md) |
+| Control | The platform’s [guardrails](https://github.com/euginevd/landing-zones/blob/main/docs/standards/guardrails.md) refuse other regions |
+| Test | A storage bucket in the United States is [refused](https://github.com/euginevd/landing-zones/blob/main/tests/policies/insecure/aws/GR-01.json), tested with mocks |
+
+</details>
+
+[The full trace](docs/example.md) has every step, and what isn’t proven yet.
 
 ## Architecture library
 
@@ -28,14 +65,17 @@ Rules trace back to the risk or legal duty behind them, and forward to their evi
 A rule is one short file, with an owner, a reason, an example that passes and one that fails. A **must** holds up a design until it’s fixed or has an [exception](risk/exceptions.md#5-exceptions). A **should** can wait, with a condition and a date.
 
 <details>
-<summary><b>Open a part of the library</b></summary>
+<summary><b>What’s in each part</b></summary>
 
-| Why | Rules | Designs | Running it |
-| --- | --- | --- | --- |
-| [Compliance](compliance/README.md) | [Policies](policies/README.md) | [Blueprints](blueprints/README.md) | [Platforms](platforms/README.md) |
-| [Risk](risk/README.md) | [Principles](docs/vision.md#1-principles) | [Designs](designs/README.md) | [Systems](systems/README.md) |
-| [Incidents](risk/incidents.md) | [Standards](docs/standards.md) | [Decisions](decisions/README.md) | [Third parties](docs/suppliers.md) |
-| [Board report](risk/board-report.md) | [Patterns](docs/standards.md#patterns) | [All architecture docs](docs/README.md) | [Assurance](docs/assurance.md) |
+| Part | What it holds |
+| --- | --- |
+| [Risk](risk/README.md) | The risk register, appetite, exceptions, suppliers and incidents. [Risk on a page](risk/posture.md) has the ones that are Too high, with their gaps and dates |
+| [Compliance](compliance/README.md) | Each law and legal duty, who owns it, what covers it, and [the plan](compliance/plan.md) for the gaps |
+| [Policies](policies/README.md) | What the group commits to |
+| [Principles](docs/vision.md#1-principles), [standards](docs/standards.md) and [patterns](docs/standards.md#patterns) | What a design has to meet, and the approved ways to do it |
+| [Blueprints](blueprints/README.md), [designs](designs/README.md) and [decisions](decisions/README.md) | Whole designs to copy, the group’s own designs, and why each choice was made |
+| [Platforms](platforms/README.md), [systems](systems/README.md) and [third parties](docs/suppliers.md) | What the group runs, and who it relies on |
+| [Architecture docs](docs/README.md) | The business, data, application, technology and [security](docs/security.md) views, and [how controls are assured](docs/assurance.md) |
 
 </details>
 
@@ -55,38 +95,9 @@ The examples are fictional, and some use their own layout. [All templates](templ
 
 </details>
 
-## Security architecture lifecycle
-
-<p align="center">
-  <img src="docs/images/lifecycle.svg" alt="Security architecture connects strategy to operations, and what’s learned feeds back" width="100%">
-</p>
-
-## Architecture in practice
-
-This is the trace for one control, data residency:
-
-| Layer | Data residency |
-| --- | --- |
-| Law | The Privacy Act says to [protect personal information](compliance/obligations.md#obl-11) |
-| Risk | Customer data could be [stolen, leaked or mixed](risk/risks.md#risk-01) |
-| Policy | Reef chooses to [keep Restricted data in Australia](policies/pol-001-information-security.md). The Act has no blanket rule that says so |
-| Standard | [Sydney and Melbourne only](standards/std-001-residency.md) |
-| Control | The platform’s [guardrails](https://github.com/euginevd/landing-zones/blob/main/docs/standards/guardrails.md) refuse other regions |
-| Test | A storage bucket in the United States is [refused](https://github.com/euginevd/landing-zones/blob/main/tests/policies/insecure/aws/GR-01.json), tested with mocks |
-
-[The full trace](docs/example.md) has every step, and what isn’t proven yet. [Obligations](compliance/obligations.md) and [requirements](docs/requirements.md) do the same for the rest.
-
-## Enterprise context
-
-Reef Financial Group owns a bank, a travel insurance business and a health fund, all on one cloud platform. Each has its own obligations and its own customers’ data, so none may see another’s without approval. [Context](docs/context.md) has the group’s goals, structure and constraints.
-
-<p align="center">
-  <img src="docs/images/big-picture.svg" alt="One listed group, three companies, one shared platform" width="100%">
-</p>
-
 ## Reference implementations
 
-The rules become code in linked repos. None of it has been deployed to a live cloud.
+The rules become code in linked repos. None of it is running in a live cloud today.
 
 | Repository | What it does | Status |
 | --- | --- | --- |
@@ -97,15 +108,22 @@ The rules become code in linked repos. None of it has been deployed to a live cl
 
 ## Implementation and evidence status
 
-**The laws and the code are real. The group, its people and its figures are fictional.** No board has approved anything, and every policy but [POL-001](policies/pol-001-information-security.md) is a draft.
+**The laws and the code are real. The group, its people and its figures are fictional.**
+
+| State | What |
+| --- | --- |
+| Tested with mocks | The platform’s guardrails, in landing-zones |
+| Designed, not built | The account check, the API gateway and the blueprints with no code yet |
+| Not proven live | Every control. No evidence here comes from a live cloud |
+| Not approved | No board has approved anything, and every policy but POL-001 is a draft |
 
 <details>
-<summary><b>What’s only designed or proposed</b></summary>
+<summary><b>How to read these, and what’s still proposed</b></summary>
 
-- **Designed, not built:** the account check, the API gateway, everything in [designs](designs/README.md), and the blueprints with no code yet. Some of those pages cover systems [already in use](systems/README.md).
+- **Evidence levels:** every control is designed, in code, tested with mocks or proven live. [Assurance](docs/assurance.md#2-evidence-levels) says what each one means.
+- **Designs:** everything in [designs](designs/README.md) is a design only. Some of those pages cover systems [already in use](systems/README.md).
 - **POL-001:** in use, with no approval date recorded.
 - **Proposed:** [what nobody has agreed to yet](docs/proposed.md). A blank in a register means nobody has settled it.
-- **How far each control has got:** the [four evidence levels](docs/assurance.md#2-evidence-levels).
 
 A real group would keep a library like this private, because it lists what isn’t protected yet.
 
