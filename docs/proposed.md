@@ -14,7 +14,7 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 
 **Risk and compliance**
 
-- **Registers:** the IDs, owners and levels in [Risk 4](../risk/risks.md#4-risks), which six are the top risks, how bad each level is and the rule on broken limits in [Risk 3](../risk/strategy.md#3-levels), the limits in [Risk 2](../risk/appetite.md#2-appetite) and what its last seven appetites mean, the tolerance levels in [Risk 6](../risk/critical-operations.md#6-critical-operations).
+- **Registers:** the IDs, owners and levels in [Risk 4](../risk/risks.md#4-risks), which seven are the top risks, how bad each level is and the rule on broken limits in [Risk 3](../risk/strategy.md#3-levels), the limits in [Risk 2](../risk/appetite.md#2-appetite) and what its last seven appetites mean, the tolerance levels in [Risk 6](../risk/critical-operations.md#6-critical-operations).
 - **Exceptions:** every draft, with its owner, what lowers the risk, and its end date. So is who approves each kind of exception.
 - **Incidents:** everything in [Incidents](../risk/incidents.md) that a law doesn’t set, and the clean servers and three-day aim in [Backup](../platforms/backup.md).
 - **AI ratings:** the [three levels, and how the model risk committee works](../risk/ai-systems.md#how-theyre-rated).

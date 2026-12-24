@@ -34,7 +34,7 @@ A supplier fails, is attacked or changes its terms, and the group finds out then
 
 ## Who agreed
 
-Nobody yet. The chief risk officer approves it, and the group board agrees to the plan, because the group’s limit on suppliers is broken.
+Nobody yet. The chief risk officer approves it, and the group board agrees to the plan and what’s left, because the group’s limit on suppliers is broken.
 
 ## What’s left
 

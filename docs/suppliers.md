@@ -34,6 +34,6 @@ These were read from the vendors’ public pages. No tender was run, no vendor w
 
 Checked online on 24 December 2026.
 
-- **The rule:** CPS 230, APRA’s operational risk standard (section 6), asks for due diligence, a proper selection process, a risk assessment, a written agreement, monitoring and an orderly exit. Paragraph 60 asks for the internal audit review. It doesn’t say there has to be a tender.
+- **The rule:** [CPS 230](https://www.apra.gov.au/standards/cps-230), APRA’s operational risk standard, asks for due diligence, a proper selection process, a risk assessment, a written agreement, monitoring and an orderly exit. It also asks for the internal audit review. It doesn’t say there has to be a tender.
 - **The stages:** [US bank regulators](https://www.federalreserve.gov/frrs/guidance/interagency-guidance-on-third-party-relationships.htm) name five: planning, due diligence and selection, contract negotiation, ongoing monitoring and termination. The seven here are the same run, with the picking part split up.
 - **The tender:** the [Reserve Bank of Australia’s own RFP rules](https://www.rba.gov.au/procurement/request-for-proposal-process-conditions/process-conditions.html) have set criteria, a shortlist, presentations and conflict of interest checks, and say the cheapest won’t always win.

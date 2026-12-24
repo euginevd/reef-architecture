@@ -11,7 +11,7 @@ The group’s material service providers, from its baseline ([Technology 4](../d
 | <a id="sup-03"></a>SUP-03 | Google | Google Cloud, and one AI model | [OPS-07](critical-operations.md#ops-07) | It owns Wiz | Head of cloud |  |  |
 | <a id="sup-04"></a>SUP-04 | ServiceNow | Requests, changes, assets and risk records | [OPS-07](critical-operations.md#ops-07) |  | Chief information officer |  |  |
 | <a id="sup-05"></a>SUP-05 | Core banking’s vendor | Accounts and deposits. Not named yet | [OPS-01](critical-operations.md#ops-01), [OPS-02](critical-operations.md#ops-02) |  | Head of banking operations |  |  |
-| <a id="sup-06"></a>SUP-06 | Cloudflare | Sits in front of every public app | [OPS-01](critical-operations.md#ops-01), [OPS-02](critical-operations.md#ops-02), [OPS-06](critical-operations.md#ops-06) |  | Head of cloud |  |  |
+| <a id="sup-06"></a>SUP-06 | Cloudflare | Sits in front of every public app | [OPS-01](critical-operations.md#ops-01), [OPS-02](critical-operations.md#ops-02), [OPS-05](critical-operations.md#ops-05), [OPS-06](critical-operations.md#ops-06) |  | Head of cloud |  |  |
 | <a id="sup-07"></a>SUP-07 | Palo Alto Networks | Every firewall, and attack detection on servers and laptops | [OPS-01](critical-operations.md#ops-01) to [OPS-07](critical-operations.md#ops-07) | It owns CyberArk, which owns Venafi | Head of cloud |  |  |
 | <a id="sup-08"></a>SUP-08 | UnderCover’s underwriter | Carries the insurance, and decides claims too big for UnderCover | [OPS-06](critical-operations.md#ops-06) |  | UnderCover’s chief executive |  |  |
 | <a id="sup-09"></a>SUP-09 | Services Australia | Runs ECLIPSE, the hub for hospitals and Medicare | [OPS-04](critical-operations.md#ops-04) |  | Health Assist’s chief executive |  |  |
@@ -50,7 +50,7 @@ One vendor could turn out to supply more than one system. No provider has been a
 | The payment company UnderCover and Health Assist use | Not settled. Nobody has said which one it is, or whether claims are paid through it ([Card data](../designs/cards.md)). That’s due by 31 March 2027 |
 | Finance and people system vendors | No critical operation relies on them within its tolerance |
 
-**Named by CPS 230:** paragraph 50 counts these as material unless the company can justify leaving them out. Each company’s chief executive settles the unknown ones by 31 March 2027.
+**Named by CPS 230:** its section on material service providers counts these as material unless the company can justify leaving them out. Each company’s chief executive settles the unknown ones by 31 March 2027.
 
 | Service | For | Here |
 | --- | --- | --- |

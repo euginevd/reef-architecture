@@ -15,7 +15,7 @@ Each system’s own page in [systems/](../systems) holds its figure. The check a
 | **Total** | **A$115,638,400** |
 
 - **Counted:** licences, subscriptions, support, hosting and running costs.
-- **Left out:** staff, projects and the [shared platforms](../platforms), so this isn’t everything the group spends on technology. The head of cloud adds the platforms by 28 February 2027.
+- **Left out:** staff, projects and the [shared platforms](../platforms), so this isn’t everything the group spends on technology. The head of cloud lists each shared tool by 28 February 2027, with its owner, end date and cost.
 - **Blank:** health-assist, because it has no business case or accounts yet.
 - **Against the limits in [Approvals](approvals.md):** arch-desk’s cost alone puts it on the middle path, and the whole group relying on it moves it up to the full one. Cost puts aml-agents and travel-claims on the middle path over three years, and customer data moves them up too. Everything else is past A$1 million, so it takes the full one.
 

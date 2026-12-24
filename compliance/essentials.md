@@ -1,6 +1,6 @@
 # ASD Essentials
 
-[POL-001](../policies/pol-001-information-security.md) follows the Australian Signals Directorate’s [Essentials for enterprise IT](https://www.cyber.gov.au/sites/default/files/2026-10/ASD%20Essentials%20for%20enterprise%20IT.pdf), from October 2026. It has eight areas, and says to do the outer edge and sign-in first. This is which rules answer each one, and what isn’t there yet:
+[POL-001](../policies/pol-001-information-security.md) follows the Australian Signals Directorate’s [Essentials for enterprise IT](https://www.cyber.gov.au/sites/default/files/2026-10/ASD%20Essentials%20for%20enterprise%20IT.pdf), from October 2026. It has eight areas, and says to do the outer edge and sign-in first. ASD has a [second one for cloud](https://www.cyber.gov.au/publication/essentials-for-cloud), and nobody has compared the rules with it yet ([the 2027 plan](plan.md)). This is which rules answer each area of the first, and what isn’t there yet:
 
 | Area | What answers it | Not there yet |
 | --- | --- | --- |

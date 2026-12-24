@@ -5,7 +5,7 @@
 - **Status:** Draft
 - **Signed by:** Nobody yet
 - **Good until:** 23 December 2027, if it’s signed
-- **Project:** Microsoft 365, and Health Assist’s member and claims systems
+- **Project:** Microsoft 365, the contact centre, and Health Assist’s member system, claims system and app
 - **Company:** Every company
 
 *A draft allows nothing. It’s on the [risk and exception form](../../templates/exception-request.md).*
@@ -20,7 +20,7 @@ They’re bought as a service, and nobody has recorded who holds the keys.
 
 ## Risk
 
-The supplier, or someone who gets into it, could read customer data without the group knowing. **High:** the member and claims records are health details.
+The supplier, or someone who gets into it, could read customer data without the group knowing. **Too high:** Health Assist’s records cover about 300,000 members.
 
 ## In the meantime
 
@@ -33,7 +33,7 @@ The supplier, or someone who gets into it, could read customer data without the 
 
 ## Who agreed
 
-Nobody yet. The CISO approves it, and each company’s chief executive accepts what’s left.
+Nobody yet. The CISO approves it, and each company’s board agrees to the plan, because it’s Too high.
 
 ## What’s left
 
