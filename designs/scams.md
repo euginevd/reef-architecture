@@ -21,6 +21,7 @@ How Reef Bank stops a customer losing money to a scam, and what it does when one
 - **Yearly sign-off:** a senior officer of the bank certifies its scam policies in writing. *Proposed* as Reef Bank’s chief executive. Those records are kept for at least six years.
 - **Customers can:** report a scam at any hour (*proposed*), complain to the bank, then go to the Australian Financial Complaints Authority (AFCA).
 - **Kept apart from aml-agents:** it looks at money laundering alerts, not scams. If a scam also looks like laundering, the case goes to that team as well. What the bank tells the customer never mentions a suspicious matter report ([STD-011](../standards/std-011-prohibited-data-sharing.md)).
+- **Where customers see it:** in the app, on the website, by phone and in branches ([Customer channels](channels.md)).
 - **No AI decides:** a person makes every scam decision ([STD-028](../standards/std-028-human-oversight.md)).
 
 ## Who owns it

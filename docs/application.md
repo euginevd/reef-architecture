@@ -8,11 +8,11 @@ Every main system, with who owns it, what it holds and where it is in its life. 
 
 | Company | Systems |
 | --- | --- |
-| Reef Bank | [Core banking](../systems/core-banking.md), [Payments and cards](../systems/payments-and-cards.md), [Lending](../systems/lending.md), [Customer records](../systems/customer-records.md), [Financial crime systems](../systems/financial-crime-systems.md), [Data warehouse](../systems/data-warehouse.md), [aml-agents](../systems/aml-agents.md) |
-| UnderCover | [Policy system](../systems/policy-system.md), [travel-claims](../systems/travel-claims.md) |
-| Health Assist | [Member system](../systems/member-system.md), [Health claims system](../systems/health-claims-system.md), [health-assist](../systems/health-assist.md) |
+| Reef Bank | [Core banking](../systems/core-banking.md), [Payments and cards](../systems/payments-and-cards.md), [Lending](../systems/lending.md), [Customer records](../systems/customer-records.md), [Financial crime systems](../systems/financial-crime-systems.md), [Data warehouse](../systems/data-warehouse.md), [Digital banking](../systems/digital-banking.md), [aml-agents](../systems/aml-agents.md) |
+| UnderCover | [Policy system](../systems/policy-system.md), [UnderCover website](../systems/undercover-website.md), [travel-claims](../systems/travel-claims.md) |
+| Health Assist | [Member system](../systems/member-system.md), [Health claims system](../systems/health-claims-system.md), [Member app](../systems/member-app.md), [health-assist](../systems/health-assist.md) |
 | Group | [arch-desk](../systems/arch-desk.md) |
-| Every company | [Microsoft 365](../systems/microsoft-365.md), [ServiceNow](../systems/servicenow.md), [GitHub](../systems/github.md) |
+| Every company | [Microsoft 365](../systems/microsoft-365.md), [ServiceNow](../systems/servicenow.md), [GitHub](../systems/github.md), [Contact centre](../systems/contact-centre.md), [Finance system](../systems/finance-system.md), [People system](../systems/people-system.md) |
 
 Every app also has a record in ServiceNow ([STD-046](../standards/std-046-application-register.md)), and so does every AI agent ([STD-027](../standards/std-027-agent-inventory.md)).
 
@@ -49,3 +49,5 @@ The connections between systems that matter at group level. The IDs are *propose
 | <a id="int-10"></a>INT-10 | Reef Bank | Companies the Australian Competition and Consumer Commission (ACCC) has accredited | The data a customer agrees to share ([Open banking](../designs/sharing.md)) | One set of interfaces to the national standards, behind Cloudflare and the central edge | Designed |
 | <a id="int-11"></a>INT-11 | UnderCover | Its underwriter | Policies sold, claims, claims too big to approve, and bad news ([UnderCover and its underwriter](../designs/underwriter.md)) | The platform’s hub and firewall | Designed |
 | <a id="int-12"></a>INT-12 | Hospitals and Medicare, both ways | Health Assist | Cover checks, claims, payments and treatment data ([Hospitals and Medicare](../designs/hospitals.md)) | ECLIPSE, the hub Services Australia runs | Designed |
+| <a id="int-13"></a>INT-13 | People system | SailPoint | Who joins, moves and leaves ([Back office](../designs/office.md)) |  | Designed |
+| <a id="int-14"></a>INT-14 | Each company’s main systems | Finance system | Daily totals only, with no customer names |  | Designed |

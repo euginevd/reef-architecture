@@ -4,16 +4,16 @@ What every company uses: the standard tools, the approved AI models, the recover
 
 ## 1. Tools
 
-The group’s tool standards. A project uses these unless the architecture review board agrees otherwise. [Decisions 2](../decisions/README.md#tools) has why each was picked. Each area is a building block, and a product fills it. So a product can be swapped without changing the design.
+The group’s tool standards. A project uses these unless the architecture review board agrees otherwise. [Decisions 2](../decisions/README.md#tools) has why each was picked. Each area is a building block, and a product fills it. So a product can be swapped without changing the design. Each area links to its page in platforms/, which says how the shared service works across the group. The clouds have [a page](../platforms/cloud.md) too.
 
 | Area | Group’s choice |
 | --- | --- |
-| Identity and access | Microsoft Entra ID, SailPoint for access reviews, CyberArk for privileged access and secrets, Microsoft Intune for laptops and phones (*proposed*, the group doesn’t have it yet) |
-| Code and pipeline | GitHub with Advanced Security, Terraform, JFrog Artifactory, GitHub Copilot and Claude Code |
-| Network and edge | Palo Alto firewalls, Cloudflare, Illumio for older servers |
-| Detection | Microsoft Sentinel, Wiz, Palo Alto Cortex XDR (extended detection and response), Qualys |
-| Data and keys | Thales, Venafi for certificates, Commvault, Microsoft Purview |
-| Operations | ServiceNow, Datadog, Apptio Cloudability |
+| [Identity and access](../platforms/identity.md) | Microsoft Entra ID, SailPoint for access reviews, CyberArk for privileged access and secrets, Microsoft Intune for laptops and phones (*proposed*, the group doesn’t have it yet) |
+| [Code and pipeline](../platforms/delivery.md) | GitHub with Advanced Security, Terraform, JFrog Artifactory, GitHub Copilot and Claude Code |
+| [Network and edge](../platforms/network.md) | Palo Alto firewalls, Cloudflare, Illumio for older servers |
+| [Detection](../platforms/monitoring.md) | Microsoft Sentinel, Wiz, Palo Alto Cortex XDR (extended detection and response), Qualys |
+| [Data and keys](../platforms/keys.md), with [backup](../platforms/backup.md) | Thales, Venafi for certificates, Commvault, Microsoft Purview |
+| [Operations](../platforms/operations.md), with [monitoring](../platforms/monitoring.md) for Datadog | ServiceNow, Datadog, Apptio Cloudability |
 
 ## 2. AI models
 

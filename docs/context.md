@@ -46,7 +46,7 @@ Goals:
 ![Who owns risk, and who approves a new project](images/organisation.svg)
 
 - **Technology:** the chief information security officer (CISO) and the head of cloud report to the chief information officer. The head of cloud runs the group’s cloud platform.
-- **Approvals:** the architecture review board (ARB) checks designs against the group’s standards. The change advisory board (CAB) approves changes to live systems, with routine ones approved in advance.
+- **Approvals:** the architecture review board (ARB) checks designs against the group’s standards. The change advisory board (CAB) approves changes to live systems, with routine ones approved in advance. The investment committee funds anything on the full path. Below that, [Approvals](approvals.md) says who does.
 - **Accountability:** each company keeps its own board, which stays answerable for its information security even when it relies on a group service. The Financial Accountability Regime (FAR) names the senior executives accountable.
 
 ## 4. Constraints

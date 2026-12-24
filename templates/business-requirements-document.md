@@ -50,6 +50,12 @@ Answer:
 
 Answer:
 
+## Worth it
+
+*What it costs over three years, and what the group gets back.*
+
+Answer:
+
 ## Buy or build
 
 *What was compared, and the result.*

@@ -6,7 +6,7 @@ The work each company can’t stop for long, and what it relies on. CPS 230 name
 
 | ID | Company | Operation | Systems | Tier | Longest down | Most data lost | Least service |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a id="ops-01"></a>OPS-01 | Reef Bank | Payments, with clearing and settlement | Payments and cards, Core banking | Critical |  |  |  |
+| <a id="ops-01"></a>OPS-01 | Reef Bank | Payments, with clearing and settlement | Payments and cards, Core banking, Digital banking | Critical |  |  |  |
 | <a id="ops-02"></a>OPS-02 | Reef Bank | Taking and managing deposits | Core banking | Critical |  |  |  |
 | <a id="ops-03"></a>OPS-03 | Reef Bank | Customer enquiries | Customer records | Important |  |  |  |
 | <a id="ops-04"></a>OPS-04 | Health Assist | Paying claims | Health claims system | Important |  |  |  |

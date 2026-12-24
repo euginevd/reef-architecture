@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 316" width="760" height="316" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">Whichever way a customer comes in, the same check happens before anything risky</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8C959F"/></marker></defs>
+  <rect width="760" height="316" rx="8" fill="#FFFFFF"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#1F2328">Whichever way a customer comes in, the same check happens before anything risky</text>
+  <rect x="24" y="48" width="208" height="244" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="40" y="71" font-size="13" font-weight="600" fill="#1F2328">Ways in</text>
+  <rect x="40" y="82" width="176" height="42" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="128" y="107.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Apps</text>
+  <rect x="40" y="132" width="176" height="42" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="128" y="157.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Websites and portals</text>
+  <rect x="40" y="182" width="176" height="42" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="128" y="207.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Contact centre</text>
+  <rect x="40" y="232" width="176" height="42" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="128" y="257.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Branches</text>
+  <rect x="280" y="130" width="200" height="80" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <text x="380" y="158.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Sign-in</text>
+  <text x="380" y="175.5" font-size="11.5" text-anchor="middle" fill="#57606A">One for each company,</text>
+  <text x="380" y="190.5" font-size="11.5" text-anchor="middle" fill="#57606A">with a second check if it’s risky</text>
+  <rect x="528" y="48" width="208" height="244" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="544" y="71" font-size="13" font-weight="600" fill="#1F2328">Main systems</text>
+  <rect x="544" y="82" width="176" height="56" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="632" y="114.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Reef Bank</text>
+  <rect x="544" y="149" width="176" height="56" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="632" y="181.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">UnderCover</text>
+  <rect x="544" y="216" width="176" height="56" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="632" y="248.5" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Health Assist</text>
+  <path d="M232 170H280" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M480 170H528" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+</svg>

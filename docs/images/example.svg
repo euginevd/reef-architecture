@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 614" width="760" height="614" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">One sentence in a law ends up as a refused change</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8C959F"/></marker></defs>
+  <rect width="760" height="614" rx="8" fill="#FFFFFF"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#1F2328">One sentence in a law ends up as a refused change</text>
+  <rect x="24" y="48" width="712" height="164" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="40" y="134.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Why</text>
+  <rect x="128" y="60" width="592" height="36" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="144" y="82.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">1. Law</text>
+  <text x="272" y="82" font-size="11.5" text-anchor="start" fill="#57606A">Protect personal information properly</text>
+  <rect x="128" y="112" width="592" height="36" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="144" y="134.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">2. Risk</text>
+  <text x="272" y="134" font-size="11.5" text-anchor="start" fill="#57606A">Customer data is stolen, leaked or mixed between companies</text>
+  <path d="M424 96V112" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <rect x="128" y="164" width="592" height="36" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="144" y="186.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">3. Policy</text>
+  <text x="272" y="186" font-size="11.5" text-anchor="start" fill="#57606A">The class of the information decides how it’s treated</text>
+  <path d="M424 148V164" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <rect x="24" y="226" width="712" height="112" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="40" y="286.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Rule</text>
+  <rect x="128" y="238" width="592" height="36" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <text x="144" y="260.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">4. Standard</text>
+  <text x="272" y="260" font-size="11.5" text-anchor="start" fill="#57606A">Confidential and Restricted data stays in Sydney and Melbourne</text>
+  <path d="M424 200V238" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <rect x="128" y="290" width="592" height="36" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="144" y="312.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">5. Requirement</text>
+  <text x="272" y="312" font-size="11.5" text-anchor="start" fill="#57606A">Restricted data stays in Sydney and Melbourne</text>
+  <path d="M424 274V290" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <rect x="24" y="352" width="712" height="112" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="40" y="412.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Build</text>
+  <rect x="128" y="364" width="592" height="36" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="144" y="386.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">6. Control</text>
+  <text x="272" y="386" font-size="11.5" text-anchor="start" fill="#57606A">Guardrails refuse other regions</text>
+  <path d="M424 326V364" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <rect x="128" y="416" width="592" height="36" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="144" y="438.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">7. Solution</text>
+  <text x="272" y="438" font-size="11.5" text-anchor="start" fill="#57606A">aml-agents only accepts Sydney, with copies in Melbourne</text>
+  <path d="M424 400V416" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <rect x="24" y="478" width="712" height="112" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="40" y="538.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Proof</text>
+  <rect x="128" y="490" width="592" height="36" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="144" y="512.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">8. Test</text>
+  <text x="272" y="512" font-size="11.5" text-anchor="start" fill="#57606A">Storage in the United States is refused</text>
+  <path d="M424 452V490" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <rect x="128" y="542" width="592" height="36" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="144" y="564.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">9. Proof</text>
+  <text x="272" y="564" font-size="11.5" text-anchor="start" fill="#57606A">Tested with mocks, and not in a live cloud</text>
+  <path d="M424 526V542" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+</svg>

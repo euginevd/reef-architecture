@@ -1,0 +1,47 @@
+# Back office
+
+The two systems every company needs to run, whatever it sells. [Business 1](../docs/business.md#1-capabilities) lists finance and people as shared functions. The design is *proposed*. Nothing here has been built, tested or approved by anyone.
+
+## Design
+
+| New system | Business owner | Where it runs | Data class | Recovery tier |
+| --- | --- | --- | --- | --- |
+| Finance system, for the accounts, invoices and buying | Head of finance | Bought as a service, in Australia | Confidential | Important |
+| People system, for staff records and payroll | Head of people | Bought as a service, in Australia | Confidential | Important |
+
+**Joining, moving and leaving starts in the people system:**
+
+| When | What happens | By when |
+| --- | --- | --- |
+| Someone joins | Their record goes to SailPoint, which sets up their sign-in and the access their role comes with. Their manager approves anything more | Their first day |
+| Someone moves | The old role’s access goes, and the new role’s comes | The day they move |
+| Someone leaves | Everything goes at once, because it all hangs off one sign-in | The day they leave |
+| A contractor | The same, with a sponsor in the group and an end date | The end date |
+
+This is how [POL-003](../policies/pol-003-access-control.md) clauses 2 and 5 get done. The sign-in side is in [Identity](../platforms/identity.md).
+
+**Money rules:**
+
+- **Two people:** nobody can add a supplier and pay it, or change their own pay ([POL-003](../policies/pol-003-access-control.md), clause 4).
+- **New bank details:** a change to where a supplier gets paid is checked by ringing a number already on file, never one in the request.
+- **No customer names:** each company’s main systems send finance daily totals only ([STD-012](../standards/std-012-restricted-group-access.md)).
+- **Separate books:** each company has its own, and the group adds them up.
+
+## Who owns it
+
+The head of finance owns the finance system, and the head of people owns the people system.
+
+## Rules it meets
+
+- [POL-003](../policies/pol-003-access-control.md), clauses 2, 4 and 5
+- [STD-012](../standards/std-012-restricted-group-access.md), because finance only gets daily totals
+
+## Expected test results
+
+No test has been run. A test should show: a leaver’s sign-in is off the same day, and one person can’t both add and pay a supplier.
+
+## Not known yet
+
+- The vendors, because none is named.
+- How the group’s own pay is approved.
+- Whether either system is in use.
