@@ -1,14 +1,20 @@
 <div align="center">
 
-# Reef Architecture
+<sub>REEF ARCHITECTURE</sub>
 
-**Enterprise Security Architecture · Information Security · Governance, Risk and Compliance**
+# Enterprise Security Architecture
+
+**Security Architecture · Information Security · GRC**
+
+A living reference built around a fictional Australian financial group.
 
 [![Checks](https://github.com/euginevd/reef-architecture/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/euginevd/reef-architecture/actions/workflows/checks.yml)
 
+[Library](#architecture-library) · [Lifecycle](#security-architecture-lifecycle) · [In practice](#architecture-in-practice) · [Context](#enterprise-context) · [Implementations](#reference-implementations) · [Evidence](#implementation-and-evidence-status)
+
 </div>
 
-A living, end-to-end enterprise security architecture reference, built around a fictional Australian financial group. Rules trace back to the risk or legal duty behind them, and forward to their evidence, or the gap where there’s none yet.
+Rules trace back to the risk or legal duty behind them, and forward to their evidence, or the gap where there’s none yet.
 
 - **For enterprise security architects:** principles, standards, patterns and blueprints, each traced to a business risk. Start with [Security](docs/security.md), then the [standards](docs/standards.md) and [blueprints](blueprints/README.md).
 - **For GRC leads:** risks and legal duties, each with an owner, a control, its proof and its gaps. Start with [risk on a page](risk/posture.md), then the [obligations](compliance/obligations.md) and the [2027 plan](compliance/plan.md).
