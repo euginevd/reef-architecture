@@ -31,6 +31,10 @@ Someone sends customer details to the wrong person, and nothing stops it. **High
 
 23 December 2027. Labels first, then warnings, then blocking.
 
+## Who agreed
+
+Nobody yet. The chief information security officer owns this rule and the fix, so the group risk committee approves it, and each company’s chief executive accepts what’s left.
+
 ## What’s left
 
 Medium once labels and warnings are on. High until then.
@@ -38,7 +42,3 @@ Medium once labels and warnings are on. High until then.
 ## Comes back early if
 
 A leak happens this way, or the rules go live.
-
-## Who agreed
-
-Nobody yet. The chief information security officer owns this rule and the fix, so the group risk committee approves it, and each company’s chief executive accepts what’s left.

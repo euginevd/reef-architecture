@@ -23,7 +23,7 @@ The same map as a heat map, showing how well each capability works today and whe
 | Onboarding and identity | Reef Bank | [Customer records](../systems/customer-records.md) | Steady | Strong | One checked record that every bank system reads |
 | Deposits | Reef Bank | [Core banking](../systems/core-banking.md) | Steady | Strong | New core banking, one product at a time ([DEC-27](../decisions/dec-27-core-banking.md)) |
 | Lending | Reef Bank | [Lending](../systems/lending.md) | Steady | Strong | The [lending design](../designs/lending.md), then loan accounts on new core banking |
-| Payments and cards | Reef Bank | [Payments and cards](../systems/payments.md) | Steady | Strong | Scam checks and faster reversals ([Scams](../designs/scams.md)). The system itself stays for now ([DEC-30](../decisions/dec-30-own-centres.md)) |
+| Payments and cards | Reef Bank | [Payments and cards](../systems/payments.md) | Steady | Strong | Scam checks and faster reversals ([Scams](../designs/scams.md)). The system itself stays until it’s replaced, by the end of 2029 ([DEC-30](../decisions/dec-30-own-centres.md)) |
 | Customer service | Reef Bank | [Digital banking](../systems/digital-banking.md), [Contact centre](../systems/contact-centre.md) | Steady | Strong | One sign-in with a second check ([Customer channels](../designs/channels.md)) |
 | Data sharing | Reef Bank | None yet | Basic | Steady | [Open banking](../designs/sharing.md) |
 | Financial crime | Reef Bank | [Financial crime systems](../systems/financial-crime.md), [aml-agents](../systems/aml-agents.md) | Basic | Strong | aml-agents, and the scams design |

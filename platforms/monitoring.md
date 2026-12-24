@@ -2,8 +2,6 @@
 
 How the group sees trouble, and who acts on it. **Owner:** CISO for security, and head of cloud for health. **Run by:** security operations, and the platform team.
 
-*landing-zones is code only, so nothing here is connected to a live cloud yet.*
-
 ![Every alert ends in one place, and a person acts on it](../docs/images/monitoring.svg)
 
 | Tool | Its one job | Where it reaches |

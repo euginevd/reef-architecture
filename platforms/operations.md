@@ -2,8 +2,6 @@
 
 What the group knows about its own systems, and what they cost. **Owner:** chief information officer. **Run by:** the ServiceNow team, and the platform team for cost.
 
-*landing-zones is code only, so nothing here is connected to a live cloud yet.*
-
 | Tool | What it does |
 | --- | --- |
 | ServiceNow | Requests, changes, incidents, the list of systems and AI agents, and the risk register |

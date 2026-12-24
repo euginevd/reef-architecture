@@ -8,9 +8,9 @@ A single rule, taken from the law to its proof. It’s the quickest way to see h
 | --- | --- | --- |
 | 1. Law | Protect personal information properly | [OBL-11](../compliance/obligations.md#obl-11), from the Privacy Act |
 | 2. Risk | Customer data is stolen, leaked or mixed between companies | [RISK-01](../risk/risks.md#risk-01) |
-| 3. Policy | Every piece of information has a class, and the class decides how it’s treated | [POL-004](../policies/pol-004-data-handling.md) |
+| 3. Policy | Restricted information is stored and processed in Australia only | [POL-001.3](../policies/pol-001-information-security.md) |
 | 4. Standard | Confidential and Restricted data is stored and processed in Sydney and Melbourne only | [STD-001](../standards/std-001-residency.md) |
-| 5. Requirement | Restricted data stays in Sydney and Melbourne | [REQ-02](requirements.md#req-02) |
+| 5. Requirement | Confidential and Restricted data stays in Sydney and Melbourne | [REQ-02](requirements.md#req-02) |
 | 6. Control | GR-01 allows Sydney, Melbourne and Singapore, and nowhere else. GR-08 keeps Confidential and Restricted data out of Singapore too | landing-zones, [guardrails.md](https://github.com/euginevd/landing-zones/blob/main/docs/standards/guardrails.md) |
 | 7. Solution | aml-agents only accepts Sydney as its region, and keeps its copies in Melbourne | aml-agents, [variables.tf](https://github.com/euginevd/aml-agents/blob/main/infra/variables.tf) and [providers.tf](https://github.com/euginevd/aml-agents/blob/main/infra/providers.tf) |
 | 8. Test | A storage bucket in the United States is refused. Confidential and Restricted data in Singapore is refused, and Internal data there is allowed | landing-zones, [GR-01.json](https://github.com/euginevd/landing-zones/blob/main/tests/policies/insecure/aws/GR-01.json) and [guardrails\_test.rego](https://github.com/euginevd/landing-zones/blob/main/policies/opa/guardrails/guardrails_test.rego) |

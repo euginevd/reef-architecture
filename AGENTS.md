@@ -172,7 +172,7 @@ Then it says what was chosen, and why. The status is draft, accepted, replaced o
 ## Blueprints, designs and docs
 
 - **Blueprints:** one page each in blueprints/, with its diagram, what it’s for, the patterns and standards it uses, who uses it, and a link to its code in landing-zones or a line saying there isn’t any yet.
-- **Designs:** one page each in designs/, with what it’s for, the design, the blueprint, patterns and standards it uses, who owns it, the rules it meets, the results a test should give and what isn’t known yet. It says that no test has been run.
+- **Designs:** one page each in designs/, with what it’s for, the design, the blueprint, patterns and standards it uses, its trade-offs (threats, a simpler option, what can be swapped, tier and cost), who owns it, the rules it meets, the results a test should give and what isn’t known yet. It says that no test has been run.
 - **Platforms:** one page for each area in platforms/, short enough for one screen: what it is, its tools, what a project gets, who runs it, the rules, where the detail is and what isn’t designed yet. The build detail stays in landing-zones.
 - **Names:** use a role, such as the enterprise architect. Eugine’s name stays here, in the records and on docs/proposed.md, where it matters who decided.
 - **Docs:** plain Australian English and short sentences. Spell out a term where it first appears. There’s no glossary.

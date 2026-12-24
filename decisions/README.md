@@ -4,7 +4,7 @@ The group’s own choices, and why. Each platform and solution keeps its own in 
 
 ## Records
 
-Nineteen decisions in force, and one example, grouped by subject. [DEC-01](dec-01-bank-answers.md) is the example, and stays a draft.
+Nineteen decisions in force, one waiting to be made and one example, grouped by subject. [DEC-01](dec-01-bank-answers.md) is the example, and stays a draft.
 
 | Group | Number | Decision | Status |
 | --- | --- | --- | --- |
@@ -15,6 +15,7 @@ Nineteen decisions in force, and one example, grouped by subject. [DEC-01](dec-0
 |  | [DEC-23](dec-23-risk-levels.md) | Risk levels, not scores | Accepted |
 |  | [DEC-24](dec-24-iso-27001.md) | No ISO 27001 certification | Accepted |
 |  | [DEC-31](dec-31-own-soc.md) | Security watched in-house by day | Accepted |
+|  | [DEC-34](dec-34-customer-signin.md) | Customers sign in with Amazon Cognito | Draft |
 | Integration | [DEC-01](dec-01-bank-answers.md) | The bank answers yes or no | Draft, example only |
 |  | [DEC-26](dec-26-api-gateway.md) | One API gateway for the whole group | Accepted |
 |  | [DEC-27](dec-27-core-banking.md) | Core banking replaced step by step | Accepted |
@@ -55,7 +56,7 @@ What each area uses is in [Technology 1](../docs/technology.md#1-tools). Each ha
 | Commvault, plus each cloud’s own backup | One locked copy across clouds and data centres | [0048](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0048-backup.md) |
 | JFrog Artifactory as the registry | One trusted source for every dependency | [0050](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0050-registry.md) |
 | GitHub Advanced Security | Built into GitHub | [0051](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0051-code-scanning.md) |
-| GitHub Copilot, and Claude Code through Bedrock in Sydney | Code stays in Australia with a trail | [0052](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0052-coding-agents.md) |
+| GitHub Copilot, and Claude Code through Bedrock in Sydney | Claude Code stays in Australia with a trail. Copilot’s data can leave ([GEX-12](../risk/exceptions.md#gex-12)) | [0052](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0052-coding-agents.md) |
 | Datadog for monitoring | One view of health across clouds | [0053](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0053-observability.md) |
 | Apptio Cloudability for cost | One view, split by tag | [0054](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0054-finops.md) |
 | Agent inventory in ServiceNow | Every agent has an owner | [0056](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0056-agent-inventory.md) |
@@ -64,7 +65,7 @@ What each area uses is in [Technology 1](../docs/technology.md#1-tools). Each ha
 | Cloudflare in front of all three clouds | One rule set for every public app | [0063](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0063-waf-ddos.md) |
 | Amazon API Gateway for every API | It’s built into the main cloud | [DEC-26](dec-26-api-gateway.md) |
 | Amazon EventBridge for events | It’s built into the main cloud, with nothing to run | [DEC-33](dec-33-aws-reasons.md) |
-| Amazon Cognito for customer sign-in | It’s built into the main cloud, and travel-claims already uses it. Staff stay on Microsoft Entra ID | [DEC-33](dec-33-aws-reasons.md) |
+| Amazon Cognito for customer sign-in | It’s built into the main cloud, and travel-claims already uses it. Staff stay on Microsoft Entra ID | [DEC-34](dec-34-customer-signin.md), a draft |
 | Microsoft Purview for data loss prevention | Built into what staff already use | [0064](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0064-dlp.md) |
 | ServiceNow for requests, changes, assets and risk | One record links an app to its owner and risks | [0065](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0065-itsm.md) |
 

@@ -32,6 +32,10 @@ Staff documents, email or code are handled in another country. **Medium:** staff
 
 23 December 2027. The owner gets a written answer from each supplier, turns on the settings that keep data here, and takes what can’t be met to the board.
 
+## Who agreed
+
+Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.
+
 ## What’s left
 
 Medium: Microsoft may still process some of it elsewhere.
@@ -39,7 +43,3 @@ Medium: Microsoft may still process some of it elsewhere.
 ## Comes back early if
 
 A supplier moves its data centres, or customer data turns up in ServiceNow or GitHub.
-
-## Who agreed
-
-Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.

@@ -2,8 +2,6 @@
 
 A clean copy of everything that matters, that nobody can delete. **Owner:** head of cloud. **Run by:** the platform team.
 
-*landing-zones is code only, so nothing here is connected to a live cloud yet.*
-
 | Tool | What it does | Where it reaches |
 | --- | --- | --- |
 | Commvault | Backs up servers and databases, with a locked copy | The data centres and all three clouds |
@@ -16,17 +14,18 @@ A clean copy of everything that matters, that nobody can delete. **Owner:** head
 - **Rules:** [STD-041](../standards/std-041-immutable-backups.md) and [PRI-008](../principles/pri-008-failure.md).
 - **Detail:** [standards/backup](https://github.com/euginevd/landing-zones/blob/main/docs/standards/backup.md) and [standards/resilience](https://github.com/euginevd/landing-zones/blob/main/docs/standards/resilience.md) in landing-zones.
 
-## Microsoft 365, ServiceNow and GitHub
+## Bought services
 
-The group buys these as a service, and each supplier keeps its own service running. That doesn’t help if someone deletes the group’s data, or if the supplier does. So the group keeps its own copy. *Designed only.*
+Each supplier keeps its own service running. That doesn’t help if someone deletes the group’s data, or if the supplier does. So the group keeps its own copy. *Designed only ([GEX-15](../risk/exceptions.md#gex-15)).*
 
 | Service | What’s copied | What isn’t | How often |
 | --- | --- | --- | --- |
 | Microsoft 365 | Mailboxes, SharePoint, OneDrive and Teams | Settings, which are kept as code | Every day |
 | ServiceNow | Records and attachments | Its own system tables, unless they’re added | Every day |
 | GitHub | Repos, with pull requests | Issues, permissions and secrets, so those need an export of their own | Every day |
+| Health Assist’s member system, claims system and app, the contact centre, and the finance and people systems | Records, as an export the supplier sends | Not known. Nobody has asked the suppliers | Every day, if they can |
 
-- **The tool:** Commvault, which says it covers all three.
+- **The tool:** Commvault, which says it covers the first three. The rest need an export.
 - **Out of the supplier’s reach:** the copies go to a locked vault in a separate AWS account in Sydney, with a second copy in Melbourne. The keys are the group’s, no supplier has a sign-in there, and nobody can shorten the time a copy is kept.
 - **Kept for:** 35 days of daily copies, then monthly ones for a year.
 - **Tested:** one of each is restored every year, with the date written down.

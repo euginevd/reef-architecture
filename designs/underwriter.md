@@ -23,6 +23,13 @@ UnderCover sells the insurance and handles the claims. A larger insurer, the und
 - **Patterns:** [PAT-004](../patterns/pat-004-zero-trust.md) for the underwriter’s assessor, [PAT-005](../patterns/pat-005-api-gateway.md) and [PAT-011](../patterns/pat-011-safe-failure.md).
 - **Standards:** [STD-010](../standards/std-010-interfaces.md), [STD-015](../standards/std-015-credentials.md), [STD-018.1](../standards/std-018-trusted-access.md), [STD-042](../standards/std-042-supplier-risk.md) and [STD-051](../standards/std-051-apis.md).
 
+## Trade-offs
+
+- **Main threats:** The assessor opens claims they don’t need, or the monthly file has a name in it. One claim at a time, and a check on each file, answer these.
+- **Simpler option:** Email and spreadsheets, which nobody can control.
+- **What can be swapped:** The file and the messages are the group’s own format, so the underwriter can change.
+- **Tier and cost:** Important. Cost not known yet.
+
 ## Who owns it
 
 UnderCover’s head of claims operations.

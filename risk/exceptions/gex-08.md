@@ -31,6 +31,10 @@ A lost, old or infected device reaches customer data. **High.**
 
 23 December 2027. The CISO asks for the money, then the [laptops and phones design](../../designs/devices.md) is built.
 
+## Who agreed
+
+Nobody yet. The chief information security officer owns this rule and the fix, so the group risk committee approves it, and each company’s chief executive accepts what’s left.
+
 ## What’s left
 
 High until devices are checked at sign-in.
@@ -38,7 +42,3 @@ High until devices are checked at sign-in.
 ## Comes back early if
 
 A lost device leads to a breach, or the group picks a tool.
-
-## Who agreed
-
-Nobody yet. The chief information security officer owns this rule and the fix, so the group risk committee approves it, and each company’s chief executive accepts what’s left.

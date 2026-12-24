@@ -18,14 +18,14 @@ The group’s tool standards. A project uses these unless the architecture revie
 
 ## 2. AI models
 
-Every AI model is denied by default, and only the approved ones are allowed, for the whole group. Any provider’s model can be added.
+Every AI model is denied by default, for the whole group. The platform lets these through. They passed the first check below, and **the model risk committee hasn’t rated any of them** ([GEX-12](../risk/exceptions.md#gex-12)), so none can be used for real work yet.
 
-| Cloud | Approved |
+| Cloud | Allowed, and not rated yet |
 | --- | --- |
-| Amazon Web Services (AWS) | Claude Haiku, Sonnet and Opus, processed in Sydney and Melbourne |
+| Amazon Web Services (AWS) | Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5, processed in Sydney and Melbourne |
 | AWS | Amazon Titan text embeddings, for searching documents only |
-| Azure | One OpenAI chat model and one embedding model, Australia East only |
-| Google Cloud | One Gemini model |
+| Azure | OpenAI’s gpt-5.6-sol, and text-embedding-3-large for searching documents. Australia East (Sydney) only |
+| Google Cloud | Gemini 3.5 Flash, processed in Australia |
 
 To join the list, a model clears three checks:
 
@@ -33,7 +33,7 @@ To join the list, a model clears three checks:
 2. **Model risk review:** the committee rates it and sets any limits.
 3. **Evaluation bar:** the asking team shows it passes the same tests as the model it would replace.
 
-After that any team can use it, with its own model risk sign-off for how. The platform blocks the rest.
+Any provider’s model can be added. After that any team can use it, with its own model risk sign-off for how. The platform blocks the rest.
 
 ## 3. Recovery tiers
 
@@ -48,6 +48,8 @@ Each workload picks a tier by how much its loss would hurt. The times are the gr
 ![The tier decides how Melbourne takes over](images/recovery.svg)
 
 The platform builds the second region for the top two tiers, and each team proves with a dated test that its app meets the times.
+
+**In the data centres,** the bank’s Critical systems run in one, with the other on standby. Nobody has shown that the standby can be back in 15 minutes ([GEX-17](../risk/exceptions.md#gex-17)).
 
 **Tolerance levels are separate.** CPS 230 asks each APRA-regulated company to set three for every critical operation: the longest disruption it would accept, the most data it could lose, and the minimum service it would keep up in the meantime. A tier helps meet them, and doesn’t replace them. They go in [Risk 6](../risk/critical-operations.md#6-critical-operations).
 
@@ -76,10 +78,10 @@ Where each technology is in its life, so nobody starts something new on one that
 
 | Status | What it means | Which ones |
 | --- | --- | --- |
-| Adopt | Use it for anything new | Everything in sections 1 and 2, apart from Intune and the coding agents |
-| Assess | Being looked at, so nothing new should rely on it | Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)). GitHub Copilot and Claude Code are in use, and not approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
+| Adopt | Use it for anything new | Everything in section 1, apart from Intune and the coding agents |
+| Assess | Being looked at, so nothing new should rely on it | The AI models in section 2, until they’re rated. Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)). GitHub Copilot and Claude Code are in use, and not approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
 | Hold | Keep it running, and start nothing new on it | The platform’s own stand-ins for the model gateway and agent identity service from Amazon Web Services (AWS), until LZ-30 replaces them |
-| Retire | Move off it | The old core banking system and the data warehouse. BeyondTrust and HashiCorp Vault, replaced by CyberArk, with a switch-off date due by 30 June 2027. Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
+| Retire | Move off it | The old core banking system and the data warehouse. BeyondTrust and HashiCorp Vault, replaced by CyberArk, which are due off by 30 June 2027 ([GEX-16](../risk/exceptions.md#gex-16)). Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
 
 ## 8. Cryptography
 

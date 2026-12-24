@@ -5,7 +5,7 @@
 - **Status:** Draft
 - **Signed by:** Nobody yet
 - **Good until:** 30 June 2027, if it’s signed
-- **Project:** GitHub Copilot and Claude Code
+- **Project:** GitHub Copilot, Claude Code and the allowed models
 - **Company:** Group
 
 *A draft allows nothing. It’s on the [risk and exception form](../../templates/exception-request.md).*
@@ -16,7 +16,7 @@
 
 ## Why
 
-Nobody rated them when they were brought in, and no committee has met.
+Nobody rated the two agents when they were brought in. The models on the [allowed list](../../docs/technology.md#2-ai-models) were checked for where they run, and not for risk. No committee has met.
 
 ## Risk
 
@@ -30,7 +30,11 @@ Code with a hole or a secret in it gets through, or private code goes where it s
 
 ## End date
 
-30 June 2027. The model risk committee rates both at its first meeting ([AIS-05](../ai-systems.md#ais-05)).
+30 June 2027. The model risk committee rates the models at its first meeting, by 28 February, then both agents ([AIS-05](../ai-systems.md#ais-05)).
+
+## Who agreed
+
+Nobody yet. The chief risk officer approves it, and the business owner accepts what’s left.
 
 ## What’s left
 
@@ -39,7 +43,3 @@ Medium, and lower if a person reviews every change ([GEX-01](../exceptions.md#ge
 ## Comes back early if
 
 An agent gets a new tool, or can reach a live system.
-
-## Who agreed
-
-Nobody yet. The chief risk officer approves it, and the business owner accepts what’s left.

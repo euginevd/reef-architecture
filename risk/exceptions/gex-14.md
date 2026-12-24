@@ -31,6 +31,10 @@ The bank pays to build and run something it could have bought. **Medium.**
 
 30 June 2027. The bank decides to build or buy before aml-agents goes live, and writes the decision down.
 
+## Who agreed
+
+Nobody yet. The architecture review board approves it, and the business owner accepts what’s left.
+
 ## What’s left
 
 Low once the choice is made.
@@ -38,7 +42,3 @@ Low once the choice is made.
 ## Comes back early if
 
 The product that may fit changes, or aml-agents is ready to go live sooner.
-
-## Who agreed
-
-Nobody yet. The architecture review board approves it, and the business owner accepts what’s left.

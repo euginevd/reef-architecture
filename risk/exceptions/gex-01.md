@@ -34,6 +34,10 @@ A wrong or harmful change goes in with nobody looking. **Medium** while nothing 
 
 23 December 2027. Before then, AML-08 and TC-08 turn on a rule that a person has to approve each merge. The owner fixes it here when a second person joins.
 
+## Who agreed
+
+Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.
+
 ## What’s left
 
 Medium: a bad change sits in the repo until someone notices.
@@ -41,7 +45,3 @@ Medium: a bad change sits in the repo until someone notices.
 ## Comes back early if
 
 Any of these repos starts deploying to a live account, or a bad change gets through.
-
-## Who agreed
-
-Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.

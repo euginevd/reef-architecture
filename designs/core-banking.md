@@ -31,6 +31,13 @@ How Reef Bank moves off its core banking system before support ends on 30 June 2
 - **Patterns:** [PAT-002](../patterns/pat-002-integration.md), [PAT-005](../patterns/pat-005-api-gateway.md), [PAT-006](../patterns/pat-006-step-wise.md), [PAT-010](../patterns/pat-010-two-regions.md) and [PAT-011](../patterns/pat-011-safe-failure.md).
 - **Standards:** [STD-001](../standards/std-001-residency.md), [STD-003](../standards/std-003-encrypted-everywhere.md), [STD-005](../standards/std-005-test-data.md), [STD-022](../standards/std-022-change-control.md), [STD-041](../standards/std-041-immutable-backups.md), [STD-051](../standards/std-051-apis.md) and [STD-052](../standards/std-052-switch-off.md).
 
+## Trade-offs
+
+- **Main threats:** Money lost or doubled between two systems, or data stolen on the way. One master, nightly matching and encryption answer these.
+- **Simpler option:** One big weekend, turned down in [DEC-27](../decisions/dec-27-core-banking.md).
+- **What can be swapped:** Everything goes through the group’s own APIs, so the new product can be swapped too.
+- **Tier and cost:** Critical. Cost not known yet.
+
 ## Who owns it
 
 Reef Bank’s head of banking operations.

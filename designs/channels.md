@@ -19,7 +19,7 @@ All four are in use. Digital banking is Critical because it’s how most payment
 **Signing in:**
 
 - **The same way everywhere:** [PAT-003](../patterns/pat-003-sign-in.md) says how, from the passkey to the second check for risky things. A customer of two companies has two sign-ins, because the companies are kept apart.
-- **If a region is lost:** the bank’s sign-in runs in Sydney and Melbourne, because payments and deposits can’t start without it. Once it’s live, [OPS-01](../risk/critical-operations.md#ops-01) and [OPS-02](../risk/critical-operations.md#ops-02) rely on AWS too.
+- **If a region is lost:** the bank’s sign-in has to run in Sydney and Melbourne, because payments and deposits can’t start without it. Once it’s live, [OPS-01](../risk/critical-operations.md#ops-01) and [OPS-02](../risk/critical-operations.md#ops-02) rely on AWS too.
 - **On the phone:** the contact centre sends a prompt to the app. Without the app, the customer answers questions and can’t do the risky things on that call.
 - **Never asked:** staff never ask a customer for a password or a code, and every channel says so.
 - **No smartphone, or locked out:** the customer can go to a branch with ID, or ring. Nobody has to have an app.
@@ -40,6 +40,13 @@ All four are in use. Digital banking is Critical because it’s how most payment
 - **Patterns:** [PAT-003](../patterns/pat-003-sign-in.md), and [PAT-010](../patterns/pat-010-two-regions.md) for the sign-in.
 - **Standards:** [STD-053](../standards/std-053-accessible.md), [STD-009.1](../standards/std-009-company-isolation.md), [STD-013.2](../standards/std-013-sign-on.md) and [STD-019](../standards/std-019-private.md).
 
+## Trade-offs
+
+- **Main threats:** Stolen passwords, fake messages, and a caller pretending to be a customer. Passkeys and the second check answer these.
+- **Simpler option:** A code by text message, which thieves can steal.
+- **What can be swapped:** Hard to swap: customers would set up passkeys again ([DEC-34](../decisions/dec-34-customer-signin.md)).
+- **Tier and cost:** Critical for the bank’s sign-in, and Important for the rest. Cost not known yet.
+
 ## Who owns it
 
 Each system’s business owner, in its file.
@@ -55,6 +62,7 @@ No test has been run. A test should show: a password alone is refused, a new pay
 
 ## Not known yet
 
+- How passkeys and accounts stay the same in Sydney and Melbourne. It’s tested before the bank commits ([DEC-34](../decisions/dec-34-customer-signin.md)).
 - Who supplies the contact centre and the member app.
 
 ## Source

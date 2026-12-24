@@ -4,7 +4,7 @@ Reef Financial Group owns a bank, a travel insurance business and a health fund,
 
 The repo is the group’s **enterprise architecture and GRC repository**. GRC is governance, risk and compliance. It’s the master copy that sits above every other repo, and they link back to it.
 
-It’s there to show how a real financial group works, from its policies and risks down to its security architecture. A real group usually keeps its policies and risk registers in a separate library or tool. Reef keeps them beside the architecture, so anyone can follow one risk from the law to its proof ([one example](example.md)).
+A real group usually keeps its policies and risks in a separate tool. Reef keeps them beside the architecture, so anyone can follow one risk from the law to its proof ([one example](example.md)).
 
 Each platform and solution has its own doc for its own detail. Those docs aren’t public, so [Portfolio 1](portfolio.md#1-register) links to its repo where that is, and says how far each one has got. A name and number such as “[Assurance 4](assurance.md#4-design-reviews)” means a file in docs/ and a section in it. “[Risk 3](../risk/strategy.md#3-levels)” means a section in the risk/ folder, and so on for policies/, compliance/ and templates/.
 

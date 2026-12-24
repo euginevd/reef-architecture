@@ -43,6 +43,7 @@ BROKEN = {
     "exceptions": ("exceptions", "its Good until doesn't match the register"),
     "exceptions-owner": ("exceptions", "its owner approves it"),
     "obligations": ("obligations", "OBL-02 names nothing that covers it, and no gap"),
+    "obligations-plan": ("obligations", "OBL-02 has a gap, and isn't in the plan"),
     "templates": ("templates", "doesn't name what asks for it"),
     "templates-clause": ("templates", "has no clause 9"),
     "headings": ("headings", "has gone or changed"),

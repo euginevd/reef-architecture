@@ -455,8 +455,9 @@ class Repo:
                 self.problem("exceptions", page, "its owner approves it")
 
     def obligations(self):
-        """Each obligation names what covers it, or its gap."""
+        """Each obligation names what covers it, or its gap. Each gap is in the plan."""
         page = self.root / "compliance/obligations.md"
+        plan = self.root / "compliance/plan.md"
         found = False
         for headings, rows in tables(page.read_text(encoding="utf-8")) if page.exists() else []:
             if "What covers it" not in headings or "Gap" not in headings:
@@ -466,6 +467,9 @@ class Repo:
                 cells = dict(zip(headings, row))
                 if cells["What covers it"].lower() in NOTHING and cells.get("Gap", "").lower() in NOTHING:
                     self.problem("obligations", page, f"{row[0]} names nothing that covers it, and no gap")
+                gap = cells.get("Gap", "").lower()
+                if plan.exists() and gap not in NOTHING | {"none in the design"} and f"[{plain(row[0])}](" not in plan.read_text(encoding="utf-8"):
+                    self.problem("obligations", plan, f"{plain(row[0])} has a gap, and isn't in the plan")
         if not found:
             self.problem("obligations", "compliance/obligations.md", "has no obligations")
 

@@ -30,6 +30,10 @@ In an incident, nobody can tell quickly what a server belongs to. **Medium.**
 
 30 June 2027. Each owner picks a code, and ServiceNow and this repo get it on the same day.
 
+## Who agreed
+
+Nobody yet. The architecture review board approves it, and the business owner accepts what’s left.
+
 ## What’s left
 
 Low once every system has one.
@@ -37,7 +41,3 @@ Low once every system has one.
 ## Comes back early if
 
 A system moves to the landing zone, which can’t happen without a code.
-
-## Who agreed
-
-Nobody yet. The architecture review board approves it, and the business owner accepts what’s left.

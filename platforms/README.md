@@ -19,6 +19,8 @@ They sit on the landing zone: one safe foundation in three clouds that any team 
 | Delivery | [Delivery](delivery.md) | One path from code to production | Head of cloud |
 |  | [Operations](operations.md) | The list of systems, changes and costs | Chief information officer |
 
+**What’s real today:** tools such as Entra ID, CyberArk and Sentinel are in use for staff and the data centres. Their set-up in the clouds is code only.
+
 *CISO is the chief information security officer.*
 
 **Not in [systems/](../systems/README.md):** the tools behind these pages, such as CyberArk and Sentinel, because no one company owns them. Treat each as Restricted if it holds customer data, keys or logs, and Confidential if not. Identity, keys, network and backup are Critical, because the rest can’t come back without them. The others are Important. They’re checked first, with the [live systems](../compliance/baseline.md).

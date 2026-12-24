@@ -10,7 +10,7 @@ How the group picks a supplier, runs it and leaves it. Banks call the whole run 
 | 2. Tender | Ask the market who’s out there with a request for information (RFI). Send a shortlist the requirements in a request for proposal (RFP) | Procurement | The RFP and the answers |
 | 3. Scoring | Score every answer the same way, then see a demo or a trial from the top two. A trial uses made-up data | Business owner, with architecture and security | Part 2 of the [business requirements document](../templates/requirements.md) |
 | 4. Risk check | Look at the supplier’s security, its finances, the companies it relies on and how the group would leave. It can stop the top scorer | The relationship owner fills it in and risk challenges it. Neither can have scored the answers | [Supplier risk assessment](../templates/supplier.md), and a [privacy impact assessment](../templates/privacy-impact.md) if it holds personal information |
-| 5. Sign-off | Recommend one, agree the contract and tell the regulator if it’s material ([Compliance 3](../compliance/deadlines.md#3-deadlines)) | Business owner recommends, and the chief risk officer signs the risk | Signed contract, exit plan and a row in the register ([Risk 7](../risk/service-providers.md#7-service-providers)) |
+| 5. Sign-off | Recommend one, have internal audit review it if it outsources a critical operation, agree the contract and tell the regulator if it’s material ([Compliance 3](../compliance/deadlines.md#3-deadlines)) | Business owner recommends, and the chief risk officer signs the risk | Signed contract, exit plan and a row in the register ([Risk 7](../risk/service-providers.md#7-service-providers)) |
 | 6. Running | Watch the service, the risks and the contract, and check again when any of them changes | Relationship owner | Reports, and an updated register |
 | 7. Exit | Move the work, get the data back or destroyed, and shut off access | Relationship owner | Proof that it’s done, and what was learnt |
 
@@ -34,6 +34,6 @@ These were read from the vendors’ public pages. No tender was run, no vendor w
 
 Checked online on 24 December 2026.
 
-- **The rule:** CPS 230, APRA’s operational risk standard (section 6), asks for due diligence, a proper selection process, a risk assessment, a written agreement, monitoring and an orderly exit. It doesn’t say there has to be a tender.
+- **The rule:** CPS 230, APRA’s operational risk standard (section 6), asks for due diligence, a proper selection process, a risk assessment, a written agreement, monitoring and an orderly exit. Paragraph 60 asks for the internal audit review. It doesn’t say there has to be a tender.
 - **The stages:** [US bank regulators](https://www.federalreserve.gov/frrs/guidance/interagency-guidance-on-third-party-relationships.htm) name five: planning, due diligence and selection, contract negotiation, ongoing monitoring and termination. The seven here are the same run, with the picking part split up.
 - **The tender:** the [Reserve Bank of Australia’s own RFP rules](https://www.rba.gov.au/procurement/request-for-proposal-process-conditions/process-conditions.html) have set criteria, a shortlist, presentations and conflict of interest checks, and say the cheapest won’t always win.
