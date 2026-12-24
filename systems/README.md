@@ -7,7 +7,7 @@ Everything the group runs, who owns it and when it needs replacing.
 | Company | System | Owner | Recovery tier | End of life | Plan |
 | --- | --- | --- | --- | --- | --- |
 | Reef Bank | [Core banking](core-banking.md) | Head of banking operations | Critical | 2031-06-30 | Replace |
-|  | [Payments and cards](payments.md) | Head of payments | Critical | 2029-12-31 | Keep |
+|  | [Payments and cards](payments.md) | Head of payments | Critical | 2029-12-31 | Replace |
 |  | [Digital banking](digital-banking.md) | Head of customer operations | Critical | 2030-12-31 | Keep |
 |  | [Lending](lending.md) | Head of lending | Important | 2030-06-30 | Keep |
 |  | [Customer records](customer-records.md) | Head of customer operations | Important | 2030-06-30 | Keep |
@@ -29,7 +29,7 @@ Everything the group runs, who owns it and when it needs replacing.
 |  | [People system](people-system.md) | Head of people | Important | 2029-12-31 | Keep |
 | Group | [arch-desk](arch-desk.md) | Enterprise architect | Standard | 2027-10-07 | Keep |
 
-- **Plan:** keep, replace or retire. Only two are being replaced, core banking and the data warehouse ([Roadmap 2](../docs/roadmap.md#2-steps)).
+- **Plan:** keep, replace or retire. Three are being replaced: core banking, payments and the data warehouse ([Roadmap 2](../docs/roadmap.md#2-steps)).
 - **End of life:** the first day its support, contract or AI model could end. Most are made up, and [Costs 3](../docs/costs.md#3-end-of-life-dates) says which. Keeping a system still means renewing it before that day.
-- **Payments:** its support ends in 2029, and nobody has planned what comes next. The review board has to pick before then ([DEC-30](../decisions/dec-30-own-centres.md)).
+- **Payments:** its support ends in 2029. The review board picks what comes next by the end of 2027, and until then it stays put ([DEC-30](../decisions/dec-30-own-centres.md)).
 - **Blank:** health-assist, because it has no business case yet.

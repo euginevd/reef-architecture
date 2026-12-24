@@ -32,6 +32,13 @@ How it works:
 - **Patterns:** [PAT-004](../patterns/pat-004-zero-trust.md).
 - **Standards:** [STD-006](../standards/std-006-data-loss.md), [STD-013.1](../standards/std-013-sign-on.md), [STD-018](../standards/std-018-trusted-access.md) and [STD-049](../standards/std-049-vulnerability-management.md).
 
+## Trade-offs
+
+- **Main threats:** A stolen laptop, or malware on one. Encryption, the check at sign-in and Cortex XDR answer these.
+- **Simpler option:** A written rule and nothing to check it, which is today.
+- **What can be swapped:** Intune can change. The check stays in Entra ID.
+- **Tier and cost:** Standard. Not costed. The CISO has a figure by 28 February 2027.
+
 ## Who owns it
 
 The chief information security officer (CISO) owns the rule. The head of cloud looks after the tools, and the CISO’s team watches the alerts.

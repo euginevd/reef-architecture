@@ -27,6 +27,13 @@ With the customer’s consent, UnderCover asks Reef Bank whether their account i
 - **Patterns:** [PAT-001](../patterns/pat-001-interface.md), [PAT-005](../patterns/pat-005-api-gateway.md) and [PAT-011](../patterns/pat-011-safe-failure.md).
 - **Standards:** [STD-009.1](../standards/std-009-company-isolation.md), [STD-010](../standards/std-010-interfaces.md), [STD-015](../standards/std-015-credentials.md), [STD-038.1](../standards/std-038-immutable-logging.md) and [STD-051](../standards/std-051-apis.md).
 
+## Trade-offs
+
+- **Main threats:** Someone guesses account numbers, or UnderCover’s identity is stolen. The limit on tries and the bank’s alert catch both.
+- **Simpler option:** The banks’ own name check. It’s compared first.
+- **What can be swapped:** The gateway and the rule for a yes are the bank’s own, so nothing is tied to a supplier.
+- **Tier and cost:** Standard. Cost not known yet.
+
 ## Who owns it
 
 Reef Bank, with a named system owner. UnderCover’s head of claims operations answers for how it’s used.
@@ -49,5 +56,6 @@ Refused means no answer at all, so nobody can mistake it for a no. The example r
 
 ## Not known yet
 
+- Whether it gets built. The banks’ own name check may do the job, so that’s compared first ([DEC-01](../decisions/dec-01-bank-answers.md)).
 - The daily cap for UnderCover, which the bank’s system owner sets before the build.
 - When it’s built. No repo has it yet.

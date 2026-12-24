@@ -16,6 +16,6 @@ The loop follows [ISO 31000](https://www.iso.org/standard/65694.html), and APRAâ
 | [Service providers](service-providers.md) | The suppliers those operations rely on |
 | [AI systems](ai-systems.md) | Every AI system, and what a person decides |
 | [Incidents](incidents.md) | What to do when something goes wrong, and who leads |
-| [Board report](board-report.md) | Ten numbers the board sees every quarter |
+| [Board report](board-report.md) | Eleven numbers the board sees every quarter |
 
 The policy is [POL-010](../policies/pol-010-risk-management.md). A blank means nobody has settled it yet.

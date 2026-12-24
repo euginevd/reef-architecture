@@ -12,7 +12,7 @@ Every platform and solution in the group, with its own doc and repo. This repo s
 | aml-agents | Solution | Reef Bank | Agents that triage money laundering alerts, with an analyst deciding each one | Prod is code only | [Repo](https://github.com/euginevd/aml-agents) |
 | travel-claims | Solution | UnderCover | Agents that assess travel claims, with code paying small ones | AWS is code only; runs locally | [Repo](https://github.com/euginevd/travel-claims) |
 | health-assist | Solution | Health Assist | Agents that answer members and assess health claims | Blueprint, with no business case yet. Runs locally | Private |
-| arch-desk | Solution | Group | Agents that review designs against the group’s rules, with a named architect signing each decision | Reviews AI agents before go-live. Design reviews are planned | Private |
+| arch-desk | Solution | Group | Agents that review designs against the group’s rules, with a named architect signing each decision | Being built, and not in use yet | Private |
 
 ## 2. Adding one
 

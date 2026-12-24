@@ -2,8 +2,6 @@
 
 Who someone is, what they can reach and when it stops. It covers all staff, everywhere they work. **Owner:** CISO. **Run by:** the identity team.
 
-*landing-zones is code only, so nothing here is connected to a live cloud yet.*
-
 | Tool | What it does | Where it reaches |
 | --- | --- | --- |
 | Microsoft Entra ID | The one sign-in for staff, with a passkey | Laptops, Microsoft 365, ServiceNow, GitHub and all three clouds |

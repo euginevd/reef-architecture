@@ -4,11 +4,7 @@ Who does what. [Section 2](#2-who-they-work-with) has the full list.
 
 ## 1. Cloud Security Architect
 
-These docs are written from this role’s view. It turns the group’s security rules into controls every project gets from day one, on all three clouds and for the AI that runs on them.
-
-- **Owns:** the security design of landing-zones, which covers guardrails, identity, the data perimeter, keys and logging.
-- **Reviews:** each design that lands on the platform, changes to guardrails, and requests for an exception.
-- **Leaves to others:** accepting risk, which is the company’s call, and the design inside each app.
+Turns the group’s security rules into the controls every project gets, on all three clouds. Owns the security design of landing-zones, and reviews designs, guardrail changes and exceptions. Never accepts a risk, which is the company’s call.
 
 ## 2. Who they work with
 
@@ -57,6 +53,7 @@ A RACI matrix shows who does the work (R, responsible), who answers for it (A, a
 | Impact assessment | C | C | R | R | C | A | I |
 | Monthly health check | A, R | C | C | I | I | I | I |
 
+- **Group principles and standards:** the owner named on the file is accountable where it isn’t the review board.
 - **Group security rules:** the CISO is accountable.
 - **Platform guardrails:** the head of cloud is accountable, and security engineering approves each change.
 - **Exception to a security rule:** the rule’s owner is accountable ([Risk 5](../risk/exceptions.md#5-exceptions)).

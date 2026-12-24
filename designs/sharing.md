@@ -18,18 +18,25 @@ How a Reef Bank customer shares their data with another company, such as a budge
 | Records | Kept for six years. The bank reports to the ACCC twice a year |
 
 - **Recovery tier:** Important, the same as Customer records.
-- **Where it runs:** on the landing zone in AWS.
+- **Where it runs:** on a bought, hosted product first, in Australia, because the change on 10 May 2027 comes before the landing zone and the API gateway. It moves behind the gateway once that’s in.
 - **The app and its sign-in:** in [Customer channels](channels.md).
-- **Build or buy:** not picked. It goes through the [third-party lifecycle](../docs/suppliers.md), so no product is named and it isn’t in [systems/](../systems) yet.
+- **Which product:** not picked. It goes through the [third-party lifecycle](../docs/suppliers.md), so no product is named and it isn’t in [systems/](../systems) yet.
 - **The bank only shares.** It doesn’t collect data from other banks, which would need its own accreditation.
 - **Not a way round the group’s rules:** UnderCover and Health Assist still go through an approved interface ([PAT-001](../patterns/pat-001-interface.md)).
 - **Customer data leaving Australia:** [STD-001](../standards/std-001-residency.md) covers what the bank keeps. What a customer chooses to send out is their call, and the design says so.
 
 ## What it uses
 
-- **Blueprint:** [Web app](../blueprints/web-app.md) for the dashboard, and [API service](../blueprints/api-service.md) for the interfaces.
+- **Blueprint:** [Bought service](../blueprints/bought-service.md) first. Later, [Web app](../blueprints/web-app.md) for the dashboard, and [API service](../blueprints/api-service.md) for the interfaces.
 - **Patterns:** [PAT-003](../patterns/pat-003-sign-in.md), [PAT-005](../patterns/pat-005-api-gateway.md) and [PAT-011](../patterns/pat-011-safe-failure.md).
 - **Standards:** [STD-001](../standards/std-001-residency.md), [STD-015](../standards/std-015-credentials.md), [STD-018.1](../standards/std-018-trusted-access.md), [STD-019](../standards/std-019-private.md) and [STD-051](../standards/std-051-apis.md).
+
+## Trade-offs
+
+- **Main threats:** A fake company asking, or a customer tricked into saying yes. The accreditation check and the bank’s own app answer these.
+- **Simpler option:** Building it, which won’t be ready by 10 May 2027.
+- **What can be swapped:** The national standards are the same for every product, so it can be swapped.
+- **Tier and cost:** Important. Not costed. The bank has a figure by 28 February 2027.
 
 ## Who owns it
 
@@ -45,7 +52,8 @@ No test has been run. A test should show: a company that isn’t accredited is r
 
 ## Not known yet
 
-- Which product runs it, or whether it’s built. Nobody has picked.
+- Which product runs it. It’s picked by 28 February 2027.
+- How the bank meets this duty today. Nobody has checked.
 
 ## Sources
 

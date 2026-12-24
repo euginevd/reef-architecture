@@ -2,8 +2,6 @@
 
 What locks the group’s data, and what stops it walking out. **Owner:** CISO. **Run by:** security engineering.
 
-*landing-zones is code only, so nothing here is connected to a live cloud yet.*
-
 | Tool | What it does | Where it reaches |
 | --- | --- | --- |
 | Thales | Hardware that holds the group’s root keys, with a separate area for each company | The data centres, and Restricted data in all three clouds |

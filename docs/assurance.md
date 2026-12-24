@@ -73,13 +73,13 @@ This is the account check in [Account check](../designs/account-check.md), taken
 | Status | Draft | Draft |
 | Signed by | Nobody yet. The review board’s chair signs it | Nobody yet. The review board’s chair signs it |
 | Good until | The design changes | The design changes |
-| Principles | Follows all ten, with nothing to record | Still follows all ten, and it’s built as drawn |
+| Principles | Follows nine. [PRI-003](../principles/pri-003-buy-first.md) is open, because the banks’ own name check hasn’t been compared yet | Still follows all ten, and it’s built as drawn |
 | Requirements | Meets [REQ-01](requirements.md#req-01) with one narrow, approved interface. Evidence level: designed | All four tests in [Account check](../designs/account-check.md) have dated results |
 | Tools and models | Uses the platform’s hub and firewall, with no AI model | Nothing new was added |
 | AI policy | Doesn’t apply, because there’s no agent | Still doesn’t apply |
 | Decisions | Not asked until review 2 | The bank answers only yes or no, as [DEC-01](../decisions/dec-01-bank-answers.md) says |
 | Residual risk, the risk left after the controls | Low: someone guesses account numbers | The system owner has accepted it ([Risk 3.1](../risk/strategy.md#31-sign-off)) |
-| Outcome | Example: go, with one must-fix condition. The bank’s system owner sets UnderCover’s daily cap before the build starts. The proof is the cap, written into the design | Go if every test passes and the condition is closed. Otherwise, not yet |
+| Outcome | Example: go, with two must-fix conditions before the build starts. The banks’ own name check is compared and doesn’t fit, and the bank’s system owner sets UnderCover’s daily cap. The proof is both, written into the design | Go if every test passes and both conditions are closed. Otherwise, not yet |
 
 ## 6. Health check
 

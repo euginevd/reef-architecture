@@ -42,5 +42,5 @@ Four things to know when reading it:
 
 - **Clause 3 is the minimum.** [STD-001](../standards/std-001-residency.md) goes further, and keeps Confidential data in Sydney and Melbourne too.
 - **Clause 7 isn’t met on Azure yet.** Those keys are imported, so they live inside Azure ([GEX-03](../risk/exceptions.md#gex-03)).
-- **Clause 11’s timeframes** are in [STD-049](../standards/std-049-vulnerability-management.md), and [Standards](../docs/standards.md#asd-essentials) shows how the rules line up with ASD Essentials.
+- **Clause 11’s timeframes** are in [STD-049](../standards/std-049-vulnerability-management.md), and [ASD Essentials](../compliance/essentials.md) shows how the rules line up with ASD Essentials.
 - **Clause 12 is shorter than the process.** [Risk 5](../risk/exceptions.md#5-exceptions) has the rule’s owner approve an exception. The board settles the wording when it sees this policy.

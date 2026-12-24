@@ -28,6 +28,13 @@ Restricted gets a third marker in [Data 1](../docs/data.md#1-classes), **card**,
 - **Patterns:** [PAT-004](../patterns/pat-004-zero-trust.md) for the staff who can see them.
 - **Standards:** [STD-003](../standards/std-003-encrypted-everywhere.md), [STD-009](../standards/std-009-company-isolation.md), [STD-019](../standards/std-019-private.md) and [STD-038](../standards/std-038-immutable-logging.md).
 
+## Trade-offs
+
+- **Main threats:** Card numbers copied out of the zone, or typed into the wrong system. The zone, the stand-in numbers and a yearly search answer these.
+- **Simpler option:** No separate zone, which puts the whole network under the card standard.
+- **What can be swapped:** The stand-in numbers belong to the bank, so the card processor can change.
+- **Tier and cost:** Critical, the same as Payments and cards. Cost not known yet.
+
 ## Who owns it
 
 Reef Bank’s head of payments, with the chief information security officer for the controls.

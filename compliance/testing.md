@@ -17,13 +17,14 @@ How the group knows its controls work, and how often each one is tested over a y
 | AI systems in use | A fresh look by the model risk committee | Every six months if rated High, yearly if not | Model risk |
 | Kill switch | Used for real, in test | Yearly, and after a major change | Platform team |
 | Incident response plans | A practice incident | Yearly | CISO, with each company |
-| Continuity plans | A severe event that could really happen | Yearly | Each company |
+| Alert rules | Each one is set off on purpose ([Monitoring](../platforms/monitoring.md)) | Twice a year | Security operations |
+| Continuity plans | A severe event that could really happen | Yearly | Each company, with internal audit checking the plan and the test |
 | Exit plans for critical workloads | Rehearsed | Yearly | Each app’s team |
 | Suppliers’ controls | Their own independent reports, and a test of our own for the critical ones | Yearly | Each supplier’s owner, then risk |
 | Data centres, offices and branches | Someone tries to get in who shouldn’t, and the visitor records are checked | Yearly | Internal audit |
 | Checks on new staff | A sample of joiners, to see each check was done before they started | Yearly | Internal audit |
 | Interfaces between companies | Reviewed for whether they’re still needed | Yearly | The interface’s owner |
-| Security controls, design and operation | An independent specialist tests a sample | Yearly | Someone who didn’t build them |
+| Security controls, design and operation | An independent specialist tests a sample | Yearly | Someone who didn’t build them. Internal audit reviews the result, suppliers’ controls included |
 | Anything customers can reach | A penetration test, where a specialist tries to break in | Before a new one goes live, then yearly | An outside tester |
 | Staff, on spotting an attack | Security training, with practice phishing emails ([POL-005.7](../policies/pol-005-acceptable-use.md)) | On joining, then yearly. Practice emails run in between | CISO’s team, with the head of people |
 | This plan, the policies and the risk approach | Reviewed | Yearly | Internal audit |

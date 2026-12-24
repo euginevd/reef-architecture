@@ -2,8 +2,6 @@
 
 How code gets from a person to production. **Owner:** head of cloud. **Run by:** the platform team.
 
-*landing-zones is code only, so nothing here is connected to a live cloud yet.*
-
 | Tool | What it does |
 | --- | --- |
 | GitHub, with Advanced Security | Holds all code, runs the pipeline, and blocks a leaked secret or a serious hole |

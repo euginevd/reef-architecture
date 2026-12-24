@@ -29,15 +29,16 @@ Every risk goes round the same seven steps ([the picture](README.md)):
 
 ## 3. Levels
 
-The level depends on how much harm the risk could do to customers, services or money. A bigger risk needs a more senior person to accept it. Inherent risk is the level before any controls, and residual risk is what’s left once they work. The residual one is what gets accepted.
+The level depends on how much harm the risk could do to customers, money or services. A bigger risk needs a more senior person to accept it. Inherent risk is the level before any controls, and residual risk is what’s left once they work. The residual one is what gets accepted.
 
-| Level | Harm | Who accepts it |
-| --- | --- | --- |
-| Low | Minor | The system owner |
-| Medium | Serious | The business owner, with an end date |
-| High | Severe | The company’s chief executive, with a fix under way |
-| Too high | Past the risk appetite ([Risk 2](appetite.md#2-appetite)) | Nobody. The design changes |
+| Level | Customers harmed | Money lost | Critical operation down | Who accepts it |
+| --- | --- | --- | --- | --- |
+| Low | Fewer than 100 | Under A$100,000 | No | The system owner |
+| Medium | Up to 10,000 | Up to A$5 million | Inside its tolerance | The business owner, with an end date |
+| High | More than 10,000 | More than A$5 million | Past its tolerance | The company’s chief executive, with a fix under way |
+| Too high | Any | Any | Any, once a limit in [Risk 2](appetite.md#2-appetite) is broken | Nobody. The design changes, or the group board decides |
 
+- **The worst one counts:** a risk takes the highest level that fits any column.
 - **Likely within a year:** it goes up a level.
 - **End date:** nobody accepts a risk for more than 12 months at a time.
 - **Always too high:** sharing customer data without a lawful reason and approval.

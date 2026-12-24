@@ -31,6 +31,10 @@ An attack shows up in a place nobody is watching. **Low** while nothing is live,
 
 The day the first app goes live, or 23 December 2027 if that’s sooner.
 
+## Who agreed
+
+Nobody yet. The chief information security officer approves it, and each company’s chief executive accepts what’s left.
+
 ## What’s left
 
 None once it’s connected, and tested with a real alert.
@@ -38,7 +42,3 @@ None once it’s connected, and tested with a real alert.
 ## Comes back early if
 
 Any account starts holding customer data.
-
-## Who agreed
-
-Nobody yet. The chief information security officer approves it, and each company’s chief executive accepts what’s left.

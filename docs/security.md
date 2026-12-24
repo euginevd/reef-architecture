@@ -29,33 +29,21 @@ Security works down in six layers, from the business to the proof. The method be
 
 ## 3. Attributes
 
-Seven things the group needs security to deliver. Each traces from a business risk or goal, through a requirement, to its proof.
-
-*An attribute is a security need, written in words the business would use.*
-
-| Attribute | Means | Proved by |
-| --- | --- | --- |
-| Separated | One company’s data never reaches another without an approved interface | One company’s role is refused by another’s storage |
-| Confidential | Customer data stays private and in Australia | No Restricted data outside Sydney and Melbourne |
-| Controlled | Every change is reviewed, and only the pipeline makes it | Weekly drift checks |
-| Accountable | Every action traces to a person, pipeline or agent | Logs complete and locked |
-| Available | A lost region or provider doesn’t stop a critical operation | Recovery tests |
-| Bounded | AI agents use only approved models and tools, and can be stopped | Kill switch test, yearly and after a major change |
-| Affordable | Security cost scales with risk | Spend by environment |
+Seven things the group needs security to deliver, in words the business would use.
 
 ### 3.1 Traceability
 
-Why each attribute matters, and what it asks for. The status of each requirement is in [Requirements](requirements.md).
+Each one traces from a risk or a goal, through a requirement, to its proof. How far each requirement has got is in [Requirements](requirements.md).
 
-| Attribute | Risk or goal it answers | Requirement |
-| --- | --- | --- |
-| Separated | Customer data mixed between companies, or trouble spreading | Approved interfaces only ([REQ-01](requirements.md#req-01)), and one company can be cut off without touching the others ([REQ-06](requirements.md#req-06)) |
-| Confidential | Customer data stolen or leaked | Restricted data stays in Sydney and Melbourne ([REQ-02](requirements.md#req-02)), and only trusted identities and networks reach it ([REQ-03](requirements.md#req-03)) |
-| Controlled | Clean record with regulators | Every change has a reason, an approver and a pipeline run ([REQ-09](requirements.md#req-09)) |
-| Accountable | Clean record with regulators | Logs are complete, locked and kept for seven years ([REQ-10](requirements.md#req-10)) |
-| Available | Service outages, or a supplier failing | Workloads are back in time and critical operations stay inside their tolerance ([REQ-04](requirements.md#req-04)), with a tested exit plan for a critical workload on a material service provider ([REQ-05](requirements.md#req-05)) |
-| Bounded | A model giving wrong answers people rely on | Approved models only ([REQ-07](requirements.md#req-07)), and every agent can be stopped ([REQ-08](requirements.md#req-08)) |
-| Affordable | Lower cost to serve | [REQ-11](requirements.md#req-11). Each account has a budget and alerts ([STD-046.2](../standards/std-046-application-register.md)) |
+| Attribute | Means | Risk or goal it answers | Proved by | Requirement |
+| --- | --- | --- | --- | --- |
+| Separated | One company’s data never reaches another without an approved interface | Customer data mixed between companies, or trouble spreading | One company’s role is refused by another’s storage | Approved interfaces only ([REQ-01](requirements.md#req-01)), and one company can be cut off without touching the others ([REQ-06](requirements.md#req-06)) |
+| Confidential | Customer data stays private and in Australia | Customer data stolen or leaked | No Confidential or Restricted data outside Sydney and Melbourne | Confidential and Restricted data stays in Sydney and Melbourne ([REQ-02](requirements.md#req-02)), and only trusted identities and networks reach it ([REQ-03](requirements.md#req-03)) |
+| Controlled | Every change is reviewed, and only the pipeline makes it | Clean record with regulators | Weekly drift checks | Every change has a reason, an approver and a pipeline run ([REQ-09](requirements.md#req-09)) |
+| Accountable | Every action traces to a person, pipeline or agent | Clean record with regulators | Logs complete and locked | Logs are complete, locked and kept for seven years ([REQ-10](requirements.md#req-10)) |
+| Available | A lost region or provider doesn’t stop a critical operation | Service outages, or a supplier failing | Recovery tests | Workloads are back in time and critical operations stay inside their tolerance ([REQ-04](requirements.md#req-04)), with a tested exit plan for a critical workload on a material service provider ([REQ-05](requirements.md#req-05)) |
+| Bounded | AI agents use only approved models and tools, and can be stopped | A model giving wrong answers people rely on | Kill switch test, yearly and after a major change | Approved models only ([REQ-07](requirements.md#req-07)), and every agent can be stopped ([REQ-08](requirements.md#req-08)) |
+| Affordable | Security cost scales with risk | Lower cost to serve | Spend by environment | [REQ-11](requirements.md#req-11). Each account has a budget and alerts ([STD-046.2](../standards/std-046-application-register.md)) |
 
 ## 4. Threats
 

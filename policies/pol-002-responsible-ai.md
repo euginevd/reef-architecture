@@ -26,7 +26,7 @@ We commit to:
 9. **Supply chain:** the group knows who is behind each AI product, down to the model.
 10. **Skilled:** staff learn what AI gets wrong before they rely on it, and the board learns enough to challenge it.
 
-Answers to: [CPS 230](../compliance/rules.md#1-rules), [CPS 234](../compliance/rules.md#1-rules), [the Privacy Act](../compliance/rules.md#1-rules) and [APRA’s letter on AI](https://www.claytonutz.com/insights/2026/may/apras-ai-letter-a-shift-from-framework-to-targeted-expectations). It’s based on Australia’s AI Ethics Principles.
+Answers to: [CPS 230](../compliance/rules.md#1-rules), [CPS 234](../compliance/rules.md#1-rules), [the Privacy Act](../compliance/rules.md#1-rules) and [APRA’s letter on AI](https://www.apra.gov.au/news-and-publications/apra-letter-industry-artificial-intelligence-ai). It’s based on Australia’s AI Ethics Principles.
 
 Risks: [RISK-05](../risk/risks.md#risk-05) and [RISK-08](../risk/risks.md#risk-08)
 

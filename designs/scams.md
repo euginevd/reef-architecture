@@ -8,8 +8,8 @@ How Reef Bank stops a customer losing money to a scam, and what it does when one
 
 | Step | What happens | Where | How fast |
 | --- | --- | --- | --- |
-| 1. Check the name | Before a transfer goes, the customer sees whether the name matches the account. If it doesn’t, they get a warning and the chance to stop | Payments and cards, which asks the other bank. Until the API gateway is in, it reaches the financial crime systems over a direct link inside the data centre | Just before the transfer |
-| 2. Watch | Payments get a scam check, and so do account changes such as a new phone number or sign-in | Financial crime systems | Before the money goes |
+| 1. Check the name | Before a transfer goes, the customer sees whether the name matches the account. If it doesn’t, they get a warning and the chance to stop | Payments and cards, which asks the other bank | Just before the transfer |
+| 2. Watch | Payments get a scam check, and so do account changes such as a new phone number or sign-in | Financial crime systems, over a direct link inside the data centre until the API gateway is in | Before the money goes |
 | 3. Step in | A high-risk payment gets a warning, a hold or a limit, in proportion to the risk | Payments and cards | A first payment to someone new can be held for up to 24 hours |
 | 4. Ask | The bank contacts the customer to find out if it’s a scam | The scams team | As soon as practicable |
 | 5. Decide | A person decides whether it’s a scam, and writes down why | The scams team | 28 days at most |
@@ -29,6 +29,13 @@ How Reef Bank stops a customer losing money to a scam, and what it does when one
 - **Blueprint:** [Data-centre system](../blueprints/data-centre-system.md).
 - **Patterns:** [PAT-002](../patterns/pat-002-integration.md) for the events, [PAT-003](../patterns/pat-003-sign-in.md) for the second check, and [PAT-011](../patterns/pat-011-safe-failure.md).
 - **Standards:** [STD-010.2](../standards/std-010-interfaces.md), [STD-028](../standards/std-028-human-oversight.md), [STD-038](../standards/std-038-immutable-logging.md) and [STD-051](../standards/std-051-apis.md).
+
+## Trade-offs
+
+- **Main threats:** A thief learns how the checks work, or a genuine payment is held. Reviews, and a person deciding, answer these.
+- **Simpler option:** The name check alone, which misses other kinds of scam and doesn’t meet the code.
+- **What can be swapped:** The scam rules sit in the financial crime systems, apart from payments.
+- **Tier and cost:** Critical. Not costed. The bank has a figure by 28 February 2027.
 
 ## Who owns it
 

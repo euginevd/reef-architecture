@@ -29,6 +29,13 @@ How someone applies for a home loan or a personal loan with Reef Bank, and how t
 - **Patterns:** [PAT-002](../patterns/pat-002-integration.md) between the bank’s systems, [PAT-003](../patterns/pat-003-sign-in.md) for the customer and [PAT-011](../patterns/pat-011-safe-failure.md) for paying out once.
 - **Standards:** [STD-001](../standards/std-001-residency.md), [STD-003](../standards/std-003-encrypted-everywhere.md), [STD-013.2](../standards/std-013-sign-on.md), [STD-028](../standards/std-028-human-oversight.md), [STD-038](../standards/std-038-immutable-logging.md) and [STD-051](../standards/std-051-apis.md).
 
+## Trade-offs
+
+- **Main threats:** False pay slips, a borrowed identity, or staff approving a friend. Checks at the source and a named officer answer these.
+- **Simpler option:** Keeping today’s system as it is, once it’s compared with this.
+- **What can be swapped:** The sums are the bank’s own code. The credit bureau can change.
+- **Tier and cost:** Important. Cost not known yet.
+
 ## Who owns it
 
 Reef Bank’s head of lending.

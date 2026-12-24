@@ -2,11 +2,9 @@
 
 One safe way to use AI models and run agents. **Owner:** head of cloud, with the chief risk officer for the rules. **Run by:** the platform team.
 
-*landing-zones is code only, so nothing here is connected to a live cloud yet.*
-
 | Part | What it does |
 | --- | --- |
-| Approved models | Only the ones in [Technology 2](../docs/technology.md#2-ai-models) work. The rest are blocked |
+| Allowed models | Only the ones in [Technology 2](../docs/technology.md#2-ai-models) work, and none is rated yet. The rest are blocked |
 | Agent identity | Each agent has its own, so its actions can be traced and it can be switched off alone |
 | Tool gateway | Holds the list of tools an agent may use and the limits on each, outside the model |
 | Safety filters | Check what goes into a model and what comes out, on every call |

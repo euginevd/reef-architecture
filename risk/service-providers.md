@@ -6,9 +6,9 @@ The group’s material service providers, from its baseline ([Technology 4](../d
 
 | ID | Provider | What it does | Operations that rely on it | Who’s behind it | Owner | Last assessed | Exit plan tested |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <a id="sup-01"></a>SUP-01 | Amazon Web Services | Runs most of the cloud, and the approved Claude models | [OPS-06](critical-operations.md#ops-06), [OPS-07](critical-operations.md#ops-07) | Anthropic, for the models | Head of cloud |  |  |
+| <a id="sup-01"></a>SUP-01 | Amazon Web Services | Runs most of the cloud, and the Claude models | [OPS-06](critical-operations.md#ops-06), [OPS-07](critical-operations.md#ops-07) | Anthropic, for the models | Head of cloud |  |  |
 | <a id="sup-02"></a>SUP-02 | Microsoft | Staff sign-in, Microsoft 365, security monitoring, GitHub and Azure | [OPS-07](critical-operations.md#ops-07), and sign-in for the rest | OpenAI, for the models | Head of cloud |  |  |
-| <a id="sup-03"></a>SUP-03 | Google | Google Cloud, and one approved model | [OPS-07](critical-operations.md#ops-07) |  | Head of cloud |  |  |
+| <a id="sup-03"></a>SUP-03 | Google | Google Cloud, and one AI model | [OPS-07](critical-operations.md#ops-07) |  | Head of cloud |  |  |
 | <a id="sup-04"></a>SUP-04 | ServiceNow | Requests, changes, assets and risk records | [OPS-07](critical-operations.md#ops-07) |  | Chief information officer |  |  |
 | <a id="sup-05"></a>SUP-05 | Each company’s core system vendor | Core banking, payments, customer records, financial crime systems, the policy system, and Health Assist’s member and claims systems and its app. One vendor could supply more than one | [OPS-01](critical-operations.md#ops-01) to [OPS-06](critical-operations.md#ops-06) |  | Each company’s chief executive |  |  |
 | <a id="sup-06"></a>SUP-06 | Cloudflare | Sits in front of every public app | [OPS-01](critical-operations.md#ops-01), [OPS-02](critical-operations.md#ops-02), [OPS-06](critical-operations.md#ops-06) |  | Head of cloud |  |  |
@@ -34,6 +34,16 @@ No provider has been assessed and no exit plan has been tested, so the last two 
 | Venafi, Illumio, JFrog and Apptio | Certificates, network rules and running apps carry on if they stop, and only changes wait |
 | Wiz, Qualys and Datadog | They find problems. Nothing a customer uses stops without them |
 | Finance and people system vendors | No critical operation relies on them within its tolerance |
+
+**Named by CPS 230:** paragraph 50 counts these as material unless the company can justify leaving them out. Each company’s chief executive settles the unknown ones by 31 March 2027.
+
+| Service | For | Here |
+| --- | --- | --- |
+| Credit assessment | Reef Bank | The credit bureau. Not on the register yet, and nobody has said which one |
+| Funding and liquidity, and mortgage brokers | Reef Bank | Nobody has said whether the bank uses a supplier |
+| Underwriting, claims, insurance brokers and reinsurance | Health Assist | Claims are in [SUP-05](#sup-05). Nobody has said about the rest |
+| Risk management and internal audit | All | Done by the group’s own teams |
+| Core technology | All | [SUP-01](#sup-01) to [SUP-07](#sup-07), and [SUP-12](#sup-12) to [SUP-14](#sup-14) |
 
 The night-time security monitoring provider joins once it’s picked ([the 2027 plan](../compliance/plan.md)). The business impact analysis for each operation can change any of these.
 

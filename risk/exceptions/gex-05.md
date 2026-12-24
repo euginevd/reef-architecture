@@ -32,6 +32,10 @@ If all of Sydney is lost, the agents are down until it’s back or they’re res
 
 23 December 2027. The owner checks what AWS offers in Melbourne every quarter, and turns on the Melbourne standby once it’s enough. That’s one line in each app’s request ([decision 0071](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0071-important-tier.md)).
 
+## Who agreed
+
+Nobody yet. The architecture review board approves it, and each company’s business owner accepts what’s left.
+
 ## What’s left
 
 Medium: slower work for customers during a rare event.
@@ -39,7 +43,3 @@ Medium: slower work for customers during a rare event.
 ## Comes back early if
 
 AWS adds what’s missing in Melbourne, an app moves up a tier, or a test shows staff can’t keep up by hand.
-
-## Who agreed
-
-Nobody yet. The architecture review board approves it, and each company’s business owner accepts what’s left.

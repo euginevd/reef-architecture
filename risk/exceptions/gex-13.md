@@ -31,6 +31,10 @@ It holds Confidential designs, and none of the platform’s guardrails protect i
 
 30 June 2027. It moves to the landing zone before anyone relies on it, or its owner writes down the data or speed rule that keeps it off.
 
+## Who agreed
+
+Nobody yet. The architecture review board approves it, with the enterprise security architect in the chair because the enterprise architect owns it. The business owner accepts what’s left.
+
 ## What’s left
 
 Low once it moves.
@@ -38,7 +42,3 @@ Low once it moves.
 ## Comes back early if
 
 Someone signs a real design in it, or it starts holding customer data.
-
-## Who agreed
-
-Nobody yet. The architecture review board approves it, with the enterprise security architect in the chair because the enterprise architect owns it. The business owner accepts what’s left.

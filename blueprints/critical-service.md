@@ -6,5 +6,6 @@
 - **Used by:** new core banking, as each product moves ([Replacing core banking](../designs/core-banking.md)).
 - **Patterns:** [PAT-010](../patterns/pat-010-two-regions.md) and [PAT-011](../patterns/pat-011-safe-failure.md).
 - **Standards:** the same as [Base](base.md).
+- **Code:** none yet.
 
 Payments isn’t one yet. It stays in the group’s own data centres for now ([DEC-30](../decisions/dec-30-own-centres.md)).

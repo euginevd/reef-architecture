@@ -33,6 +33,10 @@ Microsoft, or someone who gets into Azure, could use a key without the group’s
 
 23 December 2027. LZ-33 looks at holding the keys outside Azure. If that can’t be done by then, Restricted data stays off Azure.
 
+## Who agreed
+
+Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.
+
 ## What’s left
 
 Medium: the group can switch a key off, and can’t prove nobody else used it.
@@ -40,7 +44,3 @@ Medium: the group can switch a key off, and can’t prove nobody else used it.
 ## Comes back early if
 
 Restricted data is about to go on Azure, or Microsoft offers keys held outside it.
-
-## Who agreed
-
-Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.

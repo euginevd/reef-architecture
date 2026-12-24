@@ -91,6 +91,6 @@ A blank in a register means nobody has settled it yet.
    python3 scripts/check.py
    ```
 
-4. **Open a pull request.** The checks run again, and the rule’s owner approves it. The enterprise architect stands in for every owner. A coding agent can merge its own once the checks pass, which breaks a rule on purpose. The [exception](risk/exceptions.md#gex-01) for it is a draft, and nobody has signed it.
+4. **Open a pull request.** The checks run again, and the rule’s owner approves it. The enterprise architect stands in for every owner, but can’t sign an exception they own or accept a company’s risk. A coding agent can merge its own once the checks pass, which breaks a rule on purpose. The [exception](risk/exceptions.md#gex-01) for it is a draft, and nobody has signed it.
 
 [MIT licence](LICENSE)

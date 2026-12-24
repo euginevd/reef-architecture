@@ -24,6 +24,13 @@ How Health Assist deals with hospitals and Medicare. In Australia this goes thro
 - **Patterns:** [PAT-011](../patterns/pat-011-safe-failure.md).
 - **Standards:** [STD-001](../standards/std-001-residency.md), [STD-003](../standards/std-003-encrypted-everywhere.md), [STD-028](../standards/std-028-human-oversight.md) and [STD-042](../standards/std-042-supplier-risk.md).
 
+## Trade-offs
+
+- **Main threats:** A claim for care that didn’t happen, or a member’s details sent to the wrong hospital. Matching and a person’s decision answer these.
+- **Simpler option:** One link to each hospital, which means hundreds of them.
+- **What can be swapped:** The hub is the only one. The claims system can change behind it.
+- **Tier and cost:** Important. The connection is in the claims system’s cost.
+
 ## Who owns it
 
 Health Assist’s head of health claims.

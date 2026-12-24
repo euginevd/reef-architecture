@@ -2,8 +2,6 @@
 
 How traffic gets in, out and around, and where it’s checked. **Owner:** head of cloud. **Run by:** the network team.
 
-*landing-zones is code only, so nothing here is connected to a live cloud yet.*
-
 | Tool | What it does | Where it reaches |
 | --- | --- | --- |
 | Palo Alto firewalls | Check traffic between networks, and on the way out to the internet. One set of rules for everything | The data centres and all three clouds |
