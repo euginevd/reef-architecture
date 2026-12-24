@@ -55,5 +55,5 @@ No test has been run. A test should show: the two systems agree to the cent, a g
 ## Not known yet
 
 - Which product replaces it. It goes through the [third-party lifecycle](../docs/suppliers.md), and nobody has picked.
-- What it costs, and when each product moves.
+- What it costs, and when each product moves. The tender starts by 30 September 2027, and a product is picked by 30 June 2028.
 - How long each kind of old record has to be kept.

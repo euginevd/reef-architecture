@@ -36,11 +36,12 @@ The affected company’s risk team sends each one, except the agreement and offs
 
 | Date | What changes | Who it touches |
 | --- | --- | --- |
-| 31 March 2027 | The scams industry code commences | Reef Bank |
+| 31 March 2027 | The scams industry code commences. The government announced a move to 1 July on 21 December 2026, and a lawyer confirms whether the law itself has changed | Reef Bank |
 | 10 May 2027 | The Consumer Data Standards say the customer has to be sent straight to the bank’s app where they have it ([Open banking](../designs/sharing.md)) | Reef Bank |
 | 30 June 2027 | Three parts of the scam policies are due: how risk is assessed, how intelligence is assessed, and how suppliers are kept to it | Reef Bank |
 | 1 July 2027 | Most [Scams Prevention Framework](https://www.asic.gov.au/regulatory-resources/scams/scams-prevention-framework) duties start, and the Australian Financial Complaints Authority (AFCA) takes scam complaints | Reef Bank |
 | 30 September 2027 | Scam training for staff, then every 12 months | Reef Bank |
+| 10 December 2027 | The [Children’s Online Privacy Code](https://www.oaic.gov.au/privacy/privacy-registers/privacy-codes/childrens-online-privacy-code) starts. A lawyer says whether any customer app is covered | Every company |
 | End of 2027 | More scam duties are expected | Reef Bank |
 | 31 December 2027 | The last day phone banking and branches can go without the name check, if they don’t have the technology yet | Reef Bank |
 | 1 January 2028 | The new CPS 510, governance, starts. It asks for a board skills matrix and a conflicts policy | Reef Bank, Health Assist and the parent |

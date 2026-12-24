@@ -20,9 +20,9 @@ Turns the group’s security rules into the controls every project gets, on all 
 | Solution architect | Designs one solution, and owns its doc |
 | Solution security architect | Applies the security rules inside one app, and owns its Security tab |
 | Each company | Accepts its own risk, at the level in [Risk 3](../risk/strategy.md#3-levels). Its board stays answerable for its security |
-| Internal audit | Checks all of it independently |
 | Chief risk officer | Looks after the risk strategy, the registers, the obligations and the AI rules, and leads the governance, risk and compliance team |
 | Privacy officer | Owns the privacy policy, and signs each privacy impact assessment |
+| Group risk committee | Watches the risks, and approves an exception when the approver owns it. Who’s on it, and how many have to be there, isn’t settled |
 | Model risk committee | Rates and approves every AI system before it’s used |
 | Head of model risk | Leads the AI and model checks, and reports to the chief risk officer |
 | Security engineering, and the identity team | Run the keys and the sign-in, and approve guardrail changes |
@@ -32,7 +32,7 @@ Turns the group’s security rules into the controls every project gets, on all 
 | Head of cloud | Runs the platform, and leads high outages |
 | Data owners | Decide who sees their data, and how long it’s kept ([Data 5](data.md#5-data-owners)) |
 | AML/CTF compliance officer | Owns the bank’s money laundering program, and sends its reports |
-| Head of internal audit | Leads the third line, and reports to the audit committee |
+| Head of internal audit | Leads internal audit, which checks all of it independently, and reports to the audit committee |
 
 The enterprise architect decides the target state, the order of the work and which group-wide rules go to the review board. The group pays for the role, not the projects, so project work can’t take it over. How much of the week stays on strategy isn’t set yet.
 
@@ -68,6 +68,6 @@ Running it day to day brings in other people:
 | Telling a regulator | The company’s chief executive | Its risk team | CISO, privacy and legal | Group board |
 | Checking a supplier | Chief risk officer | Relationship owner, with risk challenging it | CISO and procurement | The operation’s owner |
 | Fixing security holes | CISO | The system’s team | Platform team | The system’s owner |
-| Testing recovery | Head of cloud | The app’s team | The operation’s owner | Chief risk officer |
+| Testing recovery | Chief information officer | The app’s team | The operation’s owner | Chief risk officer |
 
 Each policy has its owner and approver in [Policies](../policies/README.md). The rows in [risk/](../risk/risks.md) and [compliance/](../compliance/accountability.md) name theirs, so they aren’t repeated here.

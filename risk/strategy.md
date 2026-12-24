@@ -35,10 +35,11 @@ The level depends on how much harm the risk could do to customers, money or serv
 | --- | --- | --- | --- | --- |
 | Low | Fewer than 100 | Under A$100,000 | No | The system owner |
 | Medium | Up to 10,000 | Up to A$5 million | Inside its tolerance | The business owner, with an end date |
-| High | More than 10,000 | More than A$5 million | Past its tolerance | The company’s chief executive, with a fix under way |
-| Too high | Any | Any | Any, once a limit in [Risk 2](appetite.md#2-appetite) is broken | Nobody. The design changes, or the group board decides |
+| High | Up to 100,000 | Up to A$50 million | Past its tolerance | The company’s chief executive, with a fix under way. The group chief executive, if it’s the group’s |
+| Too high | More than 100,000 | More than A$50 million | Past its tolerance, with no way to work by hand | Nobody below the board. It’s fixed or stopped, unless the company’s board agrees to a dated plan. The group board, if it’s the group’s |
 
 - **The worst one counts:** a risk takes the highest level that fits any column.
+- **A broken limit:** a risk on [the register](risks.md) is also Too high while its own limit in [Risk 2](appetite.md#2-appetite) is broken. One broken rule doesn’t do that by itself. Its exception is rated by the harm it could do.
 - **Likely within a year:** it goes up a level.
 - **End date:** nobody accepts a risk for more than 12 months at a time.
 - **Always too high:** sharing customer data without a lawful reason and approval.

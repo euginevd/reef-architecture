@@ -16,4 +16,4 @@ It starts from what the business needs, so every control has a reason.
 
 ## Also chosen
 
-The seven attributes in [Security 3](../docs/security.md#3-attributes), and not a long list. Seven are few enough to trace and prove. This was [DEC-17](dec-17-seven-attributes.md), joined in on 24 December 2026 with its choice unchanged.
+The seven attributes in [Security 3](../docs/security.md#3-attributes), and not a long list. Seven are few enough to trace and prove. This was [DEC-17](closed.md#dec-17), joined in on 24 December 2026 with its choice unchanged.

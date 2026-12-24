@@ -8,7 +8,7 @@ strength: must
 
 Being on the office network earns nothing. Each time a person opens a work system:
 
-1. **Who:** Entra ID checks them, with a passkey.
+1. **Who:** the group’s sign-in checks them, with a passkey.
 2. **What on:** the device is managed, encrypted and up to date.
 3. **To what:** they reach that one system, and not the network around it.
 4. **How long:** access fits the job and ends with it. Admin access is asked for, approved, recorded and short.

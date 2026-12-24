@@ -25,6 +25,6 @@ Every platform and solution in the group, with its own doc and repo. This repo s
 
 ## 3. Ideas
 
-One for now. Like arch-desk, it’s a group function, and not a tenant of the platform.
+One for now, and it’s for the whole group.
 
 - **Staff knowledge assistant:** answers staff questions from group policies and procedures, on the [AI assistant](../blueprints/ai-assistant.md) blueprint.

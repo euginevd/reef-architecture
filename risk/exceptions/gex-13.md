@@ -4,7 +4,7 @@
 - **Owner:** Enterprise architect
 - **Status:** Draft
 - **Signed by:** Nobody yet
-- **Good until:** 30 June 2027, if it’s signed
+- **Good until:** 30 September 2027, if it’s signed
 - **Project:** arch-desk
 - **Company:** Group
 
@@ -29,7 +29,7 @@ It holds Confidential designs, and none of the platform’s guardrails protect i
 
 ## End date
 
-30 June 2027. It moves to the landing zone before anyone relies on it, or its owner writes down the data or speed rule that keeps it off.
+30 September 2027. The landing zone is due on by 30 June. arch-desk moves to it before anyone relies on it, or its owner writes down the data or speed rule that keeps it off.
 
 ## Who agreed
 

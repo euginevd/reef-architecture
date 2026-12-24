@@ -6,7 +6,7 @@ None of these designs has been built, tested or approved. Nobody has agreed to t
 
 ![A design is approved twice, then kept up to date](../docs/images/design-loop.svg)
 
-## The eleven designs here
+## The twelve designs here
 
 | Design | What it shows | Owner |
 | --- | --- | --- |
@@ -17,6 +17,7 @@ None of these designs has been built, tested or approved. Nobody has agreed to t
 | [Hospitals and Medicare](hospitals.md) | How Health Assist deals with hospitals | Health Assist’s head of health claims |
 | [Laptops and phones](devices.md) | What each kind of device can reach | CISO |
 | [Lending](lending.md) | How someone applies for a loan, and how the bank decides | Reef Bank’s head of lending |
+| [Moving the data warehouse](warehouse.md) | How the bank’s reports get to the data platform | Reef Bank’s head of data |
 | [Open banking](sharing.md) | How a customer shares their data with another company | Reef Bank’s head of customer operations |
 | [Replacing core banking](core-banking.md) | How the bank’s biggest old system goes, one product at a time | Reef Bank’s head of banking operations |
 | [Scams](scams.md) | How the bank stops a scam payment, or gets it back | Reef Bank’s head of financial crime |

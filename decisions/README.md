@@ -32,11 +32,7 @@ Nineteen decisions in force, one waiting to be made and one example, grouped by 
 
 An accepted record’s choice is never edited. A new decision replaces it. On 24 December 2026 some records that belonged together were joined, and each one kept its words and its number.
 
-**No longer in force,** and kept so nobody uses the number again:
-
-- **Joined into another:** [DEC-10](dec-10-team-template.md) into [DEC-04](dec-04-landing-zone.md), [DEC-17](dec-17-seven-attributes.md) into [DEC-16](dec-16-business-led.md), [DEC-22](dec-22-cryptography.md) into [DEC-20](dec-20-own-keys.md), [DEC-13](dec-13-sharing.md) into [DEC-23](dec-23-risk-levels.md), [DEC-12](dec-12-irap.md) into [DEC-24](dec-24-iso-27001.md), [DEC-07](dec-07-group-facts.md) into [DEC-25](dec-25-master-copy.md), [DEC-09](dec-09-folders.md) into [DEC-25](dec-25-master-copy.md).
-- **Replaced:** [DEC-32](dec-32-aws-main.md) by [DEC-33](dec-33-aws-reasons.md), because one of its reasons was wrong.
-- **Ended:** [DEC-02](dec-02-one-group.md), [DEC-03](dec-03-three-companies.md), [DEC-08](dec-08-no-glossary.md), [DEC-14](dec-14-methods.md), [DEC-15](dec-15-common-names.md). They were about how these docs are written, or facts about the made-up group.
+Thirteen more are [closed](closed.md): seven joined another, one was replaced and five ended.
 
 ## Tools
 
@@ -81,4 +77,4 @@ Decisions, reviews, exceptions and sign-offs all start with the same five lines,
 | Signed by | Who signed, and when. The review board’s chair signs decisions, reviews and exceptions to a principle. The rule’s owner signs any other exception ([Risk 5](../risk/exceptions.md#5-exceptions)). The risk owner signs a sign-off ([Risk 3](../risk/strategy.md#3-levels)) |
 | Good until | A date within 12 months for an exception or a sign-off. A review lasts until the design changes, and a decision until a new one replaces it |
 
-A record is a draft until the right person signs it, and a draft approves nothing. In a repo, a person merging the pull request is the signature, and Git keeps every version. An AI agent can write a draft, and can’t sign one.
+A record is a draft until the right person signs it, and a draft approves nothing. In a repo, a person merging the pull request is the signature, or a choice they made that the “Signed by” line names. Git keeps every version. An AI agent can write a draft, and can’t sign one.

@@ -1,19 +1,19 @@
 # Board report
 
-One page for the group risk committee every quarter, then the board. What’s filled in was counted from this repo’s registers on 24 December 2026, as a starting point. No committee has seen it. “Not measured” means nothing feeds that number yet.
+One page for the group risk committee every quarter, then the group board. Each company’s board gets the same page for its own risks and operations. What’s filled in was counted from this repo’s registers on 24 December 2026, as a starting point. No committee has seen it. “Not measured” means nothing feeds that number yet.
 
 **Quarter:** starting count, 24 December 2026 · **Prepared by:** nobody yet, the chief risk officer’s job · **Seen by the committee on:** not yet
 
 | Measure | Owner | Target | Where the number comes from | This quarter | Last quarter |
 | --- | --- | --- | --- | --- | --- |
-| Risks above the appetite | Chief risk officer | None without a fix under way | [Risk register](risks.md) | 5: customer data, third parties, model risk, financial crime and cyber attack | No report |
-| Limits in [the appetite](appetite.md) that are broken | Chief risk officer | None | The last column of the appetite | 3 of 8, with 4 not known | No report |
+| Risks above the appetite | Chief risk officer | None without a fix under way | [Risk register](risks.md) | 6: customer data, third parties, model risk, a missed obligation, financial crime and cyber attack | No report |
+| Limits in [the appetite](appetite.md) that are broken | Chief risk officer | None | The last column of the appetite | 4 of 11, with 5 not known | No report |
 | Must rules broken with no exception in date | Enterprise architect | None | [Exceptions](exceptions.md) | 17 places found, and none signed | No report |
 | Exceptions past their end date | Enterprise architect | None | [Exceptions](exceptions.md) | None signed, so none has ended | No report |
 | Security holes fixed on time | CISO | 95% | Qualys and Wiz, against the [fix times](../docs/standards.md#fix-times) | Not measured | No report |
 | Serious incidents, and how fast critical alerts are picked up | CISO | Every critical alert within 15 minutes | ServiceNow and Microsoft Sentinel | Not measured | No report |
 | Regulator deadlines met | Chief risk officer | All | [Deadlines](../compliance/deadlines.md) and ServiceNow | Not measured | No report |
-| Recovery tests passed | Head of cloud | All, on time for their tier | Dated test results | None recorded | No report |
+| Recovery tests passed | Chief information officer | All, on time for their tier | Dated test results | None recorded | No report |
 | Material suppliers assessed, and their exit plans tested | Chief risk officer | All | [Service providers](service-providers.md) | 0 of 14 | No report |
 | AI systems approved before use | Chief risk officer | All | [AI systems](ai-systems.md) | 0 of 5 | No report |
 | Staff with security training up to date | Head of people | 95% | People system | Not measured | No report |
@@ -22,16 +22,16 @@ One page for the group risk committee every quarter, then the board. What’s fi
 
 | Ask | Answer |
 | --- | --- |
-| The three biggest risks, and whether each is getting better or worse | Customer data, financial crime and cyber attack, out of five that are Too high. This is the first count, so there’s no trend |
+| The three biggest risks, and whether each is getting better or worse | Customer data, financial crime and cyber attack, out of six that are Too high. This is the first count, so there’s no trend |
 | Any critical operation that went past its tolerance | Not measured |
 | The worst incident, and what was learnt ([Incidents](incidents.md)) | None recorded |
-| Any regulator’s finding that’s still open | None recorded |
+| Any finding by a regulator or an auditor that’s still open | None recorded |
 | Complaints, and anything the group had to pay back | Not measured |
 
 **What the board needs to decide:**
 
 1. The tolerance levels, with one for a cyber attack ([Risk 6](critical-operations.md#6-critical-operations)).
-2. Money for clean recovery servers, a night-time monitoring provider and Microsoft Intune. None is costed yet, and [the 2027 plan](../compliance/plan.md#money) says who does it.
+2. The money for [the 2027 plan](../compliance/plan.md#money). None of it is costed yet.
 3. Whether to tell a regulator about any duty that’s already late ([the 2027 plan](../compliance/plan.md)).
 4. The risk strategy, the appetite and the thirteen policies.
 

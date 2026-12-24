@@ -78,8 +78,8 @@ Where each technology is in its life, so nobody starts something new on one that
 
 | Status | What it means | Which ones |
 | --- | --- | --- |
-| Adopt | Use it for anything new | Everything in section 1, apart from Intune and the coding agents |
-| Assess | Being looked at, so nothing new should rely on it | The AI models in section 2, until they’re rated. Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)). GitHub Copilot and Claude Code are in use, and not approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
+| Adopt | Use it for anything new | Everything in section 1, apart from Intune, Cognito and the coding agents |
+| Assess | Being looked at, so nothing new should rely on it | The AI models in section 2, until they’re rated. Amazon Cognito, until [DEC-34](../decisions/dec-34-customer-signin.md) is signed. Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)). GitHub Copilot and Claude Code are in use, and not approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
 | Hold | Keep it running, and start nothing new on it | The platform’s own stand-ins for the model gateway and agent identity service from Amazon Web Services (AWS), until LZ-30 replaces them |
 | Retire | Move off it | The old core banking system and the data warehouse. BeyondTrust and HashiCorp Vault, replaced by CyberArk, which are due off by 30 June 2027 ([GEX-16](../risk/exceptions.md#gex-16)). Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
 

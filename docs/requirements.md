@@ -28,11 +28,11 @@ A design is checked against rules, so each requirement has at least one that a r
 | --- | --- |
 | [REQ-01](#req-01) | [STD-009](../standards/std-009-company-isolation.md) and [STD-010](../standards/std-010-interfaces.md) |
 | [REQ-02](#req-02) | [STD-001](../standards/std-001-residency.md) |
-| [REQ-03](#req-03) | [STD-013](../standards/std-013-sign-on.md), [STD-015](../standards/std-015-credentials.md), [STD-018](../standards/std-018-trusted-access.md) and [STD-019](../standards/std-019-private.md) |
+| [REQ-03](#req-03) | [STD-013](../standards/std-013-sign-on.md), [STD-014](../standards/std-014-read-only.md), [STD-015](../standards/std-015-credentials.md), [STD-018](../standards/std-018-trusted-access.md), [STD-019](../standards/std-019-private.md), [STD-049](../standards/std-049-vulnerability-management.md) and [STD-054](../standards/std-054-secure-settings.md) |
 | [REQ-04](#req-04) | [PRI-008](../principles/pri-008-failure.md) and [STD-041](../standards/std-041-immutable-backups.md) |
 | [REQ-05](#req-05) | [STD-042.2](../standards/std-042-supplier-risk.md) |
 | [REQ-06](#req-06) | [STD-003.2](../standards/std-003-encrypted-everywhere.md) and [STD-009.1](../standards/std-009-company-isolation.md) |
-| [REQ-07](#req-07) | [STD-028](../standards/std-028-human-oversight.md) and [STD-029.1](../standards/std-029-approved-models.md) |
+| [REQ-07](#req-07) | [STD-028](../standards/std-028-human-oversight.md), [STD-029.1](../standards/std-029-approved-models.md), [STD-031](../standards/std-031-agent-evaluation.md) and [STD-036](../standards/std-036-prompt-injection.md) |
 | [REQ-08](#req-08) | [STD-033.1](../standards/std-033-agent-traceability.md) and [STD-035](../standards/std-035-kill-switch.md) |
 | [REQ-09](#req-09) | [STD-022.1](../standards/std-022-change-control.md) |
 | [REQ-10](#req-10) | [STD-038.1](../standards/std-038-immutable-logging.md) |

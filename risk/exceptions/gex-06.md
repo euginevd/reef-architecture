@@ -34,11 +34,11 @@ A supplier fails, is attacked or changes its terms, and the group finds out then
 
 ## Who agreed
 
-Nobody yet. The chief risk officer approves it, and each company’s chief executive accepts what’s left.
+Nobody yet. The chief risk officer approves it, and the group board agrees to the plan, because the group’s limit on suppliers is broken.
 
 ## What’s left
 
-High, so it’s accepted by each company’s chief executive, with the fix under way.
+High, and past the group’s limit until each critical workload has a tested exit plan.
 
 ## Comes back early if
 

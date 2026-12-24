@@ -66,6 +66,7 @@ What must not happen, and the main control for each. Each solution adds the thre
 | Someone on the inside, by accident or on purpose | Checks before they start, split duties, access that ends by itself, and Restricted data logged by name ([POL-003](../policies/pol-003-access-control.md)) | Confidential |
 | Someone walks into a data centre, office or branch | Only people who need to be there get in, and visits are recorded ([POL-003](../policies/pol-003-access-control.md)). Disks are encrypted, so a stolen one is no use | Confidential |
 | An agent out of control | Tool gateway policy, approved models, kill switch | Bounded |
+| A flood of traffic that takes a website down | Cloudflare in front of every public app, and limits on each caller ([PAT-005](../patterns/pat-005-api-gateway.md)) | Available |
 | A provider failing | Recovery tiers, a second Australian region, exit plans | Available |
 
 **What these can’t stop:** a trusted identity can misuse its access, and an agent can do the wrong thing with an approved model. Region rules cover where data is created, not where an app sends it later.

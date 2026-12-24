@@ -9,9 +9,9 @@ approved-on:
 review-by: 2027-12-24
 ---
 
-Purpose: the bank isn’t used to launder money, and its customers don’t lose theirs to a scam.
+Purpose: nobody uses the group to launder money, dodge sanctions or commit fraud, and customers don’t lose theirs to a scam.
 
-Covers: Reef Bank, its staff and anyone who works for it.
+Covers: clauses 1 to 7 are Reef Bank’s. Clauses 8 and 9 are for every company, its staff and anyone who works for it.
 
 We commit to:
 
@@ -22,9 +22,11 @@ We commit to:
 5. **Reported on time:** each report goes in by its deadline, as [Compliance 3](../compliance/deadlines.md#3-deadlines) lists them.
 6. **No tipping off:** nobody tells a customer, or another company in the group, about a suspicious matter report ([STD-010.2](../standards/std-010-interfaces.md)).
 7. **Scammed customers first:** the bank tries to get the money back straight away, says what happened, and explains how to complain.
+8. **Sanctions:** no company pays or deals with anyone on the government’s sanctions list. Customers, suppliers and payments are checked against it, and a match is stopped and reported.
+9. **No fraud or bribes:** nobody makes and approves the same payment. Staff declare gifts and conflicts of interest, and a doubtful claim goes to a person.
 
-Answers to: the [AML/CTF Act and the Scams Prevention Framework](../compliance/rules.md#1-rules).
+Answers to: the [AML/CTF Act and the Scams Prevention Framework](../compliance/rules.md#1-rules), and [sanctions laws](../compliance/rules.md#1-rules).
 
-Risks: [RISK-07](../risk/risks.md#risk-07)
+Risks: [RISK-07](../risk/risks.md#risk-07) and [RISK-11](../risk/risks.md#risk-11)
 
 Standards: none of its own. [Scams](../designs/scams.md) has the design

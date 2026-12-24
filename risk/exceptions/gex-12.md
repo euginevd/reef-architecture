@@ -34,7 +34,7 @@ Code with a hole or a secret in it gets through, or private code goes where it s
 
 ## Who agreed
 
-Nobody yet. The chief risk officer approves it, and the business owner accepts what’s left.
+Nobody yet. The chief risk officer approves it, and the group board agrees to the plan, because the group’s limit on AI models is broken.
 
 ## What’s left
 

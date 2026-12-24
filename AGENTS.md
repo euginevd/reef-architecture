@@ -167,7 +167,7 @@ Each decision is one file, named by its number and a few plain words, such as `d
 - **Good until:** A new decision replaces it
 ```
 
-Then it says what was chosen, and why. The status is draft, accepted, replaced or ended. An accepted record is never edited: a new decision replaces it. An agent can write a draft, and can’t sign one, even when it merges the pull request. It writes “Accepted” only for a choice Eugine made, and says so on the “Signed by” line. One that’s been joined into another is marked “Replaced” and says where it went, and its number is never used again. [Decisions](decisions/README.md#the-five-lines) has the rest.
+Then it says what was chosen, and why. The status is draft, accepted, replaced or ended. An accepted record is never edited: a new decision replaces it. An agent can write a draft, and can’t sign one, even when it merges the pull request. It writes “Accepted” only for a choice Eugine made, and says so on the “Signed by” line. One that’s been joined into another is marked “Replaced” and says where it went, and its number is never used again. Closed records move to [decisions/closed.md](decisions/closed.md), word for word. [Decisions](decisions/README.md#the-five-lines) has the rest.
 
 ## Blueprints, designs and docs
 
@@ -206,7 +206,7 @@ python3 scripts/test_check.py   # the checks themselves, on good and broken samp
 | requirements | All 11 have at least one rule, each rule named there exists, and every need in Security 3.1 leads to one |
 | systems | Every line in the format is there, a cost, date or plan is written the right way, and systems/README.md matches the files. A blank is allowed, and gets listed |
 | costs | The totals in docs/costs.md match the pages in systems/ |
-| decisions | Each record starts with the five lines |
+| decisions | Each record starts with the five lines, closed ones too, and none uses a closed number |
 | policies | Each one has every line in the format, its ID starts its file name, and an approved one has an approval date |
 | coverage | Every standard is on the “Standards” line of exactly one policy |
 | registers | Every ID in risk/ and compliance/ is unique. A blank is allowed, and gets listed |

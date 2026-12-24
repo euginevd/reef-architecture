@@ -80,5 +80,5 @@ The group shares its technology and its rules. Each company keeps its own custom
 | Security | Sets the rules, and watches for attacks | Meets the rules inside its apps |
 | Data | Sets the classes and the rules | Owns its data, and shares only through an approved interface |
 | Risk | Sets the appetite and checks it | Accepts its own, and its board answers for it |
-| Regulators | Sends the agreement and offshoring notices | Sends the rest |
+| Regulators | Sends the agreement and offshoring notices, and anything for the ASX | Sends the rest |
 | AI | Approves the models and the policy | Decides how its agents use them, and what a person decides |

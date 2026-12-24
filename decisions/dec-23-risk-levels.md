@@ -16,4 +16,4 @@ The group is fictional, so there’s no real incident data to score from. A leve
 
 ## Also chosen
 
-A very low appetite for customer data reaching another company ([Risk 2](../risk/appetite.md#2-appetite)). Trust and a clean record are two of the group’s goals. This was [DEC-13](dec-13-sharing.md), joined in on 24 December 2026 with its choice unchanged.
+A very low appetite for customer data reaching another company ([Risk 2](../risk/appetite.md#2-appetite)). Trust and a clean record are two of the group’s goals. This was [DEC-13](closed.md#dec-13), joined in on 24 December 2026 with its choice unchanged.

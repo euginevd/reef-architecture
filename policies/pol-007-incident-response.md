@@ -24,7 +24,7 @@ We commit to:
 7. **Practised:** each company tests its plans every year.
 8. **Learnt from ([Incidents](../risk/incidents.md#review)):** every serious one ends with a review, and its fixes get owners and dates.
 
-Answers to: [CPS 230](../compliance/rules.md#1-rules), [CPS 234](../compliance/rules.md#1-rules), [the Privacy Act](../compliance/rules.md#1-rules) and the [Cyber Security Act](../compliance/rules.md#1-rules).
+Answers to: [CPS 230](../compliance/rules.md#1-rules), [CPS 234](../compliance/rules.md#1-rules), [the Privacy Act](../compliance/rules.md#1-rules) and the [SOCI Act and the Cyber Security Act](../compliance/rules.md#1-rules).
 
 Risks: [RISK-06](../risk/risks.md#risk-06) and [RISK-09](../risk/risks.md#risk-09)
 

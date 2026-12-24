@@ -34,8 +34,8 @@ The connections between systems that matter at group level. Inside one company, 
 | <a id="int-02"></a>INT-02 | aml-agents | Core banking, Customer records and Financial crime systems | Alerts, customers and transactions, read only. Drafts go back to the case | Private link, through the tool gateway | Stand-ins only |
 | <a id="int-03"></a>INT-03 | travel-claims | Policy system | Policies and cover, read only | Private link, through the tool gateway | Stand-ins only |
 | <a id="int-04"></a>INT-04 | travel-claims | The customer’s PayID | Payouts | Code only, never an agent | Simulated |
-| <a id="int-05"></a>INT-05 | Reef Bank | The Australian Transaction Reports and Analysis Centre (AUSTRAC) | Suspicious matter reports | A person lodges each one | Outside the repos |
-| <a id="int-06"></a>INT-06 | Every account on the platform | Microsoft Sentinel | Security logs | Built in from the first minute | Code only |
+| <a id="int-05"></a>INT-05 | Reef Bank | The Australian Transaction Reports and Analysis Centre (AUSTRAC) | Suspicious matter reports, and reports of large cash and overseas transfers | A person lodges each suspicious matter | Outside the repos |
+| <a id="int-06"></a>INT-06 | Every account on the platform, the data centres and each bought service | Microsoft Sentinel | Security logs | Built in on the platform. The rest are sent by each system | Code only on the platform. Not checked for the rest |
 | <a id="int-07"></a>INT-07 | arch-desk | This repo | Principles, standards, patterns and systems, read only | From a copy of the repo | Out of date. It loaded the rules on 23 December 2026, before the 24 December rewrite |
 | <a id="int-08"></a>INT-08 | health-assist | Member system and Health claims system | Cover and claims |  | Designed |
 | <a id="int-09"></a>INT-09 | Reef Bank, both ways | Other banks | Name checks and reversals ([Scams](../designs/scams.md)) |  | Designed |

@@ -131,7 +131,7 @@ class Repo:
         self.pages = [p for p in self.files if p.suffix == ".md"]
         self.rules = [p for p in self.files if self.name(p).split("/")[0] in RULE_FOLDERS]
         self.systems = [p for p in self.files if self.name(p).startswith("systems/") and p.name != "README.md"]
-        self.decisions = [p for p in self.files if self.name(p).startswith("decisions/") and p.name != "README.md"]
+        self.decisions = [p for p in self.files if self.name(p).startswith("decisions/") and p.name not in ("README.md", "closed.md")]
         self.policies = [p for p in self.files if self.name(p).startswith("policies/") and p.name != "README.md"]
         self.templates = [p for p in self.files if self.name(p).startswith("templates/") and p.name not in ("README.md", MOVED_FORM)]
         self.registers = [p for p in self.pages if self.name(p).split("/")[0] in ("risk", "compliance")]
@@ -353,8 +353,17 @@ class Repo:
         """Each record starts with the five lines."""
         if not self.decisions:
             self.problem("decisions", "decisions/", "has no records")
-        for path in self.decisions:
-            lines = [l for l in path.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("# ")]
+        records = [(p, p.read_text(encoding="utf-8")) for p in self.decisions]
+        closed = self.root / "decisions" / "closed.md"
+        if closed.exists():
+            parts = re.split(r"(?m)^## (?=DEC-)", closed.read_text(encoding="utf-8"))[1:]
+            records += [(closed, "# " + part) for part in parts]
+            open_ids = {p.name[:6] for p in self.decisions}
+            for part in parts:
+                if part[:6].lower() in open_ids:
+                    self.problem("decisions", closed, f"{part[:6]} is closed, so no other record can use it")
+        for path, text in records:
+            lines = [l for l in text.splitlines() if l.strip() and not l.startswith("# ")]
             found = [re.match(r"- \*\*(.+?):\*\* *(.*)", line) for line in lines[:5]]
             if [m[1] if m else None for m in found] != RECORD_LINES:
                 self.problem("decisions", path, f"must start with {', '.join(RECORD_LINES)}")

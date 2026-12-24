@@ -22,4 +22,4 @@ What the group has to have before it’s used:
 | Supplier | A [risk assessment](../templates/supplier.md), 24-hour notice of an incident, and the right to audit |
 | Way out | How the data comes back, in what format, and a date when that was tried |
 
-[PRI-006](../principles/pri-006-as-code.md) still applies: settings are kept as code where the product allows it. Where it doesn’t, they’re written down and compared every quarter.
+[PRI-006](../principles/pri-006-as-code.md) still applies: settings are kept as code where the product allows it. Where it doesn’t, they’re written down and compared every month ([STD-054.3](../standards/std-054-secure-settings.md)).

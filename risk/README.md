@@ -10,7 +10,7 @@ The loop follows [ISO 31000](https://www.iso.org/standard/65694.html), and APRA�
 | --- | --- |
 | [Strategy](strategy.md) | How the loop works, the levels, and who accepts each one |
 | [Appetite](appetite.md) | How much risk the group will take |
-| [Risks](risks.md) | The register, ten risks |
+| [Risks](risks.md) | The register, eleven risks |
 | [Exceptions](exceptions.md) | Rules that aren’t met today, with a draft for each |
 | [Critical operations](critical-operations.md) | What can’t stop for long, and what it relies on |
 | [Service providers](service-providers.md) | The suppliers those operations rely on |

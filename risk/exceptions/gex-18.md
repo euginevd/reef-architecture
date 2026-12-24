@@ -34,7 +34,7 @@ One bad email on an admin’s laptop gives an attacker the keys to everything. *
 
 ## Who agreed
 
-Nobody yet. The CISO approves it, and the chief information officer accepts what’s left.
+Nobody yet. The CISO approves it, and the group chief executive accepts what’s left.
 
 ## What’s left
 
