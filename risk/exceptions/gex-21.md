@@ -5,7 +5,7 @@
 - **Status:** Draft
 - **Signed by:** Nobody yet
 - **Good until:** 30 September 2027, if it’s signed
-- **Project:** Laptops, firewalls and other network devices
+- **Project:** Laptops, firewalls, other network devices and the older cloud accounts
 - **Company:** Every company
 
 *A draft allows nothing. It’s on the [risk and exception form](../../templates/exception-request.md).*
@@ -16,7 +16,7 @@
 
 ## Why
 
-Qualys covers servers only, and Wiz covers the clouds.
+Qualys covers servers only. Wiz is meant for the clouds, and isn’t switched on yet.
 
 ## Risk
 
@@ -29,7 +29,7 @@ An attacker uses a known hole in a laptop or a firewall before anyone in the gro
 
 ## End date
 
-30 September 2027. The head of cloud picks a tool by 30 April, scans the firewalls first and has the rest covered by the end date.
+30 September 2027. The head of cloud picks a tool by 30 April, switches on each cloud’s own checks by 31 March, scans the firewalls first and has the rest covered by the end date.
 
 ## Who agreed
 

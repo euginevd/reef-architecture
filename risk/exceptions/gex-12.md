@@ -30,7 +30,7 @@ Code with a hole or a secret in it gets through, or private code goes where it s
 
 ## End date
 
-30 June 2027. The model risk committee rates the models at its first meeting, by 28 February, then both agents ([AIS-05](../ai-systems.md#ais-05)).
+30 June 2027. The owner finds out what they can reach by 31 January, and takes away what they don’t need. The model risk committee rates the models at its first meeting, by 28 February, then both agents ([AIS-05](../ai-systems.md#ais-05)).
 
 ## Who agreed
 

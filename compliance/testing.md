@@ -2,7 +2,7 @@
 
 ## 5. Testing
 
-How the group knows its controls work, and how often each one is tested over a year. No full year has been run yet, and no test has a result. The dates come from [the 2027 plan](plan.md), and a blank one isn’t set yet. [STD-005](../standards/std-005-test-data.md), [STD-006](../standards/std-006-data-loss.md), [STD-007](../standards/std-007-data-retention.md) and [STD-053](../standards/std-053-accessible.md) have no test here yet, and the plan has a date for picking one.
+How the group knows its controls work, and how often each one is tested over a year. No full year has been run yet, and no test has a result. The dates come from [the 2027 plan](plan.md), and a blank one isn’t set yet. These have no test yet, and the plan has a date for picking one: [STD-002](../standards/std-002-ai-class.md), [STD-005](../standards/std-005-test-data.md), [STD-006](../standards/std-006-data-loss.md), [STD-007](../standards/std-007-data-retention.md), [STD-033](../standards/std-033-agent-traceability.md), [STD-046](../standards/std-046-application-register.md), [STD-051](../standards/std-051-apis.md), [STD-052](../standards/std-052-switch-off.md) and [STD-053](../standards/std-053-accessible.md).
 
 | What | Rule | How it’s tested | How often | Who tests | Next due | Last result |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,8 @@ How the group knows its controls work, and how often each one is tested over a y
 | Live settings | [STD-001](../standards/std-001-residency.md), [STD-003](../standards/std-003-encrypted-everywhere.md), [STD-019](../standards/std-019-private.md), [STD-054](../standards/std-054-secure-settings.md) | Each cloud’s own security service, and a check for changes made outside the pipeline | Weekly | Platform team |  |  |
 | Settings outside the clouds | [STD-054.3](../standards/std-054-secure-settings.md) | Servers, laptops, network devices and bought services compared with the approved settings | Monthly | Each one’s owner, with security operations checking a sample | 31 May 2027 |  |
 | Exceptions, sign-offs and reviews | [Risk 5](../risk/exceptions.md) | The health check lists any that are late ([Assurance 6](../docs/assurance.md#6-health-check)) | Monthly | Enterprise architect | 31 January 2027 |  |
+| Security holes | [STD-049](../standards/std-049-vulnerability-management.md) | The last scan, against the fix times | Monthly | Security operations |  |  |
+| A person decides | [STD-028](../standards/std-028-human-oversight.md) | A sample of decisions, to see that a person made each one | Every quarter | Model risk |  |  |
 | People’s access | [STD-013](../standards/std-013-sign-on.md), [STD-014](../standards/std-014-read-only.md) | Managers review it | Every quarter | Managers |  |  |
 | Recovery | [PRI-008](../principles/pri-008-failure.md) | Dated tests | Twice a year for Critical, yearly for the rest | Each app’s team | 30 June 2027 |  |
 | Recovery after ransomware | [STD-041](../standards/std-041-immutable-backups.md) | One critical system restored somewhere clean, from a locked copy | Yearly | Platform team, with the system’s owner | 30 September 2027 |  |
@@ -28,7 +30,9 @@ How the group knows its controls work, and how often each one is tested over a y
 | Security controls, design and operation | [STD-009](../standards/std-009-company-isolation.md), [STD-015](../standards/std-015-credentials.md), [STD-018](../standards/std-018-trusted-access.md) | An independent specialist tests a sample | Yearly | Someone who didn’t build them. Internal audit reviews the result, suppliers’ controls included | 30 September 2027 |  |
 | Anything customers can reach | [STD-013.2](../standards/std-013-sign-on.md), [STD-019](../standards/std-019-private.md) | A penetration test, where a specialist tries to break in | Before a new one goes live, then yearly | An outside tester | 30 April 2027 |  |
 | Staff, on spotting an attack | [POL-005.7](../policies/pol-005-acceptable-use.md) | Security training, with practice phishing emails | On joining, then yearly. Practice emails run in between | CISO’s team, with the head of people |  |  |
-| This plan, the policies and the risk approach | [POL-010](../policies/pol-010-risk-management.md) | Reviewed | Yearly | Internal audit |  |  |
+| This plan, the policies, the standards and the risk approach | [POL-010](../policies/pol-010-risk-management.md) | Reviewed | Yearly | Internal audit | 19 December 2027 |  |
+
+**Attack exercises:** the Council of Financial Regulators invites some financial institutions to [CORIE](https://cfr.gov.au/publications/policy-statements-and-other-reports/2022/revised-corie-framework-rollout/cyber-operational-resilience-intelligence-led-exercises-corie-framework.html), where testers copy real attackers. Nobody has said whether Reef Bank expects one.
 
 A test that fails goes to the control’s owner. If it can’t be fixed in time, the board hears about it, and APRA may need to ([Compliance 3](deadlines.md#3-deadlines)).
 

@@ -482,6 +482,30 @@ class Repo:
         if not found:
             self.problem("obligations", "compliance/obligations.md", "has no obligations")
 
+    def testing(self):
+        """Each standard is on the testing page, with its test or as one that has none."""
+        page = self.root / "compliance/testing.md"
+        if not page.exists():
+            return
+        named = set(re.findall(r"\bSTD-\d{3}\b", page.read_text(encoding="utf-8")))
+        for path, top in self.rule_tops():
+            if top.get("type") == "standard" and top.get("id") not in named:
+                self.problem("testing", page, f"doesn't mention {top.get('id')}")
+
+    def designs(self):
+        """Each design names an obligation, and the blueprint it uses names it back."""
+        for page in self.pages:
+            if not self.name(page).startswith("designs/") or page.name == "README.md":
+                continue
+            text = page.read_text(encoding="utf-8")
+            if not re.search(r"\bOBL-\d{2}\b", text):
+                self.problem("designs", page, "names no obligation")
+            for name in sorted(set(re.findall(r"\.\./blueprints/([a-z-]+\.md)", text))):
+                blueprint = self.root / "blueprints" / name
+                used = re.search(r"^- \*\*Used by:\*\*(.*)$", blueprint.read_text(encoding="utf-8"), re.M) if blueprint.exists() else None
+                if used and f"designs/{page.name}" not in used[1]:
+                    self.problem("designs", page, f"uses {name}, which doesn't list it")
+
     def templates_check(self):
         """Each form names a policy, standard or page that asks for it, and that exists."""
         if not self.templates:
@@ -605,6 +629,8 @@ CHECKS = {
     "registers": Repo.registers_check,
     "exceptions": Repo.exceptions,
     "obligations": Repo.obligations,
+    "testing": Repo.testing,
+    "designs": Repo.designs,
     "templates": Repo.templates_check,
     "headings": Repo.headings,
     "links": Repo.links,

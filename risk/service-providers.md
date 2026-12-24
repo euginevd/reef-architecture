@@ -33,11 +33,11 @@ The group’s material service providers, from its baseline ([Technology 4](../d
 
 One vendor could turn out to supply more than one system. No provider has been assessed and no exit plan has been tested, so the last two columns are blank ([GEX-06](exceptions.md#gex-06)).
 
-**The group’s own teams count too.** CPS 230 treats a related company as a service provider, so [SUP-23](#sup-23) and [SUP-24](#sup-24) each need a written agreement with the bank and the health fund. Neither has one recorded.
+**The group’s own teams count too.** CPS 230 treats a related company as a service provider, so [SUP-23](#sup-23) and [SUP-24](#sup-24) each need a written agreement with the bank and the health fund. Neither has one recorded. The group risk committee signs SUP-24’s assessment, because the chief risk officer owns it, and the audit committee signs the audit part.
 
 **How much rides on one supplier:** Microsoft holds sign-in, email, code and security monitoring. Palo Alto Networks holds the firewalls, attack detection, admin passwords and certificates, since it [bought CyberArk](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era) in February 2026. Amazon Web Services will run most of the cloud. The group risk committee looks at all three ([POL-006.6](../policies/pol-006-service-providers.md)).
 
-**The order to assess them:** Amazon Web Services, Microsoft, CyberArk, then the vendors of core banking and payments, and the card processor. The rest follow.
+**The order to assess them:** Amazon Web Services, Microsoft, CyberArk (under [SUP-07](#sup-07), its owner), then the vendors of core banking and payments, and the card processor. The rest follow.
 
 **Looked at, and left off:**
 

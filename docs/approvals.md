@@ -46,5 +46,5 @@ The sponsor is the business owner who wants it and answers for the result. An id
 
 Read on 24 December 2026.
 
-- **What’s material:** [CPS 230](https://www.apra.gov.au/standards/cps-230) counts a supplier that a critical operation relies on. It also names core technology services, unless the company can justify leaving one out. It doesn’t name Wiz or tools like it, and Wiz isn’t in [Risk 7](../risk/service-providers.md#7-service-providers), so the business impact analysis is where the group would settle that.
+- **What’s material:** [CPS 230](https://www.apra.gov.au/standards/cps-230) counts a supplier that a critical operation relies on. It also names core technology services, unless the company can justify leaving one out. [Risk 7](../risk/service-providers.md#7-service-providers) says why Wiz isn’t one.
 - **The first limit:** the Reserve Bank of Australia’s [own staff rules](https://www.rba.gov.au/information/foi/disclosure-log/pdf/242530.pdf) treat a buy of up to A$100,000 as self-service. Above that, everyone who picks the supplier has to declare their interests.

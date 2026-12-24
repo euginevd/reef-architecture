@@ -8,7 +8,7 @@ One page for the group risk committee every quarter, then the group board. Each 
 | --- | --- | --- | --- | --- | --- |
 | Risks above the appetite | Chief risk officer | None without a fix under way | [Risk register](risks.md) | 7: customer data, service outages, third parties, model risk, a missed obligation, financial crime and cyber attack | No report |
 | Limits in [the appetite](appetite.md) that are broken | Chief risk officer | None | The last column of the appetite | 4 of 11, with 6 not known | No report |
-| Must rules broken with no exception in date | Enterprise architect | None | [Exceptions](exceptions.md) | 21 places found, and none signed | No report |
+| Must rules broken with no exception in date | Enterprise architect | None | [Exceptions](exceptions.md) | 21 listed there, and none signed | No report |
 | Exceptions past their end date | Enterprise architect | None | [Exceptions](exceptions.md) | None signed, so none has ended | No report |
 | Security holes fixed on time | CISO | 95% | Qualys and Wiz, against the [fix times](../docs/standards.md#fix-times) | Not measured | No report |
 | Serious incidents, and how fast critical alerts are picked up | CISO | Every critical alert within 15 minutes | ServiceNow and Microsoft Sentinel | Not measured | No report |
@@ -34,5 +34,6 @@ One page for the group risk committee every quarter, then the group board. Each 
 2. The money for [the 2027 plan](../compliance/plan.md#money). None of it is costed yet.
 3. Whether to tell a regulator about any duty that’s already late ([the 2027 plan](../compliance/plan.md)).
 4. The risk strategy, the appetite and the thirteen policies.
+5. The [exceptions](exceptions.md) only a board can agree to. The group board has [GEX-06](exceptions.md#gex-06), [GEX-12](exceptions.md#gex-12) and [GEX-18](exceptions.md#gex-18). The company boards have [GEX-07](exceptions.md#gex-07), [GEX-15](exceptions.md#gex-15), [GEX-17](exceptions.md#gex-17), [GEX-19](exceptions.md#gex-19) and [GEX-20](exceptions.md#gex-20).
 
 *CISO is the chief information security officer.*

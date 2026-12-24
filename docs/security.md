@@ -69,6 +69,8 @@ What must not happen, and the main control for each. Each solution adds the thre
 | A flood of traffic that takes a website down | Cloudflare in front of every public app, and limits on each caller ([PAT-005](../patterns/pat-005-api-gateway.md)) | Available |
 | A provider failing | Recovery tiers, a second Australian region, exit plans | Available |
 
+**Who’s likely to try:** gangs after a ransom, scammers after customers’ money, spies working for other countries, and someone already inside.
+
 **What these can’t stop:** a trusted identity can misuse its access, and an agent can do the wrong thing with an approved model. Region rules cover where data is created, not where an app sends it later.
 
 ## 5. Domains

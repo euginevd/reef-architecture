@@ -5,7 +5,7 @@
 - **Status:** Draft
 - **Signed by:** Nobody yet
 - **Good until:** 23 December 2027, if it’s signed
-- **Project:** Microsoft 365, the contact centre, and Health Assist’s member system, claims system and app
+- **Project:** Microsoft 365, Sentinel, the contact centre, the people system, and Health Assist’s member system, claims system and app
 - **Company:** Every company
 
 *A draft allows nothing. It’s on the [risk and exception form](../../templates/exception-request.md).*
@@ -33,7 +33,7 @@ The supplier, or someone who gets into it, could read customer data without the 
 
 ## Who agreed
 
-Nobody yet. The CISO approves it, and each company’s board agrees to the plan, because it’s Too high.
+Nobody yet. The group risk committee approves it, because the owner is the CISO’s manager. Then each company’s board agrees to the plan, because it’s Too high.
 
 ## What’s left
 

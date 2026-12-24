@@ -47,6 +47,7 @@ The chief information security officer (CISO) owns the rule. The head of cloud l
 
 - [STD-018.2](../standards/std-018-trusted-access.md), for the devices
 - [POL-005](../policies/pol-005-acceptable-use.md), for how people use them
+- [OBL-06](../compliance/obligations.md#obl-06), for controls that match the threat
 
 ## Expected test results
 

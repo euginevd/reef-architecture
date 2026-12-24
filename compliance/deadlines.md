@@ -32,13 +32,16 @@ Who gets told, and by when. The clock starts when the company becomes aware of i
 
 The affected company’s risk team sends each one, except the agreement and offshoring notices, which come from group risk. The bank’s AML/CTF compliance officer sends everything that goes to AUSTRAC. The head of payments sends the ones for scams and card numbers. The group chief executive approves anything for the ASX. A fault in the shared platform can mean a notice from more than one company.
 
-### Every year
+### Regular reports
 
 | What | Who it goes to | By when | Who sends it |
 | --- | --- | --- | --- |
 | The board’s risk management declaration, for the bank and the health fund. A lawyer confirms whether the parent needs one | APRA | 3 months after balance date, or 4 for some ([CPS 220](https://www.apra.gov.au/standards/cps-220)) | Chief risk officer |
 | The risk appetite, risk strategy and business plan, each time a board approves or changes one in a way that matters | APRA | 10 business days (CPS 220) | Chief risk officer |
 | The register of material service providers | APRA | Yearly (CPS 230). The first was due on 1 October 2025. The next date isn’t confirmed, and nobody has recorded that the first was sent | Chief risk officer |
+| Open banking reports | ACCC | Twice a year. The next looks due on 30 January 2027, which nobody has confirmed | Reef Bank’s head of customer operations |
+| A senior officer’s yearly sign-off of the scam policies | Kept by the bank ([Scams](../designs/scams.md)) | Not set yet | Reef Bank’s chief executive |
+| Hospital treatment data | The health department | Monthly, within 20 weeks of the month’s end ([Hospitals and Medicare](../designs/hospitals.md)) | Health Assist’s head of health claims |
 | The compliance report, Reef Bank only | AUSTRAC | 30 September. A lawyer confirms it, because AUSTRAC’s page couldn’t be read | AML/CTF compliance officer |
 
 ## 7. Coming up

@@ -5,7 +5,7 @@ company: Every company
 owner: Head of people
 lifecycle: in use
 runs-on: Bought as a service, in Australia
-data-class: Confidential
+data-class: Restricted
 recovery-tier: Important
 yearly-cost: 3000000
 end-of-life: 2029-12-31
