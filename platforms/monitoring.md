@@ -20,32 +20,16 @@ How the group sees trouble, and who acts on it. **Owner:** CISO for security, an
 
 - **Weekdays:** a team of eight in the group watches Sentinel and owns every incident.
 - **Nights and weekends:** a managed provider watches, and rings the group’s person on call. None is named or picked. It would go through the [third-party lifecycle](../docs/suppliers.md), then on the register ([Risk 7](../risk/service-providers.md#7-service-providers)).
-- **In Australia only:** the provider’s people work here, because the security logs are Confidential and nobody overseas can read those ([decision 0081](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0081-overseas-access.md)). Customer data is masked before they see it ([STD-010.3](../standards/std-010-interfaces.md)).
-
-**How fast an alert is picked up**:
-
-| Critical | High | Medium | Low |
-| --- | --- | --- | --- |
-| 15 minutes | 1 hour | The same day | 2 working days |
+- **In Australia only:** the provider’s people work here, because the masked logs are Confidential and nobody overseas can read those ([decision 0081](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0081-overseas-access.md)). Customer data is masked before they see it ([STD-010.3](../standards/std-010-interfaces.md)).
 
 | From alert to incident | Who |
 | --- | --- |
 | 1. An alert lands in Sentinel | Nobody has to do anything |
 | 2. Someone checks it. A false alarm is closed with a reason | Whoever is on shift |
-| 3. A real one becomes an incident in ServiceNow, with a severity | Whoever is on shift |
+| 3. A real one becomes an incident in ServiceNow, with a [level](../risk/incidents.md#levels) | Whoever is on shift |
 | 4. Contain it first, and copy the evidence | Security operations leads, with the platform team |
-| 5. Decide whether a regulator has to know, and tell them in time ([Compliance 3](../compliance/deadlines.md#3-deadlines)) | CISO and the company’s risk team |
-| 6. Review it within five working days ([STD-040](../standards/std-040-incident-response.md)) | Security operations |
 
-**The review after a serious incident** answers seven questions ([POL-007.8](../policies/pol-007-incident-response.md)). The incident’s lead writes it. The CISO signs it, or the chief risk officer for an outage.
-
-1. **What happened?** A timeline, from the first sign to the all-clear.
-2. **Who did it hurt?** Customers, staff and money.
-3. **Who was told?** Each notice in [Compliance 3](../compliance/deadlines.md#3-deadlines), with when it was due and when it went.
-4. **Why did it happen?** The causes, and not who to blame.
-5. **What worked,** and what got in the way?
-6. **What gets fixed?** Each fix has an owner and a date.
-7. **Which rules change?** Any policy, standard, risk or plan this shows is wrong.
+What happens after that is in [Incidents](../risk/incidents.md): the levels, who leads, who decides what a regulator hears, and the review.
 
 - **A project gets:** alerts, health dashboards and scanning from its first day.
 - **Rules:** [STD-010.3](../standards/std-010-interfaces.md), [STD-038](../standards/std-038-immutable-logging.md), [STD-040](../standards/std-040-incident-response.md) and [STD-049](../standards/std-049-vulnerability-management.md).

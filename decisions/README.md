@@ -4,7 +4,7 @@ The group’s own choices, and why. Each platform and solution keeps its own in 
 
 ## Records
 
-Twenty decisions in force, in the same six groups as the standards. [DEC-01](dec-01-bank-answers.md) is an example, and stays a draft.
+Nineteen decisions in force, and one example, in the same six groups as the standards. [DEC-01](dec-01-bank-answers.md) is the example, and stays a draft.
 
 | Group | Number | Decision | Status |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Twenty decisions in force, in the same six groups as the standards. [DEC-01](dec
 |  | [DEC-18](dec-18-rules-here.md) | Rules here, builds elsewhere | Accepted |
 |  | [DEC-19](dec-19-pipeline-only.md) | Only the pipeline makes changes | Accepted |
 |  | [DEC-25](dec-25-master-copy.md) | One master copy | Accepted |
-|  | [DEC-32](dec-32-aws-main.md) | AWS is the main cloud | Accepted |
+|  | [DEC-33](dec-33-aws-reasons.md) | AWS is the main cloud | Accepted |
 
 An accepted record’s choice is never edited. A new decision replaces it. On 24 December 2026 some records that belonged together were joined, and each one kept its words and its number.
 
@@ -62,8 +62,8 @@ What each area uses is in [Technology 1](../docs/technology.md#1-tools). Each ha
 | CyberArk for privileged access and secrets, replacing BeyondTrust and HashiCorp Vault | One vendor and one trail | [0061](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0061-pam.md), [0062](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0062-secrets.md) |
 | Cloudflare in front of all three clouds | One rule set for every public app | [0063](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0063-waf-ddos.md) |
 | Amazon API Gateway for every API | It’s built into the main cloud | [DEC-26](dec-26-api-gateway.md) |
-| Amazon EventBridge for events | It’s built into the main cloud, with nothing to run | [DEC-32](dec-32-aws-main.md) |
-| Amazon Cognito for customer sign-in | It’s built into the main cloud, and travel-claims already uses it. Staff stay on Microsoft Entra ID | [DEC-32](dec-32-aws-main.md) |
+| Amazon EventBridge for events | It’s built into the main cloud, with nothing to run | [DEC-33](dec-33-aws-reasons.md) |
+| Amazon Cognito for customer sign-in | It’s built into the main cloud, and travel-claims already uses it. Staff stay on Microsoft Entra ID | [DEC-33](dec-33-aws-reasons.md) |
 | Microsoft Purview for data loss prevention | Built into what staff already use | [0064](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0064-dlp.md) |
 | ServiceNow for requests, changes, assets and risk | One record links an app to its owner and risks | [0065](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0065-itsm.md) |
 
@@ -76,7 +76,7 @@ Decisions, reviews, exceptions and sign-offs all start with the same five lines,
 | Number | One that’s never used again, even after the record is replaced |
 | Owner | The person or team that keeps it true |
 | Status | Draft, accepted, replaced or ended |
-| Signed by | Who signed, and when. The review board’s chair signs decisions, reviews and exceptions to a principle. Platform and security sign exceptions to a security rule. The risk owner signs a sign-off ([Risk 3](../risk/strategy.md#3-levels)) |
+| Signed by | Who signed, and when. The review board’s chair signs decisions, reviews and exceptions to a principle. The rule’s owner signs any other exception ([Risk 5](../risk/exceptions.md#5-exceptions)). The risk owner signs a sign-off ([Risk 3](../risk/strategy.md#3-levels)) |
 | Good until | A date within 12 months for an exception or a sign-off. A review lasts until the design changes, and a decision until a new one replaces it |
 
 A record is a draft until the right person signs it, and a draft approves nothing. In a repo, a person merging the pull request is the signature, and Git keeps every version. An AI agent can write a draft, and can’t sign one.

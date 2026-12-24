@@ -2,9 +2,9 @@
 
 - **Number:** DEC-32
 - **Owner:** Enterprise architect
-- **Status:** Accepted
+- **Status:** Replaced
 - **Signed by:** Eugine, by asking for it on 24 December 2026. A coding agent merged the pull request that adds this record
-- **Good until:** A new decision replaces it
+- **Good until:** Replaced by [DEC-33](dec-33-aws-reasons.md) on 24 December 2026, which corrects its reasons
 
 ## We chose
 

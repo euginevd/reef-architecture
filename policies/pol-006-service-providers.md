@@ -17,7 +17,7 @@ We commit to:
 
 1. **Listed:** every material service provider is on the register, and the register goes to APRA each year ([Risk 7](../risk/service-providers.md#7-service-providers)).
 2. **Checked first:** a supplier is assessed before it’s signed, and again when the service changes.
-3. **In writing:** the contract covers where data is kept, when the group is told about an incident, audit and regulator access, subcontractors and how to leave.
+3. **In writing:** the contract covers where data is kept, that the group is told about an incident within 24 hours, audit and regulator access, subcontractors and how to leave.
 4. **Watched:** someone in the group owns the relationship, and reports how it’s going and what’s worrying.
 5. **Behind the supplier:** the group knows which other companies its material providers rely on.
 6. **Spread out:** the group risk committee looks at how much depends on one provider.

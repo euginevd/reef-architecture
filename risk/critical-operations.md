@@ -17,6 +17,7 @@ The work each company can’t stop for long, and what it relies on. CPS 230 name
 - **How the tiers were checked:** a system’s recovery tier is never lower than the operation it holds up. That’s why the financial crime systems are Critical: a payment waits on their checks.
 - **Payments don’t wait on Customer records.** They keep their own copy of what they need ([Data 7](../docs/data.md#7-data-by-system)).
 - **Staff sign-in is Critical, and email isn’t.** Both come from Microsoft. Microsoft 365’s documents and email stay Important.
+- **ServiceNow and GitHub are Important too.** The shared platform can run without them for four hours: an urgent fix uses the emergency accounts, is written on paper, and goes into both once they’re back.
 - **The shared platform matches the bank,** because payments and deposits can’t come back before it does.
 - **UnderCover isn’t regulated by APRA,** so [OPS-06](#ops-06) is the group’s own choice.
 - **Custody:** CPS 230 also names it for a bank. It’s left out until someone says Reef Bank offers it.

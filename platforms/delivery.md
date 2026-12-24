@@ -1,6 +1,6 @@
 # Delivery
 
-How code gets from a person to production. *Proposed*, because the code tools don’t fit the areas in [Technology 1](../docs/technology.md#1-tools). **Owner:** head of cloud. **Run by:** the platform team.
+How code gets from a person to production. **Owner:** head of cloud. **Run by:** the platform team.
 
 *landing-zones is code only, so nothing here is connected to a live cloud yet.*
 

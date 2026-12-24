@@ -46,7 +46,7 @@ Answer:
 
 ## Contract
 
-*Incident notice, audit and regulator access, subcontractors, data return and no training.*
+*Incident notice within 24 hours, audit and regulator access, subcontractors, data return and no training.*
 
 Answer:
 

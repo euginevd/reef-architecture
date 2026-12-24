@@ -1,6 +1,6 @@
 # Replacing core banking
 
-How Reef Bank moves off its core banking system before support ends on 30 June 2031, one product at a time ([DEC-27](../decisions/dec-27-core-banking.md)). Nobody has agreed to the design yet, apart from what a law or a scheme asks for. Nothing here has been built, tested or approved by anyone.
+How Reef Bank moves off its core banking system before support ends on 30 June 2031, one product at a time ([DEC-27](../decisions/dec-27-core-banking.md)).
 
 ![Each product moves by itself, and can go back](../docs/images/core-banking.svg)
 
@@ -21,6 +21,7 @@ How Reef Bank moves off its core banking system before support ends on 30 June 2
 - **One master at a time:** every account is owned by one system, and a table says which. Money never moves in both.
 - **Going back:** a group can return to the old system until its product closes there. Going back is rehearsed.
 - **Every night:** the two systems are compared account by account. A difference of one cent stops the next move.
+- **One view of each customer:** the new system can show APRA everything a depositor holds, across both systems, on any day of the move ([OBL-24](../compliance/obligations.md#obl-24)).
 - **What stays the same:** account numbers, cards and the app, so customers have nothing to do.
 - **Stop points:** after any product, the bank can pause safely with both systems running.
 

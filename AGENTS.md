@@ -31,8 +31,8 @@ Together they’re the architecture library. Each fact sits in one of them, and 
 | --- | --- | --- |
 | [README.md](README.md) | What this is, and how to use it | No |
 | [policies/](policies/README.md) | What the group commits to, one file per policy | No |
-| [risk/](risk/README.md) | How risk is handled, the registers, the board report and draft exceptions | No |
-| [compliance/](compliance/README.md) | The laws, what covers each one, and proof | No |
+| [risk/](risk/README.md) | How risk is handled, the registers, incidents, the board report and draft exceptions | No |
+| [compliance/](compliance/README.md) | The laws, what covers each one, proof, and the checks live systems still need | No |
 | [templates/](templates/README.md) | Blank forms for projects to fill in | No |
 | [principles/](principles) | One file per principle | Yes, as rules |
 | [standards/](standards) | One file each, security included. [docs/standards.md](docs/standards.md) lists them by group | Yes, as rules |

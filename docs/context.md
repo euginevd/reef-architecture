@@ -1,7 +1,5 @@
 # Context
 
-*As at 22 December 2026.*
-
 Reef Financial Group owns a bank, a travel insurance business and a health fund, and this repo holds what’s true for all three. The group, its people, its figures and the systems it runs are all fictional. The project statuses and evidence levels are real, and say what the repos hold today.
 
 The repo is the group’s **enterprise architecture and GRC repository**. GRC is governance, risk and compliance. It’s the master copy that sits above every other repo, and they link back to it.
@@ -18,7 +16,12 @@ Each layer sets the rules for the one below. The full detail is written once, an
 
 ## 1. Group
 
-![One listed group, three companies, one shared platform](images/big-picture.svg)
+| Company | What it is | Size |
+| --- | --- | --- |
+| Reef Financial Group | The listed holding company | Owns the other three |
+| Reef Bank | A bank licensed by APRA | About 2 million customers, and A$100 billion in assets |
+| UnderCover | Sells travel insurance that an outside insurer underwrites | About 40,000 claims a year |
+| Health Assist | A private health fund, with hospital and extras cover | About 300,000 members |
 
 - **Why a holding company:** trouble in one company is easier to keep away from the others, and customer deposits stay ring-fenced in the bank. The Australian Prudential Regulation Authority (APRA) calls the parent a non-operating holding company (NOHC), and authorises it.
 - **Names:** these docs use the brand names. Each company tells its customers who they’re dealing with.
@@ -37,7 +40,7 @@ Goals:
 - **Trust:** money and personal details are safe, and customers are treated fairly.
 - **Clean record with regulators:** every obligation met on time, with proof.
 
-**Top risks:** customer data, service outages, third parties, contagion between companies, model risk with artificial intelligence (AI) included, cyber attack and ageing systems. The risk register has each one, with its owner, level and controls ([Risk 4](../risk/risks.md#4-risks)).
+**Top risks:** customer data, service outages, third parties, contagion between companies, model risk with artificial intelligence (AI) included, financial crime, cyber attack and ageing systems. The risk register has each one, with its owner, level and controls ([Risk 4](../risk/risks.md#4-risks)).
 
 **Risk appetite:** very low for customer data reaching another company. [Risk 2](../risk/appetite.md#2-appetite) has the full statement, and [Risk 3](../risk/strategy.md#3-levels) says who accepts each level of risk.
 

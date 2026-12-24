@@ -11,6 +11,8 @@ A blueprint is a whole design to copy, made of patterns, so a team starts from s
 | [API service](api-service.md) | A service other systems call |
 | [AI assistant](ai-assistant.md) | Answers from the group’s own documents |
 | [Critical service](critical-service.md) | A service that has to survive losing a region |
+| [Bought service](bought-service.md) | Software a supplier runs for the group |
+| [Data-centre system](data-centre-system.md) | A system in the group’s own data centres, until it moves |
 
 - **How to use one:** pick the closest, start from its patterns and standards, and write down what you change.
 - **If none fits:** take the design to the review board. If a second team needs it too, it becomes a new blueprint.

@@ -1,7 +1,7 @@
 ---
 id: STD-042
 name: Supplier checks and exit plans
-owner: Chief information security officer
+owner: Chief risk officer
 type: standard
 strength: must
 ---

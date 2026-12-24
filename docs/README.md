@@ -18,7 +18,7 @@ The architecture, and how the group runs it.
 - **[Application](application.md):** The main systems, and how they connect.
 - **[Technology](technology.md):** Tools, AI models, recovery tiers and cryptography.
 - **[Security](security.md):** What security has to deliver, the threats, and who trusts whom.
-- **[Standards](standards.md):** The 30 standards and 12 patterns, by group.
+- **[Standards](standards.md):** The 31 standards and 12 patterns, by group.
 - **[Portfolio](portfolio.md):** Every platform and solution, and how to add one.
 - **[Costs](costs.md):** What each system costs, and when it ends.
 

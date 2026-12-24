@@ -18,10 +18,6 @@ Reef Financial Group owns a bank, a travel insurance business and a health fund.
 
 This repo sets the rules, the shared platform builds them in, and each company’s solution runs on top.
 
-<p align="center">
-  <img src="docs/images/layers.svg" alt="Each layer sets the rules for the one below" width="100%">
-</p>
-
 The code is in [landing-zones](https://github.com/euginevd/landing-zones), [aml-agents](https://github.com/euginevd/aml-agents) and [travel-claims](https://github.com/euginevd/travel-claims). health-assist is private. [Context](docs/context.md) has the group’s goals, structure and constraints.
 
 ## See it work
@@ -41,6 +37,10 @@ Every control starts from a risk or goal the business has, and ends in proof:
 | Designing a solution | [Vision](docs/vision.md), the [standards](docs/standards.md), [Technology](docs/technology.md) and the [blueprints](blueprints/README.md) |
 | In security | [POL-001](policies/pol-001-information-security.md), then [Security](docs/security.md) and how controls are [tested](compliance/testing.md#5-testing) |
 | In risk or audit | The [policies](policies/README.md), [risks](risk/risks.md) and [obligations](compliance/obligations.md), then [Assurance](docs/assurance.md) |
+| Dealing with something that’s gone wrong | [Incidents](risk/incidents.md), then the [deadlines](compliance/deadlines.md) for telling regulators |
+| On the board | [Appetite](risk/appetite.md), the [top risks](risk/risks.md), the [board report](risk/board-report.md) and what’s [next](compliance/obligations.md#whats-next) |
+| Building an app | The [base](blueprints/base.md) blueprint, the [patterns](docs/standards.md#patterns) and the [platforms](platforms/README.md) |
+| Starting a project | [Portfolio 2](docs/portfolio.md#2-adding-one), then the [forms](templates/README.md) |
 | Holding an idea, or something to buy | [Approvals](docs/approvals.md), then the [third-party lifecycle](docs/suppliers.md) if it’s a purchase |
 | Planning what to build | [Business](docs/business.md), [Application](docs/application.md) and [Roadmap](docs/roadmap.md) |
 | A coding agent | [AGENTS.md](AGENTS.md) |
@@ -61,13 +61,13 @@ Read it from the top down. Each part is there because of the ones above it.
 | 2. [Policies](policies/README.md) | What the group commits to |
 | 3. [Compliance](compliance/README.md) | The laws, and who shows each one is met |
 | 4. [Principles](docs/vision.md#1-principles) | What the group believes, in ten |
-| 5. [Standards](docs/standards.md) | The 30 rules a design has to meet |
+| 5. [Standards](docs/standards.md) | The 31 rules a design has to meet |
 | 6. [Patterns](docs/standards.md#patterns) | Twelve approved ways to solve one problem |
-| 7. [Blueprints](blueprints/README.md) | Seven whole designs to copy |
+| 7. [Blueprints](blueprints/README.md) | Nine whole designs to copy |
 | 8. [Decisions](decisions/README.md) | What the group chose, and why |
 | 9. [Designs](designs/README.md) | How each system or service is put together |
 
-**Supporting folders:** the shared [platforms](platforms/README.md), the list of [systems](systems/README.md), ten [templates](templates/README.md) for projects, and the [docs](docs/README.md) that hold the architecture and how it’s run.
+**Supporting folders:** the shared [platforms](platforms/README.md), the list of [systems](systems/README.md), eleven [templates](templates/README.md) for projects, and the [docs](docs/README.md) that hold the architecture and how it’s run.
 
 Each rule is one short file with an owner, a reason, an example that passes and one that fails. [STD-001](standards/std-001-residency.md) is a good first one. A **must** holds up a design until it’s fixed or has an [exception](risk/exceptions.md#5-exceptions). A **should** can wait, with a condition and a date.
 
@@ -76,8 +76,8 @@ Each rule is one short file with an owner, a reason, an example that passes and 
 - **Real:** The laws, the code in the linked repos, and the evidence levels.
 - **Fictional:** The group, its people, its figures and the systems it runs.
 - **Tested with mocks:** The platform’s controls. None has run in a live cloud yet ([evidence levels](docs/assurance.md#2-evidence-levels)).
-- **Only designed:** The account check between two companies, three of the seven blueprints, the API gateway and what’s in [designs/](designs/README.md). The systems those pages cover can still be in use, and [each one’s file](systems/README.md) says so.
-- **Not approved:** Nine of the ten policies are drafts, and no board has approved anything. [What’s still proposed](docs/proposed.md) lists the rest.
+- **Only designed:** The account check between two companies, five of the nine blueprints, the API gateway and what’s in [designs/](designs/README.md). The systems those pages cover can still be in use, and [each one’s file](systems/README.md) says so.
+- **Not approved:** Eleven of the twelve policies are drafts, and no board has approved anything. [What’s still proposed](docs/proposed.md) lists the rest.
 
 A blank in a register means nobody has settled it yet.
 
@@ -91,6 +91,6 @@ A blank in a register means nobody has settled it yet.
    python3 scripts/check.py
    ```
 
-4. **Open a pull request.** The checks run again, and the rule’s owner approves it. The enterprise architect stands in for every owner. A coding agent can merge its own once the checks pass, which is a [listed exception](risk/exceptions.md#gex-01).
+4. **Open a pull request.** The checks run again, and the rule’s owner approves it. The enterprise architect stands in for every owner. A coding agent can merge its own once the checks pass, which breaks a rule on purpose. The [exception](risk/exceptions.md#gex-01) for it is a draft, and nobody has signed it.
 
 [MIT licence](LICENSE)

@@ -6,7 +6,7 @@ type: pattern
 strength: must
 ---
 
-An agent gathers and drafts. A person approves anything that affects a customer, money or a report to a regulator.
+An agent gathers and drafts. A person approves anything that materially affects a customer, money or a report to a regulator. Code can make small payments, inside a limit the business owner signed ([STD-028](../standards/std-028-human-oversight.md)).
 
 1. Each agent has its own identity, and reaches tools only through the tool gateway.
 2. The gateway holds the list of tools and the limits, outside the model. Tools read by default.

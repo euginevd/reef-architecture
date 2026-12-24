@@ -12,6 +12,6 @@ end-of-life: 2031-06-30
 plan: replace
 ---
 
-Holds the bank’s accounts, deposits and their transactions, and works out interest.
+Holds the bank’s deposit and loan accounts and their transactions, and works out interest.
 
 See also: [Replacing core banking](../designs/core-banking.md) and [Open banking](../designs/sharing.md).

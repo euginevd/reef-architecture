@@ -1,6 +1,6 @@
 # Card data
 
-Where card numbers are allowed to be, so the smallest number of systems has to meet the Payment Card Industry Data Security Standard (PCI DSS). The version checked is 4.0.1. Nobody has agreed to the design yet, apart from what a law or a scheme asks for. Nothing here has been built, tested or approved by anyone.
+Where card numbers are allowed to be, so the smallest number of systems has to meet the Payment Card Industry Data Security Standard (PCI DSS). The version checked is 4.0.1.
 
 ## A marker for cards
 
@@ -24,7 +24,7 @@ Restricted gets a third marker in [Data 1](../docs/data.md#1-classes), **card**,
 
 ## What it uses
 
-- **Blueprint:** none. Card numbers stay in the data centres.
+- **Blueprint:** [Data-centre system](../blueprints/data-centre-system.md). Card numbers stay there.
 - **Patterns:** [PAT-004](../patterns/pat-004-zero-trust.md) for the staff who can see them.
 - **Standards:** [STD-003](../standards/std-003-encrypted-everywhere.md), [STD-009](../standards/std-009-company-isolation.md), [STD-019](../standards/std-019-private.md) and [STD-038](../standards/std-038-immutable-logging.md).
 

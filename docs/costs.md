@@ -18,7 +18,7 @@ Each system’s own page in [systems/](../systems) holds its figure. The check a
 - **Left out:** staff, projects and the [shared platforms](../platforms), so this isn’t everything the group spends on technology.
 - **Blank:** health-assist, because it has no business case or accounts yet.
 - **Is it realistic?** An Australian bank about the size of Reef Bank reported a bit under A$75 million of technology costs for one half-year, before staff. That’s close to A$150 million a year. Reef Bank’s A$81 million for its own systems fits under it, with room for its share of everything else.
-- **Against the limits in [Approvals](approvals.md):** over three years, arch-desk takes the middle path. aml-agents and travel-claims would too, but customer data moves them up to the full one. Everything else is past A$1 million, so it takes the full one.
+- **Against the limits in [Approvals](approvals.md):** arch-desk’s cost alone puts it on the middle path, and the whole group relying on it moves it up to the full one. Cost puts aml-agents and travel-claims on the middle path over three years, and customer data moves them up too. Everything else is past A$1 million, so it takes the full one.
 
 ## 2. What each cost pays for
 

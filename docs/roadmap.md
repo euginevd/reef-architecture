@@ -21,10 +21,12 @@ The enterprise architect owns the target state and the roadmap, and checks both 
 
 | Now | Next | Later |
 | --- | --- | --- |
-| **First AI agents go live,** with a person approving ([DEC-29](../decisions/dec-29-first-agents.md)) | **The API gateway goes in** ([DEC-26](../decisions/dec-26-api-gateway.md)) | **Quantum-safe encryption reaches internal systems,** by the end of 2028 |
-| **Reef Bank is ready for the scams rules,** which start on 1 July 2027 ([Scams](../designs/scams.md)) | **Quantum-safe encryption starts at the public edge,** by the end of 2027 | **Core banking is replaced step by step,** with the old one off by June 2031 ([DEC-27](../decisions/dec-27-core-banking.md)) |
-| **UnderCover joins the platform:** its exit plan, then the last fixes before travel-claims runs there (TC-05, TC-22 to TC-25) | **The data warehouse moves to the new data platform,** before its support ends on 30 June 2028 ([DEC-28](../decisions/dec-28-data-warehouse.md)) |  |
-| **Switching on:** the deploy workflows, then Wiz and Illumio, then the last four guardrails (LZ-23 to LZ-25) | **Health Assist joins the platform:** its request and accounts, once health-assist has a business case (LZ-21, HA-02) |  |
+| **1. Switching on:** the deploy workflows, then Wiz and Illumio, then the last four guardrails (LZ-23 to LZ-25), with alerts from every cloud in Sentinel ([GEX-10](../risk/exceptions.md#gex-10)) | **The API gateway goes in** ([DEC-26](../decisions/dec-26-api-gateway.md)) | **Quantum-safe encryption reaches internal systems,** by the end of 2028 |
+| **2. The basics of governance:** boards see the policies, limits and tolerance levels, then continuity plans, supplier checks and the first independent test ([Compliance](../compliance/obligations.md#whats-next)) | **Quantum-safe encryption starts at the public edge,** by the end of 2027 | **What follows Payments and cards** is picked by the end of 2027 and in place before its support ends on 31 December 2029 |
+| **3. Reef Bank is ready for the scams rules,** which start on 1 July 2027 ([Scams](../designs/scams.md)), and for the open banking change on 10 May 2027 ([Open banking](../designs/sharing.md)) | **The data warehouse moves to the new data platform,** before its support ends on 30 June 2028 ([DEC-28](../decisions/dec-28-data-warehouse.md)) | **Core banking is replaced step by step,** with the old one off by June 2031 ([DEC-27](../decisions/dec-27-core-banking.md)) |
+| **4. First AI agents go live,** with a person approving ([DEC-29](../decisions/dec-29-first-agents.md)). UnderCover joins the platform first: its exit plan, then the last fixes for travel-claims (TC-05, TC-22 to TC-25) | **Newer AI models,** tested and swapped in before today’s could end on 22 September 2027 |  |
+| **5. Live systems are checked** against the must rules ([Compliance](../compliance/baseline.md)) | **Laptops and phones are managed,** if the money for Microsoft Intune is approved ([GEX-08](../risk/exceptions.md#gex-08)) |  |
+|  | **Health Assist joins the platform:** its request and accounts, once health-assist has a business case (LZ-21, HA-02) |  |
 
 The numbers in brackets are entries in a Changes tab: LZ in landing-zones, TC in travel-claims and HA in health-assist.
 
@@ -43,16 +45,18 @@ aml-agents goes live in its own stages, behind its own gates ([aml-agents, Rollo
 
 ## 3. Fixed dates
 
+[Compliance 7](../compliance/deadlines.md#7-coming-up) has the dates set by law, and [Costs 3](costs.md#3-end-of-life-dates) has when each system ends. They aren’t repeated here.
+
 | By | What |
 | --- | --- |
 | End of 2027 | Post-quantum key exchange at the public edge |
-| 31 December 2027 | 80% of existing cloud accounts managed as code |
-| 30 June 2028 | 95% of existing cloud accounts managed as code |
+| 31 December 2027 | 80% of the older cloud accounts managed as code |
+| 30 June 2028 | 95% of the older cloud accounts managed as code |
 | 30 June 2028 | The data warehouse is off, because its support ends |
 | End of 2028 | Post-quantum key exchange for internal traffic and signing |
 | End of 2028 | Every new incident evidence record gets two signatures, the old one and a new one |
 | End of 2029 | Old signing retired at the public edge |
-| End of 2030 | Old signing retired everywhere |
+| End of 2030 | Old signing and old key exchange retired everywhere |
 | End of 2030 | Every evidence record still being kept has a new signature as well, and the old key stops signing |
 | 30 June 2031 | The old core banking system is off, because its support ends |
 
@@ -63,9 +67,6 @@ Shortcuts taken on purpose, what each one costs until it’s fixed, and the chan
 | Debt | What it costs | Cleared by |
 | --- | --- | --- |
 | Stand-ins for AWS’s own model gateway and agent identity service | More code for the platform team to look after | LZ-30 |
-| Azure keys for Restricted data are imported, so they live inside Azure ([GEX-03](../risk/exceptions.md#gex-03)) | The group can’t hold those keys outside the cloud | LZ-33 |
-| The three solutions run in Sydney only ([GEX-05](../risk/exceptions.md#gex-05)) | If all of Sydney is lost, they may miss their four hours | AWS offering what they need in Melbourne |
-| Coding agents can merge their own work in aml-agents and travel-claims | A change can go in with no person looking at it | AML-08, TC-08 |
 | travel-claims’ release floor sits below its own bar | A release can pass at 80% when the bar is 90% | TC-17 |
 
-The IDs are entries in each doc’s Changes tab. The health check in [Assurance 6](assurance.md#6-health-check) looks at this list too. A shortcut that breaks a must rule also needs an exception ([Risk 5.1](../risk/exceptions.md#51-register)).
+The IDs are entries in each doc’s Changes tab. The health check in [Assurance 6](assurance.md#6-health-check) looks at this list too. A shortcut that breaks a must rule is an exception instead, and is listed in [Risk 5.1](../risk/exceptions.md#51-register).

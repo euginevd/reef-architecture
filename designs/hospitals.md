@@ -1,6 +1,6 @@
 # Hospitals and Medicare
 
-How Health Assist deals with hospitals and Medicare. In Australia this goes through one hub that Services Australia runs, called ECLIPSE. Hospitals, health funds and Medicare all connect to it, so Health Assist needs one connection and not one for each hospital. Nobody has agreed to the design yet, apart from what a law or a scheme asks for. Nothing here has been built, tested or approved by anyone.
+How Health Assist deals with hospitals and Medicare. In Australia this goes through one hub that Services Australia runs, called ECLIPSE. Hospitals, health funds and Medicare all connect to it, so Health Assist needs one connection and not one for each hospital.
 
 ## Design
 
@@ -20,7 +20,7 @@ How Health Assist deals with hospitals and Medicare. In Australia this goes thro
 
 ## What it uses
 
-- **Blueprint:** none. The connection is bought with the claims system.
+- **Blueprint:** [Bought service](../blueprints/bought-service.md). The connection comes with the claims system.
 - **Patterns:** [PAT-011](../patterns/pat-011-safe-failure.md).
 - **Standards:** [STD-001](../standards/std-001-residency.md), [STD-003](../standards/std-003-encrypted-everywhere.md), [STD-028](../standards/std-028-human-oversight.md) and [STD-042](../standards/std-042-supplier-risk.md).
 

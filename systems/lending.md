@@ -12,6 +12,6 @@ end-of-life: 2030-06-30
 plan: keep
 ---
 
-Handles loan applications, and holds the bank’s loans.
+Handles loan applications, and keeps each assessment and contract. The loan account itself is in core banking.
 
 See also: [Lending](../designs/lending.md).

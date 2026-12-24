@@ -38,7 +38,7 @@ A design is checked against rules, so each requirement has at least one that a r
 | [REQ-10](#req-10) | [STD-038.1](../standards/std-038-immutable-logging.md) |
 | [REQ-11](#req-11) | [STD-046.2](../standards/std-046-application-register.md) |
 
-The first table works in both directions. Every requirement needs a control and a test, and every control needs a requirement or a rule behind it. This is where the group stands on 23 December 2026:
+The first table works in both directions. Every requirement needs a control and a test, and every control needs a requirement or a rule behind it. This is where the group stands today:
 
 - **Requirements with no control or test:** none. All 11 have both, though no test has run in a real cloud yet.
 - **Controls with no reason:** none. Nine of the platform’s 14 guardrails are in the table. The other five answer a standard: our own keys (GR-04, [STD-003.2](../standards/std-003-encrypted-everywhere.md)), required tags (GR-07, [STD-046.1](../standards/std-046-application-register.md)), encryption in transit (GR-10, [STD-003.1](../standards/std-003-encrypted-everywhere.md)), approved services (GR-11, [STD-042.1](../standards/std-042-supplier-risk.md)) and backups (GR-14, [STD-041](../standards/std-041-immutable-backups.md)).
@@ -59,7 +59,7 @@ An impact assessment lists what depends on something before it changes. Every ch
 | A decision | Every record that cites it, and anything built on it |
 | An interface between companies | Both companies, the consent, the logs and the sign-off |
 
-*Example only:* the bank’s account check starts giving a reason with its answer. That touches its design and tests ([Application 2.1](../designs/account-check.md)), the decision to answer only yes or no ([DEC-01](../decisions/dec-01-bank-answers.md)), both reviews ([Assurance 4.1](assurance.md#41-example-review)) and [REQ-01](#req-01). The sign-off also comes back early, because the design has changed ([Risk 3.1](../risk/strategy.md#31-sign-off)).
+*Example only:* the bank’s account check starts giving a reason with its answer. That touches its design and tests ([Account check](../designs/account-check.md)), the decision to answer only yes or no ([DEC-01](../decisions/dec-01-bank-answers.md)), both reviews ([Assurance 4.1](assurance.md#41-example-review)) and [REQ-01](#req-01). The sign-off also comes back early, because the design has changed ([Risk 3.1](../risk/strategy.md#31-sign-off)).
 
 ## 3. Non-functional
 

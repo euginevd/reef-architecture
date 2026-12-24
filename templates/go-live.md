@@ -26,6 +26,21 @@ Answer:
 
 Answer:
 
+## Approvals and assessments
+
+*A link and a date for each, or why it doesn’t apply.*
+
+| What | Link and date, or why not |
+| --- | --- |
+| Threat model |  |
+| Privacy impact assessment |  |
+| AI impact assessment, and the model risk committee’s yes |  |
+| Supplier risk assessment |  |
+| Exit plan, and when it was rehearsed |  |
+| Kill switch, and when it was last tested |  |
+| Residual risk, and who accepted it |  |
+| Exceptions, all in date |  |
+
 ## Tests
 
 *Each expected result in the design, with the date it was tested and what happened. Recovery and security tests too, and a penetration test if customers can reach it.*

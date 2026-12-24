@@ -76,6 +76,6 @@ Answer:
 
 ## Rating
 
-*Low, medium or high, with the reason.*
+*Low, medium or high, from the table in [Risk 8](../risk/ai-systems.md#how-theyre-rated), with the reason.*
 
 Answer:

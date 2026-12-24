@@ -14,7 +14,7 @@ Three questions pick the path:
 
 | Path | Who approves the money | How it’s picked | What gets checked | Forms |
 | --- | --- | --- | --- | --- |
-| Short | The team’s manager, from their own budget | One quote is enough | A quick security check. A trial uses made-up data and has an end date | None. One paragraph on what it is, why, the cost and when it ends |
+| Short | The team’s manager, from their own budget | One quote is enough | A light supplier check by the CISO’s team: who the supplier is, what it would hold and where. The answer goes on the request with its date, and it counts as the assessment [STD-042.1](../standards/std-042-supplier-risk.md) asks for. A trial uses made-up data and has an end date | None. One paragraph on what it is, why, the cost and when it ends |
 | Middle | The sponsor backs it, and the company’s chief executive approves it. For a group function, it’s the chief information officer | Two or three quotes | The architecture review board checks the design, and the supplier is assessed | [Business requirements document](../templates/requirements.md), [solution design](../templates/solution-design.md) and [supplier risk assessment](../templates/supplier.md) |
 | Full | The sponsor backs it, and the investment committee approves it | A tender, scored | Every step in the [third-party lifecycle](suppliers.md) and every approval in [Context 3](context.md#3-organisation) | The same three, with the scoring filled in, and a [business impact analysis](../templates/business-impact.md) if a critical operation relies on it |
 
@@ -24,6 +24,7 @@ The sponsor is the business owner who wants it and answers for the result. An id
 
 - **Money isn’t the only yes.** Someone still accepts the risk that’s left, at the level in [Risk 3](../risk/strategy.md#3-levels). The change advisory board still says yes before it goes live.
 - **AI:** the model risk committee approves it before anyone uses it, even in a trial ([POL-002](../policies/pol-002-responsible-ai.md), clauses 2 and 3).
+- **What could go wrong:** anything built, or connected to the group’s systems, gets a [threat model](../templates/threat-model.md) before the build.
 - **Personal information:** a new use needs a privacy impact assessment ([the form](../templates/privacy-impact.md)).
 - **No splitting:** one buy can’t be cut into smaller ones to stay under a limit.
 - **Not your own:** nobody approves their own request ([POL-003](../policies/pol-003-access-control.md), clause 4).

@@ -17,6 +17,16 @@ One page for the group risk committee every quarter, then the board. It’s blan
 | AI systems approved before use | Chief risk officer | All | [AI systems](ai-systems.md) |  |  |
 | Staff with security training up to date | Head of people | 95% | People system |  |  |
 
+**In words:**
+
+| Ask | Answer |
+| --- | --- |
+| The three biggest risks, and whether each is getting better or worse |  |
+| Any critical operation that went past its tolerance |  |
+| The worst incident, and what was learnt ([Incidents](incidents.md)) |  |
+| Any regulator’s finding that’s still open |  |
+| Complaints, and anything the group had to pay back |  |
+
 **What the board needs to decide:**
 
 *CISO is the chief information security officer.*

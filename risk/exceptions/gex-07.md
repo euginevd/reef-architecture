@@ -42,4 +42,4 @@ A supplier moves its data centres, or customer data turns up in ServiceNow or Gi
 
 ## Who agreed
 
-Nobody yet. Platform and security approve it, and the business owner accepts what’s left.
+Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.

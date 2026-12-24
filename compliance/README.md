@@ -8,10 +8,11 @@ The loop follows [ISO 37301](https://www.iso.org/standard/75080.html), the stand
 
 | Page | What’s in it |
 | --- | --- |
-| [Rules](rules.md) | The 14 laws and rules, and which company each one applies to |
-| [Obligations](obligations.md) | The 20 duties, who owns each one and what covers it |
+| [Rules](rules.md) | The 19 laws and rules, and which company each one applies to |
+| [Obligations](obligations.md) | The 25 duties, who owns each one and what covers it |
 | [Deadlines](deadlines.md) | Who gets told by when, and what’s coming |
 | [Accountability](accountability.md) | Which executive answers for what |
 | [Testing](testing.md) | How controls are tested, and where the proof is kept |
+| [Live systems](baseline.md) | Which rules today’s systems still have to be checked against |
 
 It’s a map for architects and not legal advice, so a real group’s lawyers would confirm it.
