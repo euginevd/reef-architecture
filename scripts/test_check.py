@@ -45,6 +45,7 @@ BROKEN = {
     "exceptions-owner": ("exceptions", "its owner approves it"),
     "obligations": ("obligations", "OBL-02 names nothing that covers it, and no gap"),
     "obligations-plan": ("obligations", "OBL-02 has a gap, and isn't in the plan"),
+    "evidence": ("evidence", "OBL-01 has the evidence 'Looks fine'"),
     "testing": ("testing", "doesn't mention STD-002"),
     "designs": ("designs", "names no obligation"),
     "designs-blueprint": ("designs", "uses door.md, which doesn't list it"),

@@ -1,44 +1,44 @@
 # Requirements
 
-Eleven things every platform and solution has to meet, each traced from a risk ([Risk 4](../risk/risks.md#4-risks)) or a goal ([Context 2](context.md#2-drivers)) to the control that meets it and the test that proves it. The table is the group’s requirements traceability matrix, which links each requirement to its reason, its control and its test. A project’s own doc points to these by number and adds its own.
+Eleven things every platform and solution has to meet, each traced from a risk ([Risk 4](../risk/risks.md#4-risks)) or a goal ([Context 2](context.md#2-drivers)) to the control that meets it and the test that proves it. This table and the one in [section 1](#1-coverage) are the group’s requirements traceability matrix, which links each requirement to its reason, its control and its test. A project’s own doc points to these by number and adds its own.
 
-| ID | Risk or goal | Requirement | Control | Owner | Proved by | Status |
-| --- | --- | --- | --- | --- | --- | --- |
-| <a id="req-01"></a>[REQ-01](#req-01) | [RISK-01](../risk/risks.md#risk-01) Customer data mixed between companies | One company can’t reach another’s data without an approved interface | Company code, network split and data perimeter | Chief information security officer (CISO) | One company’s role is refused by another’s storage | Tested with mocks |
-| <a id="req-02"></a>[REQ-02](#req-02) | [RISK-01](../risk/risks.md#risk-01) Customer data leaked | Confidential and Restricted data stays in Sydney and Melbourne | GR-01 and GR-08 | Head of cloud | A resource in any other region is refused | Tested with mocks |
-| <a id="req-03"></a>[REQ-03](#req-03) | [RISK-01](../risk/risks.md#risk-01) Customer data stolen, [RISK-09](../risk/risks.md#risk-09) cyber attack | Only trusted identities and networks reach customer data, and it’s never public | GR-02, GR-03, GR-09 and GR-12 | CISO | Public storage, a long-lived key and an outside identity are all refused | Tested with mocks |
-| <a id="req-04"></a>[REQ-04](#req-04) | [RISK-02](../risk/risks.md#risk-02) Service outages, [RISK-09](../risk/risks.md#risk-09) cyber attack, [RISK-10](../risk/risks.md#risk-10) ageing systems | Each workload is back within its tier’s time, and each critical operation stays inside its company’s tolerance levels | Recovery tiers ([Technology 3](technology.md#3-recovery-tiers)) and a second region | Each company’s chief executive | A dated recovery test | Tested with mocks for the recovery settings, designed for the recovery time |
-| <a id="req-05"></a>[REQ-05](#req-05) | [RISK-03](../risk/risks.md#risk-03) Third parties | A critical workload on a material service provider has a tested exit plan | The platform’s placement rules | Each company’s chief executive | The plan and its test date on the request | Tested with mocks for the plan on the request, up to each app to rehearse it |
-| <a id="req-06"></a>[REQ-06](#req-06) | [RISK-04](../risk/risks.md#risk-04) Contagion | Trouble in one company can be cut off without touching the others | Accounts per app, and a key area per company | CISO | One company’s keys are revoked and the others keep working | Tested with mocks |
-| <a id="req-07"></a>[REQ-07](#req-07) | [RISK-05](../risk/risks.md#risk-05) Model risk, [RISK-08](../risk/risks.md#risk-08) unfair treatment | Only approved AI models are used, and a person decides anything material | GR-13 and the AI rules ([POL-002](../policies/pol-002-responsible-ai.md), [AI standards](standards.md#ai)) | Head of cloud for the models, each company for the decisions | An unapproved model is refused, and each app’s decision records | Tested with mocks for the model, up to each app for the person |
-| <a id="req-08"></a>[REQ-08](#req-08) | [RISK-05](../risk/risks.md#risk-05) Model risk | Every agent has its own identity and can be stopped | An identity for each agent, and a kill switch for each team | Head of cloud | Kill switch test | Tested with mocks |
-| <a id="req-09"></a>[REQ-09](#req-09) | [RISK-06](../risk/risks.md#risk-06) Clean record with regulators | Every change has a reason, an approver and a pipeline run | GR-05 and the change flow | Head of cloud | A change by hand is refused or flagged | Tested with mocks |
-| <a id="req-10"></a>[REQ-10](#req-10) | [RISK-06](../risk/risks.md#risk-06) Clean record with regulators, [RISK-09](../risk/risks.md#risk-09) cyber attack | Logs are complete, locked and kept for seven years | GR-06 and retention ([Data 2](data.md#2-retention)) | CISO | Turning a log off is refused | Tested with mocks |
-| <a id="req-11"></a>[REQ-11](#req-11) | Lower cost to serve | Every account stays inside its monthly budget, and someone acts on each alert | A budget with alerts on each account ([STD-046.2](../standards/std-046-application-register.md)) | Head of cloud | An alert that reached its owner | Designed |
+| ID | Requirement | Control | Owner | Evidence |
+| --- | --- | --- | --- | --- |
+| <a id="req-01"></a>[REQ-01](#req-01) | One company can’t reach another’s data without an approved interface | Company code, network split and data perimeter | Chief information security officer (CISO) | Tested with mocks |
+| <a id="req-02"></a>[REQ-02](#req-02) | Confidential and Restricted data stays in Sydney and Melbourne | GR-01 and GR-08 | Head of cloud | Tested with mocks |
+| <a id="req-03"></a>[REQ-03](#req-03) | Only trusted identities and networks reach customer data, and it’s never public | GR-02, GR-03, GR-09 and GR-12 | CISO | Tested with mocks |
+| <a id="req-04"></a>[REQ-04](#req-04) | Each workload is back within its tier’s time, and each critical operation stays inside its company’s tolerance levels | Recovery tiers ([Technology 3](technology.md#3-recovery-tiers)) and a second region | Each company’s chief executive | Tested with mocks for the recovery settings, designed for the recovery time |
+| <a id="req-05"></a>[REQ-05](#req-05) | A critical workload on a material service provider has a tested exit plan | The platform’s placement rules | Each company’s chief executive | Tested with mocks for the plan on the request, up to each app to rehearse it |
+| <a id="req-06"></a>[REQ-06](#req-06) | Trouble in one company can be cut off without touching the others | Accounts per app, and a key area per company | CISO | Tested with mocks |
+| <a id="req-07"></a>[REQ-07](#req-07) | Only approved AI models are used, and a person decides anything material | GR-13 and the AI rules ([POL-002](../policies/pol-002-responsible-ai.md), [AI standards](standards.md#ai)) | Head of cloud for the models, each company for the decisions | Tested with mocks for the model, up to each app for the person |
+| <a id="req-08"></a>[REQ-08](#req-08) | Every agent has its own identity and can be stopped | An identity for each agent, and a kill switch for each team | Head of cloud | Tested with mocks |
+| <a id="req-09"></a>[REQ-09](#req-09) | Every change has a reason, an approver and a pipeline run | GR-05 and the change flow | Head of cloud | Tested with mocks |
+| <a id="req-10"></a>[REQ-10](#req-10) | Logs are complete, locked and kept for seven years | GR-06 and retention ([Data 2](data.md#2-retention)) | CISO | Tested with mocks |
+| <a id="req-11"></a>[REQ-11](#req-11) | Every account stays inside its monthly budget, and someone acts on each alert | A budget with alerts on each account ([STD-046.2](../standards/std-046-application-register.md)) | Head of cloud | Designed |
 
 The GR numbers are the platform’s [guardrails](https://github.com/euginevd/landing-zones/blob/main/docs/standards/guardrails.md), which block or flag anything outside policy: allowed regions (GR-01), no direct internet (GR-02), no public storage (GR-03), only the pipeline writes (GR-05), logs can’t be turned off (GR-06), customer data stays in Australia (GR-08), no long-lived keys (GR-09), trusted identities and networks only (GR-12) and approved AI models only (GR-13).
 
-The status levels are explained in [Assurance 2](assurance.md#2-evidence-levels).
+The evidence levels are explained in [Assurance 2](assurance.md#2-evidence-levels).
 
 ## 1. Coverage
 
-A design is checked against rules, so each requirement has at least one that a reviewer can hold a design to:
+A design is checked against rules, so each requirement has at least one that a reviewer can hold a design to. The table also has the risk or goal behind it, and the test that proves it:
 
-| Requirement | Rules that check it |
-| --- | --- |
-| [REQ-01](#req-01) | [STD-009](../standards/std-009-company-isolation.md) and [STD-010](../standards/std-010-interfaces.md) |
-| [REQ-02](#req-02) | [STD-001](../standards/std-001-residency.md) |
-| [REQ-03](#req-03) | [STD-013](../standards/std-013-sign-on.md), [STD-014](../standards/std-014-read-only.md), [STD-015](../standards/std-015-credentials.md), [STD-018](../standards/std-018-trusted-access.md), [STD-019](../standards/std-019-private.md), [STD-049](../standards/std-049-vulnerability-management.md) and [STD-054](../standards/std-054-secure-settings.md) |
-| [REQ-04](#req-04) | [PRI-008](../principles/pri-008-failure.md) and [STD-041](../standards/std-041-immutable-backups.md) |
-| [REQ-05](#req-05) | [STD-042.2](../standards/std-042-supplier-risk.md) |
-| [REQ-06](#req-06) | [STD-003.2](../standards/std-003-encrypted-everywhere.md) and [STD-009.1](../standards/std-009-company-isolation.md) |
-| [REQ-07](#req-07) | [STD-028](../standards/std-028-human-oversight.md), [STD-029.1](../standards/std-029-approved-models.md), [STD-031](../standards/std-031-agent-evaluation.md) and [STD-036](../standards/std-036-prompt-injection.md) |
-| [REQ-08](#req-08) | [STD-033.1](../standards/std-033-agent-traceability.md) and [STD-035](../standards/std-035-kill-switch.md) |
-| [REQ-09](#req-09) | [STD-022.1](../standards/std-022-change-control.md) |
-| [REQ-10](#req-10) | [STD-038.1](../standards/std-038-immutable-logging.md) |
-| [REQ-11](#req-11) | [STD-046.2](../standards/std-046-application-register.md) |
+| Requirement | Risk or goal | Proved by | Rules that check it |
+| --- | --- | --- | --- |
+| [REQ-01](#req-01) | [RISK-01](../risk/risks.md#risk-01) Customer data mixed between companies | One company’s role is refused by another’s storage | [STD-009](../standards/std-009-company-isolation.md) and [STD-010](../standards/std-010-interfaces.md) |
+| [REQ-02](#req-02) | [RISK-01](../risk/risks.md#risk-01) Customer data leaked | A resource in any other region is refused | [STD-001](../standards/std-001-residency.md) |
+| [REQ-03](#req-03) | [RISK-01](../risk/risks.md#risk-01) Customer data stolen, [RISK-09](../risk/risks.md#risk-09) cyber attack | Public storage, a long-lived key and an outside identity are all refused | [STD-013](../standards/std-013-sign-on.md), [STD-014](../standards/std-014-read-only.md), [STD-015](../standards/std-015-credentials.md), [STD-018](../standards/std-018-trusted-access.md), [STD-019](../standards/std-019-private.md), [STD-049](../standards/std-049-vulnerability-management.md) and [STD-054](../standards/std-054-secure-settings.md) |
+| [REQ-04](#req-04) | [RISK-02](../risk/risks.md#risk-02) Service outages, [RISK-09](../risk/risks.md#risk-09) cyber attack, [RISK-10](../risk/risks.md#risk-10) ageing systems | A dated recovery test | [PRI-008](../principles/pri-008-failure.md) and [STD-041](../standards/std-041-immutable-backups.md) |
+| [REQ-05](#req-05) | [RISK-03](../risk/risks.md#risk-03) Third parties | The plan and its test date on the request | [STD-042.2](../standards/std-042-supplier-risk.md) |
+| [REQ-06](#req-06) | [RISK-04](../risk/risks.md#risk-04) Contagion | One company’s keys are revoked and the others keep working | [STD-003.2](../standards/std-003-encrypted-everywhere.md) and [STD-009.1](../standards/std-009-company-isolation.md) |
+| [REQ-07](#req-07) | [RISK-05](../risk/risks.md#risk-05) Model risk, [RISK-08](../risk/risks.md#risk-08) unfair treatment | An unapproved model is refused, and each app’s decision records | [STD-028](../standards/std-028-human-oversight.md), [STD-029.1](../standards/std-029-approved-models.md), [STD-031](../standards/std-031-agent-evaluation.md) and [STD-036](../standards/std-036-prompt-injection.md) |
+| [REQ-08](#req-08) | [RISK-05](../risk/risks.md#risk-05) Model risk | Kill switch test | [STD-033.1](../standards/std-033-agent-traceability.md) and [STD-035](../standards/std-035-kill-switch.md) |
+| [REQ-09](#req-09) | [RISK-06](../risk/risks.md#risk-06) Clean record with regulators | A change by hand is refused or flagged | [STD-022.1](../standards/std-022-change-control.md) |
+| [REQ-10](#req-10) | [RISK-06](../risk/risks.md#risk-06) Clean record with regulators, [RISK-09](../risk/risks.md#risk-09) cyber attack | Turning a log off is refused | [STD-038.1](../standards/std-038-immutable-logging.md) |
+| [REQ-11](#req-11) | Lower cost to serve | An alert that reached its owner | [STD-046.2](../standards/std-046-application-register.md) |
 
-The first table works in both directions. Every requirement needs a control and a test, and every control needs a requirement or a rule behind it. This is where the group stands today:
+The two tables work in both directions. Every requirement needs a control and a test, and every control needs a requirement or a rule behind it. This is where the group stands today:
 
 - **Requirements with no control or test:** none. All 11 have both, though no test has run in a real cloud yet.
 - **Controls with no reason:** none. Nine of the platform’s 14 guardrails are in the table. The other five answer a standard: our own keys (GR-04, [STD-003.2](../standards/std-003-encrypted-everywhere.md)), required tags (GR-07, [STD-046.1](../standards/std-046-application-register.md)), encryption in transit (GR-10, [STD-003.1](../standards/std-003-encrypted-everywhere.md)), approved services (GR-11, [STD-042.1](../standards/std-042-supplier-risk.md)) and backups (GR-14, [STD-041](../standards/std-041-immutable-backups.md)).

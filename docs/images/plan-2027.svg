@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 462" width="760" height="462" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">What’s Too high goes first, and only a board can move those dates</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8C959F"/></marker></defs>
+  <rect width="760" height="462" rx="8" fill="#FFFFFF"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#1F2328">What’s Too high goes first, and only a board can move those dates</text>
+  <text x="24" y="50" font-size="11.5" fill="#57606A">The main dates in 2027. None of the work is done, and no board has approved them.</text>
+  <text x="110" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">January to March</text>
+  <text x="290" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">April to June</text>
+  <text x="470" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">July to September</text>
+  <text x="650" y="76" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">October to December</text>
+  <text x="24" y="100" font-size="13" font-weight="600" fill="#1F2328">Goes first</text>
+  <rect x="24" y="108" width="172" height="172" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <text x="34" y="128" font-size="13" font-weight="600" fill="#1F2328">31 January</text>
+  <text x="34" y="144" font-size="11.5" fill="#57606A">A lawyer’s advice, and</text>
+  <text x="34" y="159" font-size="11.5" fill="#57606A">someone on call at night</text>
+  <text x="34" y="182" font-size="13" font-weight="600" fill="#1F2328">28 February</text>
+  <text x="34" y="198" font-size="11.5" fill="#57606A">The riskiest exceptions</text>
+  <text x="34" y="213" font-size="11.5" fill="#57606A">signed or refused</text>
+  <text x="34" y="236" font-size="13" font-weight="600" fill="#1F2328">31 March</text>
+  <text x="34" y="252" font-size="11.5" fill="#57606A">Continuity plans, and the</text>
+  <text x="34" y="267" font-size="11.5" fill="#57606A">first six suppliers assessed</text>
+  <rect x="204" y="108" width="172" height="172" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <text x="214" y="128" font-size="13" font-weight="600" fill="#1F2328">30 April</text>
+  <text x="214" y="144" font-size="11.5" fill="#57606A">A night-time provider</text>
+  <text x="214" y="159" font-size="11.5" fill="#57606A">picked</text>
+  <text x="214" y="182" font-size="13" font-weight="600" fill="#1F2328">30 June</text>
+  <text x="214" y="198" font-size="11.5" fill="#57606A">Payments and core banking</text>
+  <text x="214" y="213" font-size="11.5" fill="#57606A">recovery tested, and the</text>
+  <text x="214" y="228" font-size="11.5" fill="#57606A">landing zone switched on</text>
+  <rect x="384" y="108" width="172" height="172" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <text x="394" y="128" font-size="13" font-weight="600" fill="#1F2328">1 July</text>
+  <text x="394" y="144" font-size="11.5" fill="#57606A">Scam controls live</text>
+  <text x="394" y="167" font-size="13" font-weight="600" fill="#1F2328">30 September</text>
+  <text x="394" y="183" font-size="11.5" fill="#57606A">Restricted files blocked,</text>
+  <text x="394" y="198" font-size="11.5" fill="#57606A">clean servers ready, and</text>
+  <text x="394" y="213" font-size="11.5" fill="#57606A">every supplier assessed</text>
+  <rect x="564" y="108" width="172" height="172" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <text x="574" y="128" font-size="13" font-weight="600" fill="#1F2328">30 November</text>
+  <text x="574" y="144" font-size="11.5" fill="#57606A">Every laptop and phone</text>
+  <text x="574" y="159" font-size="11.5" fill="#57606A">managed</text>
+  <text x="574" y="182" font-size="13" font-weight="600" fill="#1F2328">23 December</text>
+  <text x="574" y="198" font-size="11.5" fill="#57606A">An exit rehearsed for each</text>
+  <text x="574" y="213" font-size="11.5" fill="#57606A">Critical operation</text>
+  <text x="24" y="304" font-size="13" font-weight="600" fill="#1F2328">Duties</text>
+  <rect x="24" y="312" width="172" height="126" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="34" y="332" font-size="13" font-weight="600" fill="#1F2328">28 February</text>
+  <text x="34" y="348" font-size="11.5" fill="#57606A">Tolerance levels taken to</text>
+  <text x="34" y="363" font-size="11.5" fill="#57606A">each board</text>
+  <text x="34" y="386" font-size="13" font-weight="600" fill="#1F2328">31 March</text>
+  <text x="34" y="402" font-size="11.5" fill="#57606A">The first three policies to</text>
+  <text x="34" y="417" font-size="11.5" fill="#57606A">their approvers</text>
+  <rect x="204" y="312" width="172" height="126" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="214" y="332" font-size="13" font-weight="600" fill="#1F2328">10 May</text>
+  <text x="214" y="348" font-size="11.5" fill="#57606A">Open banking runs through</text>
+  <text x="214" y="363" font-size="11.5" fill="#57606A">the bank’s app</text>
+  <text x="214" y="386" font-size="13" font-weight="600" fill="#1F2328">30 June</text>
+  <text x="214" y="402" font-size="11.5" fill="#57606A">The other ten policies, and a</text>
+  <text x="214" y="417" font-size="11.5" fill="#57606A">ransomware attack practised</text>
+  <rect x="384" y="312" width="172" height="126" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="394" y="332" font-size="13" font-weight="600" fill="#1F2328">31 August</text>
+  <text x="394" y="348" font-size="11.5" fill="#57606A">Someone holds the recovery</text>
+  <text x="394" y="363" font-size="11.5" fill="#57606A">and exit plan</text>
+  <text x="394" y="386" font-size="13" font-weight="600" fill="#1F2328">30 September</text>
+  <text x="394" y="402" font-size="11.5" fill="#57606A">The first independent test</text>
+  <text x="394" y="417" font-size="11.5" fill="#57606A">of the controls</text>
+  <rect x="564" y="312" width="172" height="126" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="574" y="332" font-size="13" font-weight="600" fill="#1F2328">31 December</text>
+  <text x="574" y="348" font-size="11.5" fill="#57606A">Every customer app tested</text>
+  <text x="574" y="363" font-size="11.5" fill="#57606A">for accessibility</text>
+</svg>

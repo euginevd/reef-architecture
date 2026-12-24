@@ -26,34 +26,34 @@ The first interface that follows it is the [account check](../designs/account-ch
 
 ## 3. Interfaces
 
-The connections between systems that matter at group level. Inside one company, [PAT-002](../patterns/pat-002-integration.md) says whether to use an API, an event or a file. An interface inside one app stays in that app’s doc.
+The connections between systems that matter at group level. Inside one company, [PAT-002](../patterns/pat-002-integration.md) says whether to use an API, an event or a file. An interface inside one app stays in that app’s doc. The evidence uses the levels in [Assurance 2](assurance.md#2-evidence-levels).
 
-| ID | From | To | What moves | How | Status |
-| --- | --- | --- | --- | --- | --- |
-| <a id="int-01"></a>INT-01 | UnderCover | Reef Bank | The account check ([Account check](../designs/account-check.md)) | The platform’s hub and firewall | Designed |
-| <a id="int-02"></a>INT-02 | aml-agents | Core banking, Customer records and Financial crime systems | Alerts, customers and transactions, read only. Drafts go back to the case | Private link, through the tool gateway | Stand-ins only |
-| <a id="int-03"></a>INT-03 | travel-claims | Policy system | Policies and cover, read only | Private link, through the tool gateway | Stand-ins only |
-| <a id="int-04"></a>INT-04 | travel-claims | The customer’s PayID | Payouts | Code only, never an agent | Simulated |
-| <a id="int-05"></a>INT-05 | Reef Bank | The Australian Transaction Reports and Analysis Centre (AUSTRAC) | Suspicious matter reports, and reports of large cash and overseas transfers | A person lodges each suspicious matter | Outside the repos |
-| <a id="int-06"></a>INT-06 | Every account on the platform, the data centres and each bought service | Microsoft Sentinel | Security logs | Built in on the platform. The rest are sent by each system | Code only on the platform. Not checked for the rest |
-| <a id="int-07"></a>INT-07 | arch-desk | This repo | Principles, standards, patterns and systems, read only | From a copy of the repo | Out of date. It loaded the rules on 23 December 2026, before the 24 December rewrite |
-| <a id="int-08"></a>INT-08 | health-assist | Member system and Health claims system | Cover and claims |  | Designed |
-| <a id="int-09"></a>INT-09 | Reef Bank, both ways | Other banks | Name checks and reversals ([Scams](../designs/scams.md)) |  | Designed |
-| <a id="int-10"></a>INT-10 | Reef Bank | Companies the Australian Competition and Consumer Commission (ACCC) has accredited | The data a customer agrees to share ([Open banking](../designs/sharing.md)) | One set of interfaces to the national standards, behind Cloudflare and the central edge | Designed |
-| <a id="int-11"></a>INT-11 | UnderCover | Its underwriter | Policies sold, claims, claims too big to approve, and bad news ([UnderCover and its underwriter](../designs/underwriter.md)) | The platform’s hub and firewall | Designed |
-| <a id="int-12"></a>INT-12 | Hospitals and Medicare, both ways | Health Assist | Cover checks, claims, payments and treatment data ([Hospitals and Medicare](../designs/hospitals.md)) | ECLIPSE, the hub Services Australia runs | Designed |
-| <a id="int-13"></a>INT-13 | People system | SailPoint | Who joins, moves and leaves ([Back office](../designs/office.md)) |  | Designed |
-| <a id="int-14"></a>INT-14 | Each company’s main systems | Finance system | Daily totals only, with no customer names | Overnight file | Designed |
-| <a id="int-15"></a>INT-15 | Payments and cards | Core banking | Each payment, checked against the balance and posted to the account | API | Designed |
-| <a id="int-16"></a>INT-16 | Payments and cards | Financial crime systems | Each payment, checked for scams before it goes | API to check, then an event once it’s sent | Designed |
-| <a id="int-17"></a>INT-17 | Core banking, Lending and Customer records | The rest of the bank’s systems | What changed: an account, a loan or a customer’s details | Events | Designed |
-| <a id="int-18"></a>INT-18 | Digital banking | Core banking, Lending, Customer records and Payments and cards | What a customer sees and asks for | APIs | Designed |
-| <a id="int-19"></a>INT-19 | The bank’s main systems | Data warehouse, then the data platform | Copies for reports | Overnight file, with a count and a total | Designed |
-| <a id="int-20"></a>INT-20 | UnderCover website | Policy system | Quotes, new policies and changes | API | Designed |
-| <a id="int-21"></a>INT-21 | Member app | Member system and Health claims system | What a member sees and asks for | API | Designed |
-| <a id="int-22"></a>INT-22 | Contact centre | Each company’s customer systems, kept apart | The record for the person on the phone, and what was agreed | API | Designed |
-| <a id="int-23"></a>INT-23 | Lending | A credit bureau | A credit check, with the customer’s permission |  | Designed |
-| <a id="int-24"></a>INT-24 | Payments and cards, both ways | The payment networks and the card processor | Payments in and out |  | Not checked |
-| <a id="int-25"></a>INT-25 | UnderCover and Health Assist | A payment company, not named yet | Customers’ payments, on its own page |  | Not checked |
+| ID | From and to | What moves | How | Evidence |
+| --- | --- | --- | --- | --- |
+| <a id="int-01"></a>INT-01 | UnderCover → Reef Bank | The account check ([Account check](../designs/account-check.md)) | The platform’s hub and firewall | Designed |
+| <a id="int-02"></a>INT-02 | aml-agents → Core banking, Customer records and Financial crime systems | Alerts, customers and transactions, read only. Drafts go back to the case | Private link, through the tool gateway | Tested with mocks, on stand-ins |
+| <a id="int-03"></a>INT-03 | travel-claims → Policy system | Policies and cover, read only | Private link, through the tool gateway | Tested with mocks, on stand-ins |
+| <a id="int-04"></a>INT-04 | travel-claims → The customer’s PayID | Payouts | Code only, never an agent | Tested with mocks. Payouts are simulated |
+| <a id="int-05"></a>INT-05 | Reef Bank → The Australian Transaction Reports and Analysis Centre (AUSTRAC) | Suspicious matter reports, and reports of large cash and overseas transfers | A person lodges each suspicious matter | None here. It’s outside the repos |
+| <a id="int-06"></a>INT-06 | Every account on the platform, the data centres and each bought service → Microsoft Sentinel | Security logs | Built in on the platform. The rest are sent by each system | In code on the platform. Not checked for the rest |
+| <a id="int-07"></a>INT-07 | arch-desk → This repo | Principles, standards, patterns and systems, read only | From a copy of the repo | In code. Its copy is out of date: it loaded the rules on 23 December 2026, before the 24 December rewrite |
+| <a id="int-08"></a>INT-08 | health-assist → Member system and Health claims system | Cover and claims |  | Designed |
+| <a id="int-09"></a>INT-09 | Reef Bank ↔ Other banks | Name checks and reversals ([Scams](../designs/scams.md)) |  | Designed |
+| <a id="int-10"></a>INT-10 | Reef Bank → Companies the Australian Competition and Consumer Commission (ACCC) has accredited | The data a customer agrees to share ([Open banking](../designs/sharing.md)) | One set of interfaces to the national standards, behind Cloudflare and the central edge | Designed |
+| <a id="int-11"></a>INT-11 | UnderCover → Its underwriter | Policies sold, claims, claims too big to approve, and bad news ([UnderCover and its underwriter](../designs/underwriter.md)) | The platform’s hub and firewall | Designed |
+| <a id="int-12"></a>INT-12 | Hospitals and Medicare ↔ Health Assist | Cover checks, claims, payments and treatment data ([Hospitals and Medicare](../designs/hospitals.md)) | ECLIPSE, the hub Services Australia runs | Designed |
+| <a id="int-13"></a>INT-13 | People system → SailPoint | Who joins, moves and leaves ([Back office](../designs/office.md)) |  | Designed |
+| <a id="int-14"></a>INT-14 | Each company’s main systems → Finance system | Daily totals only, with no customer names | Overnight file | Designed |
+| <a id="int-15"></a>INT-15 | Payments and cards → Core banking | Each payment, checked against the balance and posted to the account | API | Designed |
+| <a id="int-16"></a>INT-16 | Payments and cards → Financial crime systems | Each payment, checked for scams before it goes | API to check, then an event once it’s sent | Designed |
+| <a id="int-17"></a>INT-17 | Core banking, Lending and Customer records → The rest of the bank’s systems | What changed: an account, a loan or a customer’s details | Events | Designed |
+| <a id="int-18"></a>INT-18 | Digital banking → Core banking, Lending, Customer records and Payments and cards | What a customer sees and asks for | APIs | Designed |
+| <a id="int-19"></a>INT-19 | The bank’s main systems → Data warehouse, then the data platform | Copies for reports | Overnight file, with a count and a total | Designed |
+| <a id="int-20"></a>INT-20 | UnderCover website → Policy system | Quotes, new policies and changes | API | Designed |
+| <a id="int-21"></a>INT-21 | Member app → Member system and Health claims system | What a member sees and asks for | API | Designed |
+| <a id="int-22"></a>INT-22 | Contact centre → Each company’s customer systems, kept apart | The record for the person on the phone, and what was agreed | API | Designed |
+| <a id="int-23"></a>INT-23 | Lending → A credit bureau | A credit check, with the customer’s permission |  | Designed |
+| <a id="int-24"></a>INT-24 | Payments and cards ↔ The payment networks and the card processor | Payments in and out |  | None. Not checked |
+| <a id="int-25"></a>INT-25 | UnderCover and Health Assist → A payment company, not named yet | Customers’ payments, on its own page |  | None. Not checked |
 
 A row marked “Designed” between systems that are in use says how it should work. Nobody has checked how it works today.

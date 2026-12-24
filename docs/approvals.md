@@ -28,6 +28,7 @@ The sponsor is the business owner who wants it and answers for the result. An id
 - **Personal information:** a new use needs a privacy impact assessment ([the form](../templates/privacy-impact.md)).
 - **No splitting:** one buy can’t be cut into smaller ones to stay under a limit.
 - **Not your own:** nobody approves their own request ([POL-003](../policies/pol-003-access-control.md), clause 4).
+- **In this repo:** the enterprise architect stands in for every owner, but can’t sign an exception they own or accept a company’s risk.
 - **A trial isn’t a purchase.** If it works, it starts again at question 1.
 - **Before go-live:** the project fills in the [go-live checklist](../templates/go-live.md).
 - **Keep the answer:** the short path is a ServiceNow request. The other two end in a decision record, in the project’s own repo.
