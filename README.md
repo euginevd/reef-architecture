@@ -13,6 +13,12 @@
 Reef Financial Group owns a bank, a travel insurance business and a health fund. This repo holds the policies, risks, security architecture and standards all three work under. Governance, risk and compliance (GRC) usually sits in a separate tool. Here it sits beside the architecture, so you can follow a rule from the law behind it to the control that enforces it.
 
 <p align="center">
+  <img src="docs/images/big-picture.svg" alt="One listed group, three companies, one shared platform" width="100%">
+</p>
+
+This repo sets the rules, the shared platform builds them in, and each company’s solution runs on top.
+
+<p align="center">
   <img src="docs/images/layers.svg" alt="Each layer sets the rules for the one below" width="100%">
 </p>
 
@@ -21,6 +27,12 @@ The code is in [landing-zones](https://github.com/euginevd/landing-zones), [aml-
 ## See it work
 
 **[One rule, followed to its proof](docs/example.md)** takes “customer data stays in Australia” from the Privacy Act to the test that refuses a storage bucket in the United States. Each step links to the real document or code.
+
+Every control starts from a risk or goal the business has, and ends in proof:
+
+<p align="center">
+  <img src="docs/images/security-layers.svg" alt="Every control traces back to a business risk" width="100%">
+</p>
 
 ## Who reads what
 
@@ -36,6 +48,10 @@ The code is in [landing-zones](https://github.com/euginevd/landing-zones), [aml-
 <sub>The method behind it: [Enterprise security architecture handbook](https://arcvault.com.au/resources/enterprise-security-architecture/)</sub>
 
 ## What’s inside
+
+<p align="center">
+  <img src="docs/images/library.svg" alt="Every policy is made real by a standard, a design and proof" width="100%">
+</p>
 
 | Part | What it holds |
 | --- | --- |
