@@ -15,14 +15,15 @@ What to do when something goes wrong, whether it’s an attack, a data breach or
 
 | Level | What it looks like | Picked up within | Who leads | Who’s told straight away |
 | --- | --- | --- | --- | --- |
-| Critical | Payments are down, ransomware is spreading, many customers’ data is out, or an AI agent has acted wrongly on many customers | 15 minutes | CISO for an attack or a breach. Chief information officer for an outage | Group chief executive, the company’s chief executive and the chief risk officer. The privacy officer too, if personal information is involved |
-| High | One important system is down, one customer’s Restricted data went to the wrong place, or an admin account is stolen | 1 hour | Head of security operations, or head of cloud | CISO, the company’s risk team, and the privacy officer if personal information is involved |
+| Critical | Any [Critical operation](critical-operations.md) is down, ransomware is spreading, many customers’ data is out, an admin account for sign-in, CyberArk, backup or a cloud is stolen, or an AI agent has acted wrongly on many customers | 15 minutes | CISO for an attack or a breach. Chief information officer for an outage | Group chief executive, the company’s chief executive and the chief risk officer. The privacy officer too, if personal information is involved |
+| High | One important system is down, one customer’s Restricted data went to the wrong place, or any other admin account is stolen | 1 hour | Head of security operations, or head of cloud | CISO, the company’s risk team, and the privacy officer if personal information is involved |
 | Medium | Malware on one laptop, or a fault people can work around | The same day | Whoever is on shift | The system’s owner |
 | Low | A phishing email nobody opened | 2 working days | Whoever is on shift | Nobody |
 
 - **If the lead is away:** the enterprise security architect stands in for the CISO, and the head of cloud for the chief information officer. An outage caused by an attack is the CISO’s.
 - **Nights and weekends:** the managed provider rings the person on call, who picks the level and wakes the lead. Until one is picked, critical alerts go straight to that person’s phone ([the 2027 plan](../compliance/plan.md)).
 - **Customers and media:** the company’s chief executive approves what’s said. Its contact centre and branches get the same words first.
+- **Someone outside finds a hole:** every public website says how to report it, and security operations answers. None has been checked for that yet.
 - **Outside help:** forensic and legal firms are signed up ahead of time. None has been picked yet.
 - **If email and Teams can’t be trusted:** the lead uses phones and a paper contact list, kept with the emergency account keys.
 

@@ -20,7 +20,7 @@ No test is recorded for any live system. The bank’s Critical systems run on on
 
 ## Risk
 
-Sydney’s data centre is lost, and payments are down for longer than the four hours allowed. **High.**
+Sydney’s data centre is lost, and payments are down for longer than the four hours allowed. **Too high:** the bank has about 2 million customers.
 
 ## In the meantime
 
@@ -33,11 +33,11 @@ Sydney’s data centre is lost, and payments are down for longer than the four h
 
 ## Who agreed
 
-Nobody yet. The architecture review board approves it, and each company’s chief executive accepts what’s left.
+Nobody yet. The architecture review board approves it, and each company’s board agrees to the plan, because it’s Too high.
 
 ## What’s left
 
-Medium once each test meets its tier.
+Too high until payments and core banking are tested, and Medium once each test meets its tier.
 
 ## Comes back early if
 

@@ -39,7 +39,7 @@ The level depends on how much harm the risk could do to customers, money or serv
 | Too high | More than 100,000 | More than A$50 million | Past its tolerance, with no way to work by hand | Nobody below the board. It’s fixed or stopped, unless the company’s board agrees to a dated plan. The group board, if it’s the group’s |
 
 - **The worst one counts:** a risk takes the highest level that fits any column.
-- **A broken limit:** a risk on [the register](risks.md) is also Too high while its own limit in [Risk 2](appetite.md#2-appetite) is broken. One broken rule doesn’t do that by itself. Its exception is rated by the harm it could do.
+- **A broken limit:** a risk on [the register](risks.md) is also Too high while its own limit in [Risk 2](appetite.md#2-appetite) is broken. A broken rule’s exception is rated by the harm it could do, and one rated Too high goes to a board like any other risk.
 - **Likely within a year:** it goes up a level, and the register says so.
 - **End date:** nobody accepts a risk for more than 12 months at a time.
 - **Always too high:** sharing customer data without a lawful reason and approval.

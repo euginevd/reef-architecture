@@ -20,7 +20,7 @@ No law the group has mapped sets a time for these, and nobody has picked one ([D
 
 ## Risk
 
-Health and travel details are kept for longer than they’re needed, so a breach exposes more people. **High:** the health fund alone has about 300,000 members.
+Health and travel details are kept for longer than they’re needed, so a breach exposes more people. **Too high:** the health fund alone has about 300,000 members.
 
 ## In the meantime
 
@@ -33,7 +33,7 @@ Health and travel details are kept for longer than they’re needed, so a breach
 
 ## Who agreed
 
-Nobody yet. The CISO approves it, and each company’s chief executive accepts what’s left.
+Nobody yet. The CISO approves it, and each company’s board agrees to the plan, because it’s Too high.
 
 ## What’s left
 

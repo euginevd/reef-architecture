@@ -81,7 +81,7 @@ Where each technology is in its life, so nobody starts something new on one that
 | Adopt | Use it for anything new | Everything in section 1, apart from Intune, Cognito and the coding agents |
 | Assess | Being looked at, so nothing new should rely on it | The AI models in section 2, until they’re rated. Amazon Cognito, until [DEC-34](../decisions/dec-34-customer-signin.md) is signed. Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)). GitHub Copilot and Claude Code are in use, and not approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
 | Hold | Keep it running, and start nothing new on it | The platform’s own stand-ins for the model gateway and agent identity service from Amazon Web Services (AWS), until LZ-30 replaces them |
-| Retire | Move off it | The old core banking system and the data warehouse. BeyondTrust and HashiCorp Vault, replaced by CyberArk, which are due off by 30 June 2027 ([GEX-16](../risk/exceptions.md#gex-16)). Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
+| Retire | Move off it | The old core banking system, Payments and cards, and the data warehouse, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) and [Costs 3](costs.md#3-end-of-life-dates). BeyondTrust and HashiCorp Vault, replaced by CyberArk, which are due off by 30 June 2027 ([GEX-16](../risk/exceptions.md#gex-16)). Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
 
 ## 8. Cryptography
 
@@ -93,5 +93,5 @@ Where the group relies on cryptography, and what has to change before quantum co
 | Traffic inside the group | Data moving between systems | New key exchange, then new signing. The old key exchange is turned off too | End of 2028, then end of 2030 |
 | Code and image signing | Proof that code came from the pipeline | New signing methods, then the old ones go | End of 2028, then end of 2030 |
 | Incident evidence signing | Proof that evidence wasn’t changed | Two signatures, then the new one only | End of 2028, then end of 2030 |
-| Keys for stored data | Every database, file and backup | Not decided | The CISO sets a date by 30 June 2027 |
-| Links to the data centres | Traffic between the cloud and the group’s own systems | Not decided | The CISO sets a date by 30 June 2027 |
+| Keys for stored data | Every database, file and backup | Not decided | The enterprise security architect sets a date by 30 June 2027 |
+| Links to the data centres | Traffic between the cloud and the group’s own systems | Not decided | The enterprise security architect sets a date by 30 June 2027 |

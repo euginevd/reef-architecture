@@ -62,7 +62,7 @@ Read it from the top down. Each part is there because of the ones above it.
 | 3. [Policies](policies/README.md) | What the group commits to |
 | 4. [Principles](docs/vision.md#1-principles) | What the group believes, in ten |
 | 5. [Standards](docs/standards.md) | The 32 rules a design has to meet |
-| 6. [Patterns](docs/standards.md#patterns) | Twelve approved ways to solve one problem |
+| 6. [Patterns](docs/standards.md#patterns) | Twelve set ways to solve one problem |
 | 7. [Blueprints](blueprints/README.md) | Nine whole designs to copy |
 | 8. [Decisions](decisions/README.md) | What the group chose, and why |
 | 9. [Designs](designs/README.md) | How each system or service is put together |

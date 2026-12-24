@@ -20,7 +20,7 @@ The rule is new, from ASD’s Essentials, and nobody has bought or set up the ma
 
 ## Risk
 
-One bad email on an admin’s laptop gives an attacker the keys to everything. **High.**
+One bad email on an admin’s laptop gives an attacker the keys to everything. **Too high.**
 
 ## In the meantime
 
@@ -34,7 +34,7 @@ One bad email on an admin’s laptop gives an attacker the keys to everything. *
 
 ## Who agreed
 
-Nobody yet. The CISO approves it, and the group chief executive accepts what’s left.
+Nobody yet. The CISO approves it, and the group board agrees to the plan, because it’s Too high.
 
 ## What’s left
 

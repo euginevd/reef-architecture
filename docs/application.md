@@ -54,5 +54,6 @@ The connections between systems that matter at group level. Inside one company, 
 | <a id="int-22"></a>INT-22 | Contact centre | Each company’s customer systems, kept apart | The record for the person on the phone, and what was agreed | API | Designed |
 | <a id="int-23"></a>INT-23 | Lending | A credit bureau | A credit check, with the customer’s permission |  | Designed |
 | <a id="int-24"></a>INT-24 | Payments and cards, both ways | The payment networks and the card processor | Payments in and out |  | Not checked |
+| <a id="int-25"></a>INT-25 | UnderCover and Health Assist | A payment company, not named yet | Customers’ payments, on its own page |  | Not checked |
 
 A row marked “Designed” between systems that are in use says how it should work. Nobody has checked how it works today.

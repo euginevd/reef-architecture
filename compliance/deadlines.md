@@ -32,6 +32,15 @@ Who gets told, and by when. The clock starts when the company becomes aware of i
 
 The affected company’s risk team sends each one, except the agreement and offshoring notices, which come from group risk. The bank’s AML/CTF compliance officer sends everything that goes to AUSTRAC. The head of payments sends the ones for scams and card numbers. The group chief executive approves anything for the ASX. A fault in the shared platform can mean a notice from more than one company.
 
+### Every year
+
+| What | Who it goes to | By when | Who sends it |
+| --- | --- | --- | --- |
+| The board’s risk management declaration, for the bank and the health fund. A lawyer confirms whether the parent needs one | APRA | 3 months after balance date, or 4 for some ([CPS 220](https://www.apra.gov.au/standards/cps-220)) | Chief risk officer |
+| The risk appetite, risk strategy and business plan, each time a board approves or changes one in a way that matters | APRA | 10 business days (CPS 220) | Chief risk officer |
+| The register of material service providers | APRA | Yearly (CPS 230). The first was due on 1 October 2025. The next date isn’t confirmed, and nobody has recorded that the first was sent | Chief risk officer |
+| The compliance report, Reef Bank only | AUSTRAC | 30 September. A lawyer confirms it, because AUSTRAC’s page couldn’t be read | AML/CTF compliance officer |
+
 ## 7. Coming up
 
 | Date | What changes | Who it touches |
@@ -41,6 +50,7 @@ The affected company’s risk team sends each one, except the agreement and offs
 | 30 June 2027 | Three parts of the scam policies are due: how risk is assessed, how intelligence is assessed, and how suppliers are kept to it | Reef Bank |
 | 1 July 2027 | Most [Scams Prevention Framework](https://www.asic.gov.au/regulatory-resources/scams/scams-prevention-framework) duties start, and the Australian Financial Complaints Authority (AFCA) takes scam complaints | Reef Bank |
 | 30 September 2027 | Scam training for staff, then every 12 months | Reef Bank |
+| 31 October 2027 | *Proposed only:* a new APRA report on critical operations and material service providers, [CRS 230.0](https://www.apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information). The first would be due on 1 December | Reef Bank and Health Assist |
 | 10 December 2027 | The [Children’s Online Privacy Code](https://www.oaic.gov.au/privacy/privacy-registers/privacy-codes/childrens-online-privacy-code) starts. A lawyer says whether any customer app is covered | Every company |
 | End of 2027 | More scam duties are expected | Reef Bank |
 | 31 December 2027 | The last day phone banking and branches can go without the name check, if they don’t have the technology yet | Reef Bank |

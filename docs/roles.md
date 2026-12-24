@@ -32,6 +32,7 @@ Turns the group’s security rules into the controls every project gets, on all 
 | Head of cloud | Runs the platform, and leads high outages |
 | Data owners | Decide who sees their data, and how long it’s kept ([Data 5](data.md#5-data-owners)) |
 | AML/CTF compliance officer | Owns the bank’s money laundering program, and sends its reports |
+| Head of legal | Leads legal advice, and picks the outside legal firm for incidents with the CISO |
 | Head of internal audit | Leads internal audit, which checks all of it independently, and reports to the audit committee |
 
 The enterprise architect decides the target state, the order of the work and which group-wide rules go to the review board. The group pays for the role, not the projects, so project work can’t take it over.

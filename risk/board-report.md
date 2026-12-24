@@ -6,9 +6,9 @@ One page for the group risk committee every quarter, then the group board. Each 
 
 | Measure | Owner | Target | Where the number comes from | This quarter | Last quarter |
 | --- | --- | --- | --- | --- | --- |
-| Risks above the appetite | Chief risk officer | None without a fix under way | [Risk register](risks.md) | 6: customer data, third parties, model risk, a missed obligation, financial crime and cyber attack | No report |
+| Risks above the appetite | Chief risk officer | None without a fix under way | [Risk register](risks.md) | 7: customer data, service outages, third parties, model risk, a missed obligation, financial crime and cyber attack | No report |
 | Limits in [the appetite](appetite.md) that are broken | Chief risk officer | None | The last column of the appetite | 4 of 11, with 6 not known | No report |
-| Must rules broken with no exception in date | Enterprise architect | None | [Exceptions](exceptions.md) | 20 places found, and none signed | No report |
+| Must rules broken with no exception in date | Enterprise architect | None | [Exceptions](exceptions.md) | 21 places found, and none signed | No report |
 | Exceptions past their end date | Enterprise architect | None | [Exceptions](exceptions.md) | None signed, so none has ended | No report |
 | Security holes fixed on time | CISO | 95% | Qualys and Wiz, against the [fix times](../docs/standards.md#fix-times) | Not measured | No report |
 | Serious incidents, and how fast critical alerts are picked up | CISO | Every critical alert within 15 minutes | ServiceNow and Microsoft Sentinel | Not measured | No report |
@@ -22,7 +22,7 @@ One page for the group risk committee every quarter, then the group board. Each 
 
 | Ask | Answer |
 | --- | --- |
-| The three biggest risks, and whether each is getting better or worse | Customer data, financial crime and cyber attack, out of six that are Too high. This is the first count, so there’s no trend |
+| The three biggest risks, and whether each is getting better or worse | Customer data, financial crime and cyber attack, out of seven that are Too high. This is the first count, so there’s no trend |
 | Any critical operation that went past its tolerance | Not measured |
 | The worst incident, and what was learnt ([Incidents](incidents.md)) | None recorded |
 | Any finding by a regulator or an auditor that’s still open | None recorded |

@@ -52,7 +52,7 @@ Answer:
 
 ## Availability
 
-*Its recovery tier, and what people do while it’s down.*
+*Its recovery tier, how busy it gets, how fast it has to be, and what people do while it’s down.*
 
 Answer:
 

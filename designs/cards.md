@@ -45,7 +45,7 @@ Reef Bank’s head of payments, with the chief information security officer for 
 
 ## Expected test results
 
-No test has been run. A test should show: a search finds no card number outside the zone, a system on the landing zone can’t reach the zone, and a screen shows four digits.
+No test has been run. A test should show: a search finds no card number outside the zone, a system on the landing zone can’t reach the zone, and a screen shows no more than the bank’s code and the last four digits.
 
 ## Not known yet
 

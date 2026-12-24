@@ -7,7 +7,7 @@ How much risk the group is willing to take. Each company adds its own, and can o
 | Area | Appetite | What that means | Limit | Risk | Met today? |
 | --- | --- | --- | --- | --- | --- |
 | Customer data reaching another company | Very low | No sharing unless it’s lawful and approved | None outside an approved interface | [RISK-01](risks.md#risk-01), [RISK-04](risks.md#risk-04) | Not checked |
-| Data and security | Low | Controls are on from the start | No must rule broken without an exception in date | [RISK-01](risks.md#risk-01), [RISK-09](risks.md#risk-09) | **No.** 20 places ([the register](exceptions.md#gex-01)) |
+| Data and security | Low | Controls are on from the start | No broken rule rated High or above without a signed exception in date | [RISK-01](risks.md#risk-01), [RISK-09](risks.md#risk-09) | **No.** 21 places ([the register](exceptions.md#gex-01)) |
 | Outages | Low | Critical services come back in time | Each tier’s times ([Technology 3](../docs/technology.md#3-recovery-tiers)), and the tolerance levels in [Risk 6](critical-operations.md#6-critical-operations) | [RISK-02](risks.md#risk-02) | Not known. No recovery test is recorded ([GEX-17](exceptions.md#gex-17)) |
 | Change | Moderate | Worth taking if it’s tested and can be undone | No go-live with a must-fix condition open | [RISK-02](risks.md#risk-02) | Not known. Nothing is live on the platform, and changes to the 18 systems in use haven’t been checked |
 | Service providers | Low | A supplier is checked first, and can be left | No critical workload without a tested exit plan ([STD-042.2](../standards/std-042-supplier-risk.md)) | [RISK-03](risks.md#risk-03) | **No.** No exit plan is tested ([GEX-06](exceptions.md#gex-06)) |
