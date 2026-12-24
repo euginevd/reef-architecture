@@ -7,7 +7,7 @@
   <text x="40" y="134.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Why</text>
   <rect x="128" y="60" width="592" height="36" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
   <text x="144" y="82.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">1. Law</text>
-  <text x="272" y="82" font-size="11.5" text-anchor="start" fill="#57606A">Protect personal information properly. It doesn’t say to keep it in Australia</text>
+  <text x="272" y="82" font-size="11.5" text-anchor="start" fill="#57606A">Protect personal information properly</text>
   <rect x="128" y="112" width="592" height="36" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
   <text x="144" y="134.5" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">2. Risk</text>
   <text x="272" y="134" font-size="11.5" text-anchor="start" fill="#57606A">Customer data is stolen, leaked or mixed between companies</text>
