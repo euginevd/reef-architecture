@@ -14,7 +14,7 @@ How the group picks a supplier, runs it and leaves it. Banks call the whole run 
 | 6. Running | Watch the service, the risks and the contract, and check again when any of them changes | Relationship owner | Reports, and an updated register |
 | 7. Exit | Move the work, get the data back or destroyed, and shut off access | Relationship owner | Proof that it’s done, and what was learnt |
 
-- **Size it:** a small, low-risk buy can skip the tender and compare a few quotes. A material service provider takes every step.
+- **Size it:** [Approvals](approvals.md) says which path a buy takes. The short path skips the tender, the middle one takes two or three quotes, and a material service provider always takes the full path.
 - **Criteria first:** the weights are set before anyone reads an answer, and scorers declare any conflict of interest.
 - **Exit starts early:** the plan is written before the contract is signed, and tested while the service runs ([STD-043](../standards/std-043-exit-planning.md)).
 

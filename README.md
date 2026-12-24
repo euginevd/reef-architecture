@@ -61,6 +61,7 @@ The [context](docs/context.md) has the full picture, with the group’s goals an
 | Designing a solution | [Vision](docs/vision.md), the [standards](docs/standards.md), [Technology](docs/technology.md) and the [reference designs](reference) |
 | In risk or audit | [policies/](policies/README.md), [risk/](risk/strategy.md) and [compliance/](compliance/rules.md), then [Assurance](docs/assurance.md) |
 | In security | [POL-001](policies/pol-001-information-security.md), then [Security](docs/security.md), the [standards](docs/standards.md), [Compliance 5](compliance/testing.md#5-testing) and [Assurance 10](docs/assurance.md#10-foundations) |
+| Holding an idea, or something to buy | [Approvals](docs/approvals.md), for which path it takes and who says yes |
 | Starting a project | [templates/](templates/README.md) |
 | Planning what to build | [Business](docs/business.md), [Application](docs/application.md) and [Roadmap](docs/roadmap.md) |
 | A coding agent | [AGENTS.md](AGENTS.md) |
@@ -76,7 +77,7 @@ The [context](docs/context.md) has the full picture, with the group’s goals an
 <details>
 <summary><b>From a law to its proof</b></summary>
 
-Security starts from what the business needs. Every control traces back to a risk or goal, through a requirement, and ends in proof.
+[One rule, followed to its proof](docs/example.md) is the quickest way to see how it all fits, with real code and documents. Security starts from what the business needs. Every control traces back to a risk or goal, through a requirement, and ends in proof.
 
 <p align="center">
   <img src="docs/images/security-layers.svg" alt="Every control traces back to a business risk" width="100%">
@@ -126,7 +127,8 @@ A supplier is checked before it’s signed, watched while it runs, and can alway
 | [standards/](standards) | 50 rules every company and project follows, security included, one file each. [docs/standards.md](docs/standards.md) lists them by section |
 | [patterns/](patterns) | Approved ways to do something, one file each. There’s one so far |
 | [reference/](reference) | Reference designs to copy from, each with its diagram |
-| [designs/](designs) | The group’s own designs, one page each: scams, open banking, card data, laptops and phones, the underwriter, and hospitals and Medicare |
+| [designs/](designs) | The group’s own designs, one page each: scams, open banking, card data, laptops and phones, the underwriter, hospitals and Medicare, customer channels and the back office |
+| [platforms/](platforms) | How each shared service works across the group: [cloud](platforms/cloud.md), [identity](platforms/identity.md), [network](platforms/network.md), [keys](platforms/keys.md), [monitoring](platforms/monitoring.md), [backup](platforms/backup.md), [delivery](platforms/delivery.md) and [operations](platforms/operations.md) |
 | [systems/](systems) | One file for each system Reef runs |
 | [decisions/](decisions/README.md) | Group-wide decisions, numbered, with why |
 | [docs/](docs) | The architecture, background and roles |

@@ -1,0 +1,38 @@
+# Monitoring
+
+How the group sees trouble, and who acts on it. **Owner:** CISO for security, and head of cloud for health. **Run by:** security operations, and the platform team.
+
+*landing-zones is code only, so nothing here is connected to a live cloud yet.*
+
+![Every alert ends in one place, and a person acts on it](../docs/images/monitoring.svg)
+
+| Tool | Its one job | Where it reaches |
+| --- | --- | --- |
+| Microsoft Sentinel | Where every security alert ends up | Sign-ins, clouds, firewalls and laptops |
+| Wiz | Finds weak spots in the clouds before an attacker does, and ranks them. It’s the group’s cloud-native application protection platform (CNAPP) | All three clouds, and code before it ships |
+| Cortex XDR | Watches a machine for an attack, and can cut it off | Servers everywhere, and laptops ([design](../designs/devices.md)) |
+| Qualys | Finds missing patches | Servers in the data centres and the clouds |
+| Datadog | Shows whether apps are healthy. It isn’t for security | The platform and every app on it |
+
+**How they fit together:** the clouds’ own security services, Cortex XDR and the firewalls send alerts to Sentinel, where a person looks at them. Wiz and Qualys find things to fix before anything goes wrong. Those go to the team that owns the system, as a ServiceNow ticket with a date from [STD-049](../standards/std-049-vulnerability-management.md).
+
+**The security operations centre** (*proposed*):
+
+- **Weekdays:** a small team in the group watches Sentinel and owns every incident.
+- **Nights and weekends:** a managed provider watches, and rings the group’s person on call. None is named or picked. It would go through the [third-party lifecycle](../docs/third-party-lifecycle.md), then on the register ([Risk 7](../risk/service-providers.md#7-service-providers)).
+- **In Australia only:** the provider’s people work here, because the security logs are Confidential and nobody overseas can read those ([decision 0081](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0081-overseas-access.md)). Customer data is masked before they see it ([STD-012](../standards/std-012-restricted-group-access.md)).
+
+| From alert to incident | Who |
+| --- | --- |
+| 1. An alert lands in Sentinel | Nobody has to do anything |
+| 2. Someone checks it. A false alarm is closed with a reason | Whoever is on shift |
+| 3. A real one becomes an incident in ServiceNow, with a severity | Whoever is on shift |
+| 4. Contain it first, and copy the evidence | Security operations leads, with the platform team |
+| 5. Decide whether a regulator has to know, and tell them in time ([Compliance 3](../compliance/deadlines.md#3-deadlines)) | CISO and the company’s risk team |
+| 6. Review it within five working days ([STD-040](../standards/std-040-incident-response.md)) | Security operations |
+
+- **A project gets:** alerts, health dashboards and scanning from its first day.
+- **Rules:** [STD-012](../standards/std-012-restricted-group-access.md), [STD-038](../standards/std-038-immutable-logging.md) to [STD-040](../standards/std-040-incident-response.md), and [STD-049](../standards/std-049-vulnerability-management.md).
+- **Detail:** [spec/tooling 3](https://github.com/euginevd/landing-zones/blob/main/docs/spec/tooling.md#3-security) and [runbooks/incident-response](https://github.com/euginevd/landing-zones/blob/main/docs/runbooks/incident-response.md) in landing-zones.
+- **Not there yet:** Wiz is still to be switched on, and alerts from AWS and Microsoft Defender don’t reach Sentinel ([Assurance 10](../docs/assurance.md#10-foundations)).
+- **Not known yet:** how fast each kind of alert has to be picked up, and how many people the team has.

@@ -19,6 +19,7 @@ How a Reef Bank customer shares their data with another company, such as a budge
 
 - **Recovery tier:** Important, the same as Customer records.
 - **Where it runs:** on the landing zone in AWS, from the [web app reference design](../reference/web-app.md).
+- **The app and its sign-in:** in [Customer channels](channels.md).
 - **Build or buy:** not picked. It goes through the [third-party lifecycle](../docs/third-party-lifecycle.md), so no product is named and it isn’t in [systems/](../systems) yet.
 - **The bank only shares.** It doesn’t collect data from other banks, which would need its own accreditation.
 - **Not a way round the group’s rules:** UnderCover and Health Assist still go through an approved interface ([PAT-001](../patterns/pat-001-share-through-one-approved-interface.md)).
