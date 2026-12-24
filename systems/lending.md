@@ -7,5 +7,6 @@ lifecycle: in use
 runs-on: The group’s data centres
 data-class: Restricted
 recovery-tier: Important
-yearly-cost:
+yearly-cost: 9000000
+end-of-life: 2030-06-30
 ---

@@ -7,7 +7,8 @@ lifecycle: in use
 runs-on: The group’s data centres, behind Cloudflare
 data-class: Restricted
 recovery-tier: Critical
-yearly-cost:
+yearly-cost: 12000000
+end-of-life: 2030-12-31
 ---
 
 The bank’s app and website.

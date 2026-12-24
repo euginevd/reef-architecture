@@ -1,0 +1,14 @@
+---
+name: front-door
+code:
+company: Made-up Co
+owner:
+lifecycle: in use
+runs-on: The office
+data-class: Internal
+recovery-tier:
+yearly-cost: 1200
+end-of-life: 2030-06
+---
+
+Lets people in.

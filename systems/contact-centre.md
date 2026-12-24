@@ -7,7 +7,8 @@ lifecycle: in use
 runs-on: Bought as a service, in Australia
 data-class: Restricted, health
 recovery-tier: Important
-yearly-cost:
+yearly-cost: 5000000
+end-of-life: 2029-12-31
 ---
 
 One service, with a separate area for each company.

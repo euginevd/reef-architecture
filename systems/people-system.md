@@ -7,7 +7,8 @@ lifecycle: in use
 runs-on: Bought as a service, in Australia
 data-class: Confidential
 recovery-tier: Important
-yearly-cost:
+yearly-cost: 3000000
+end-of-life: 2029-12-31
 ---
 
 Staff records and payroll.

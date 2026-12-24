@@ -7,7 +7,8 @@ lifecycle: being built
 runs-on: Landing zone, AWS
 data-class: Restricted, tipping-off
 recovery-tier: Important
-yearly-cost:
+yearly-cost: 194400
+end-of-life: 2027-09-22
 ---
 
 Agents that triage money laundering alerts, with an analyst deciding each one.
