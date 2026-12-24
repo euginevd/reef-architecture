@@ -2,7 +2,7 @@
 
 Everything on this page is a proposal until Eugine agrees to it. It’s the only list, so other pages don’t repeat the mark. Anything not here was agreed, or is a fact from somewhere else.
 
-**Needs a decision first:** the [risk appetite](../risk/appetite.md) and the [risk levels](../risk/strategy.md#3-levels), the [tolerance levels](../risk/critical-operations.md), [GEX-01](../risk/exceptions.md#gex-01), [the 2027 plan](../compliance/plan.md) and [DEC-34](../decisions/dec-34-customer-signin.md).
+**Needs a decision first:** the [risk appetite](../risk/appetite.md) and the [risk levels](../risk/strategy.md#3-levels), the [tolerance levels](../risk/critical-operations.md), [GEX-01](../risk/exceptions.md#gex-01) and [the 2027 plan](../compliance/plan.md).
 
 **Rules**
 
@@ -30,7 +30,7 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 - **Platforms:** [delivery](../platforms/delivery.md) and [operations](../platforms/operations.md) as areas of their own, the owner of the [AI](../platforms/ai.md), [data](../platforms/data.md) and [integration](../platforms/integration.md) pages, the size and speed of the [security operations centre](../platforms/monitoring.md) and what it has to catch, the [backup](../platforms/backup.md) of the three bought services, and Microsoft Intune.
 - **Systems:** the owners, tiers, names, costs, dates and plans, apart from what the three solutions’ own docs set. The classes of Microsoft 365, ServiceNow and GitHub.
 - **Data and connections:** the data model, core banking holding loan accounts, the retention table where no law sets it, the class and tier of the shared platforms, the data owners, which system holds what, and the interface list.
-- **Decisions:** the numbers, the owners, and how long each is good for. All of [DEC-34](../decisions/dec-34-customer-signin.md). The reasons, what was turned down and the downsides in [DEC-26](../decisions/dec-26-api-gateway.md) to [DEC-33](../decisions/dec-33-aws-reasons.md), and the reasons in [DEC-06](../decisions/dec-06-ai-models.md), [DEC-11](../decisions/dec-11-arch-desk.md) and [DEC-25](../decisions/dec-25-master-copy.md), and in the older records DEC-03, 07, 08, 09, 10 and 13.
+- **Decisions:** the numbers, the owners, and how long each is good for. The reasons, what was turned down and the downsides in [DEC-26](../decisions/dec-26-api-gateway.md) to [DEC-34](../decisions/dec-34-customer-signin.md), and the reasons in [DEC-06](../decisions/dec-06-ai-models.md), [DEC-11](../decisions/dec-11-arch-desk.md) and [DEC-25](../decisions/dec-25-master-copy.md), and in the older records DEC-03, 07, 08, 09, 10 and 13.
 
 **How the group runs it**
 
