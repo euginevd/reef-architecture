@@ -1,0 +1,14 @@
+name: Change
+description: Add or change a policy, standard, pattern, blueprint, design or page.
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What should change, description: "And which files or IDs it touches." }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: Why, description: "The law, risk, decision or finding behind it." }
+    validations: { required: true }
+  - type: textarea
+    id: affects
+    attributes: { label: What it affects, description: "The rules, systems and companies that depend on it." }

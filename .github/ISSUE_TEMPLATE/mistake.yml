@@ -1,0 +1,17 @@
+name: Mistake
+description: Something here is wrong, out of date or doesn't match another page.
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. If you've found a credential or a real person's details, say that you've found one, but leave out what it is and where."
+  - type: input
+    id: where
+    attributes: { label: Page or ID, description: "For example docs/security.md or STD-003." }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What's wrong, description: "And what it should say, if you know." }
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes: { label: Source, description: "The law, standard or page that shows it." }
