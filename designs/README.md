@@ -6,7 +6,7 @@ None of these designs has been built, tested or approved. Nobody has agreed to t
 
 ![A design is approved twice, then kept up to date](../docs/images/design-loop.svg)
 
-## The twelve designs here
+## The thirteen designs here
 
 | Design | What it shows | Owner |
 | --- | --- | --- |
@@ -20,6 +20,7 @@ None of these designs has been built, tested or approved. Nobody has agreed to t
 | [Moving the data warehouse](warehouse.md) | How the bank’s reports get to the data platform | Reef Bank’s head of data |
 | [Open banking](sharing.md) | How a customer shares their data with another company | Reef Bank’s head of customer operations |
 | [Replacing core banking](core-banking.md) | How the bank’s biggest old system goes, one product at a time | Reef Bank’s head of banking operations |
+| [Replacing Payments and cards](payments.md) | How the bank’s payments move, one kind at a time | Reef Bank’s head of payments |
 | [Scams](scams.md) | How the bank stops a scam payment, or gets it back | Reef Bank’s head of financial crime |
 | [UnderCover and its underwriter](underwriter.md) | What goes between the seller and the insurer | UnderCover’s head of claims operations |
 

@@ -29,7 +29,7 @@ Every risk goes round the same seven steps ([the picture](README.md)):
 
 ## 3. Levels
 
-The level depends on how much harm the risk could do to customers, money or services. A bigger risk needs a more senior person to accept it. Inherent risk is the level before any controls, and residual risk is what’s left once they work. The residual one is what gets accepted.
+The level depends on how much harm the risk could do to customers, money or services. A bigger risk needs a more senior person to accept it. Inherent risk is the level before any controls, and residual risk is what’s left once they work. The residual one is what gets accepted. Eugine agreed to these four levels on 24 December 2026, as this repo’s owner. No board has approved them.
 
 | Level | Customers harmed | Money lost | Critical operation down | Who accepts it |
 | --- | --- | --- | --- | --- |

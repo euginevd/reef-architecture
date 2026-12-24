@@ -12,11 +12,11 @@
 
 ## Standard
 
-[STD-026.2](../../standards/std-026-agent-ownership.md): every agent is risk-rated and in the inventory. [STD-042.1](../../standards/std-042-supplier-risk.md): the model risk committee assesses each AI model before anyone uses it. [STD-029.1](../../standards/std-029-approved-models.md): agents use “only the models on the approved list”.
+[STD-026.1](../../standards/std-026-agent-ownership.md): every agent has a named business owner and model owner. [STD-026.2](../../standards/std-026-agent-ownership.md): every agent is risk-rated and in the inventory. [STD-042.1](../../standards/std-042-supplier-risk.md): the model risk committee assesses each AI model before anyone uses it. [STD-029.1](../../standards/std-029-approved-models.md): agents use “only the models on the approved list”.
 
 ## Why
 
-Nobody rated the two agents when they were brought in. The models on the [allowed list](../../docs/technology.md#2-ai-models) were checked for where they run, and not for risk. No committee has met.
+Nobody rated the two agents when they were brought in. The models on the [allowed list](../../docs/technology.md#2-ai-models) were checked for where they run, and not for risk. No committee has met, and nobody has named a model owner for any AI system.
 
 ## Risk
 
@@ -30,7 +30,7 @@ Code with a hole or a secret in it gets through, or private code goes where it s
 
 ## End date
 
-30 June 2027. The owner finds out what they can reach by 31 January, and takes away what they don’t need. The model risk committee rates the models at its first meeting, by 28 February, then both agents ([AIS-05](../ai-systems.md#ais-05)).
+30 June 2027. Each business owner names a model owner by 28 February. The chief information officer finds out what the two agents can reach by 31 January, and takes away what they don’t need. The model risk committee rates the models at its first meeting, by 28 February, then both agents ([AIS-05](../ai-systems.md#ais-05)).
 
 ## Who agreed
 

@@ -26,7 +26,7 @@ Each supplier keeps its own service running. That doesn’t help if someone dele
 | GitHub | Repos, with pull requests | Issues, permissions and secrets, so those need an export of their own | Every day |
 | Health Assist’s member system, claims system and app, the contact centre, and the finance and people systems | Records, as an export the supplier sends | Not known. Nobody has asked the suppliers | Every day, if they can |
 
-- **What a daily copy can lose:** up to a day. Health Assist’s claims are allowed four hours, so [GEX-15](../risk/exceptions.md#gex-15) asks its board to decide.
+- **What a daily copy can lose:** up to a day, for data someone deletes or if the supplier is lost. An outage relies on the supplier’s own recovery, which nobody has checked against [the tiers](../docs/technology.md#3-recovery-tiers). Health Assist’s claims are allowed four hours, so [GEX-15](../risk/exceptions.md#gex-15) asks its board to decide.
 - **The tool:** Commvault, which says it covers the first three. The rest need an export.
 - **Out of the supplier’s reach:** the copies go to a locked vault in a separate AWS account in Sydney, with a second copy in Melbourne. The keys are the group’s, no supplier has a sign-in there, and nobody can shorten the time a copy is kept.
 - **Kept for:** 35 days of daily copies, then monthly ones for a year.

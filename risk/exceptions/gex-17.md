@@ -33,7 +33,7 @@ Sydney’s data centre is lost, and payments are down for longer than the four h
 
 ## Who agreed
 
-Nobody yet. The architecture review board approves it, and each company’s board agrees to the plan, because it’s Too high.
+Nobody yet. The group risk committee approves it, because the owner’s staff sit on the review board. Each company’s board agrees to the plan, because it’s Too high.
 
 ## What’s left
 

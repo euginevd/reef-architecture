@@ -2,7 +2,7 @@
 
 Everything on this page is a proposal until Eugine agrees to it. It’s the only list, so other pages don’t repeat the mark. Anything not here was agreed, or is a fact from somewhere else.
 
-**Needs a decision first:** the [risk appetite](../risk/appetite.md) and the [risk levels](../risk/strategy.md#3-levels), the [tolerance levels](../risk/critical-operations.md), [GEX-01](../risk/exceptions.md#gex-01) and [the 2027 plan](../compliance/plan.md).
+**Needs a decision first:** the [risk appetite](../risk/appetite.md), [GEX-01](../risk/exceptions.md#gex-01) for aml-agents and travel-claims, and [the 2027 plan](../compliance/plan.md).
 
 **Rules**
 
@@ -14,8 +14,8 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 
 **Risk and compliance**
 
-- **Registers:** the IDs, owners and levels in [Risk 4](../risk/risks.md#4-risks), which seven are the top risks, how bad each level is and the rule on broken limits in [Risk 3](../risk/strategy.md#3-levels), the limits in [Risk 2](../risk/appetite.md#2-appetite) and what its last seven appetites mean, the tolerance levels in [Risk 6](../risk/critical-operations.md#6-critical-operations).
-- **Exceptions:** every draft, with its owner, what lowers the risk, and its end date. So is who approves each kind of exception.
+- **Registers:** the IDs, owners and levels in [Risk 4](../risk/risks.md#4-risks), which seven are the top risks, the limits in [Risk 2](../risk/appetite.md#2-appetite) and what its last seven appetites mean.
+- **Exceptions:** every draft, apart from [GEX-01](../risk/exceptions.md#gex-01) for this repo, with its owner, what lowers the risk, and its end date. So is who approves each kind of exception.
 - **Incidents:** everything in [Incidents](../risk/incidents.md) that a law doesn’t set, and the clean servers and three-day aim in [Backup](../platforms/backup.md).
 - **AI ratings:** the [three levels, and how the model risk committee works](../risk/ai-systems.md#how-theyre-rated).
 - **Suppliers:** which ones are material, and the order to assess them.

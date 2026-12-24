@@ -16,7 +16,7 @@ How Reef Bank moves off its core banking system before support ends on 30 June 2
 | 6. Switch it off there | That product closes in the old system, and the next one starts | Nothing has read it there for a month |
 | 7. The last one | The old system is switched off, and its records are kept for as long as the law asks | By June 2031 |
 
-**The order,** simplest first: term deposits, savings, everyday accounts, then loan accounts. Payments moves on its own plan.
+**The order,** simplest first: term deposits, savings, everyday accounts, then loan accounts. Payments moves on [its own plan](payments.md).
 
 - **One master at a time:** every account is owned by one system, and a table says which. Money never moves in both.
 - **Going back:** a group can return to the old system until its product closes there. Going back is rehearsed.

@@ -32,7 +32,7 @@ In an incident, nobody can tell quickly what a server belongs to. **Medium.**
 
 ## Who agreed
 
-Nobody yet. The architecture review board approves it, and the business owner accepts what’s left.
+Nobody yet. The group risk committee approves it, because the owner’s staff sit on the review board. The business owner accepts what’s left.
 
 ## What’s left
 

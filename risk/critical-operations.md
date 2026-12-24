@@ -2,7 +2,7 @@
 
 ## 6. Critical operations
 
-The work each company can’t stop for long, and what it relies on. CPS 230 names most of these for a bank and a health insurer. Each company’s board sets three tolerance levels for each one: the longest it can be down, the most data it can lose and the least service it keeps up. No board has set the ones here.
+The work each company can’t stop for long, and what it relies on. CPS 230 names most of these for a bank and a health insurer. Each company’s board sets three tolerance levels for each one: the longest it can be down, the most data it can lose and the least service it keeps up. Eugine agreed to the ones here on 24 December 2026, as this repo’s owner. No board has set them.
 
 | ID | Company | Operation | Systems | Tier | Longest down | Most data lost | Least service |
 | --- | --- | --- | --- | --- | --- | --- | --- |

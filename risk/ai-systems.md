@@ -12,7 +12,7 @@ Every AI system the group builds or uses. The agent inventory in ServiceNow has 
 | <a id="ais-04"></a>AIS-04 | arch-desk | Group | Enterprise architect | Reviews designs against the group’s rules | Every design, signed by a named architect |  | Being built |
 | <a id="ais-05"></a>AIS-05 | GitHub Copilot and Claude Code | Group | Chief information officer | Write code | Every change, before it merges, except in the repos [GEX-01](exceptions.md#gex-01) covers. Not rated or approved yet ([GEX-12](exceptions.md#gex-12)) |  | In use |
 
-- **Model owners:** [STD-026.1](../standards/std-026-agent-ownership.md) asks for one each, and none is named. Each business owner names theirs by 28 February 2027.
+- **Model owners:** [STD-026.1](../standards/std-026-agent-ownership.md) asks for one each, and none is named ([GEX-12](exceptions.md#gex-12)). Each business owner names theirs by 28 February 2027.
 - **Models:** the allowed list is in [Technology 2](../docs/technology.md#2-ai-models).
 - **Approval:** the model risk committee hasn’t approved any of these, because no committee has met.
 - **Hidden AI:** a bought product with AI switched on inside it belongs here too. None is recorded yet. Every supplier is asked by 30 June 2027 ([Live systems](../compliance/baseline.md)).
