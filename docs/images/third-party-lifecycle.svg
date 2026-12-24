@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 358" width="760" height="358" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">A supplier is checked before it’s signed, watched while it runs, and can always be left</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8C959F"/></marker></defs>
+  <rect width="760" height="358" rx="8" fill="#FFFFFF"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#1F2328">A supplier is checked before it’s signed, watched while it runs, and can always be left</text>
+  <rect x="24" y="48" width="712" height="140" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="40" y="71" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Choose</text>
+  <rect x="24" y="226" width="528" height="108" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="536" y="249" font-size="13" font-weight="600" text-anchor="end" fill="#1F2328">Run and leave</text>
+  <rect x="576" y="226" width="160" height="108" rx="8" fill="#EEF1F4" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="592" y="249" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Commit</text>
+  <rect x="40" y="82" width="152" height="60" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="116" y="109" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">1. Requirements</text>
+  <text x="116" y="126" font-size="11.5" text-anchor="middle" fill="#57606A">Requirements document</text>
+  <rect x="216" y="82" width="152" height="60" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="292" y="109" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">2. Tender</text>
+  <text x="292" y="126" font-size="11.5" text-anchor="middle" fill="#57606A">Answers to the RFP</text>
+  <rect x="392" y="82" width="152" height="60" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="468" y="109" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">3. Scoring</text>
+  <text x="468" y="126" font-size="11.5" text-anchor="middle" fill="#57606A">Scoring sheet</text>
+  <rect x="568" y="82" width="152" height="60" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <text x="644" y="109" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">4. Risk check</text>
+  <text x="644" y="126" font-size="11.5" text-anchor="middle" fill="#57606A">Risk assessment</text>
+  <path d="M192 112H216" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M368 112H392" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M544 112H568" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <rect x="592" y="260" width="128" height="60" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="656" y="280" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">5. Sign-off</text>
+  <text x="656" y="297" font-size="11.5" text-anchor="middle" fill="#57606A">Contract and</text>
+  <text x="656" y="312" font-size="11.5" text-anchor="middle" fill="#57606A">exit plan</text>
+  <rect x="304" y="260" width="232" height="60" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="420" y="287" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">6. Running</text>
+  <text x="420" y="304" font-size="11.5" text-anchor="middle" fill="#57606A">Register</text>
+  <rect x="40" y="260" width="232" height="60" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="156" y="287" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">7. Exit</text>
+  <text x="156" y="304" font-size="11.5" text-anchor="middle" fill="#57606A">Data returned</text>
+  <path d="M696 142V260" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M592 290H536" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M304 290H272" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M116 260V142" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <path d="M610 142V160H468V142" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
+  <text x="539" y="176" font-size="11.5" text-anchor="middle" fill="#57606A">No, try the next one</text>
+  <text x="126" y="211" font-size="11.5" text-anchor="start" fill="#57606A">Still needed?</text>
+</svg>

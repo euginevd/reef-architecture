@@ -54,7 +54,7 @@ The platform builds the second region for the top two tiers, and each team prove
 
 What the fictional group already runs, which is its current state. The main systems in each company are in [Application 1](application.md#1-application-portfolio).
 
-- **Data centres:** Sydney and Melbourne, active and standby. The bank’s systems of record and UnderCover’s policy system run here, and so do the Thales key modules. Health Assist has nothing here.
+- **Data centres:** Sydney and Melbourne, active and standby. The bank’s systems of record and UnderCover’s policy system run here, and so do the Thales key modules. Health Assist has nothing here: its own systems are bought as a service.
 - **Cloud:** the landing zone, with AWS carrying most of it.
 - **Staff systems:** Entra ID for sign-in, Microsoft 365, ServiceNow and GitHub, all as a service. Microsoft Sentinel runs in Azure.
 - **Material service providers:** their register is in [Risk 7](../risk/service-providers.md#7-service-providers).
