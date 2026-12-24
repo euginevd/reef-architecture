@@ -31,6 +31,7 @@ POLICY_KEYS = ["id", "name", "owner", "approver", "version", "status", "approved
 POLICY_STATUSES = {"draft", "in use", "approved"}
 POLICY_PARTS = ["Purpose", "Covers", "We commit to", "Answers to", "Risks", "Standards"]
 DATE = r"\d{4}-\d{2}-\d{2}"
+LEVELS = ("Designed", "In code", "Tested with mocks", "Proven live", "None")
 NOTHING = {"", "nothing", "nothing here", "none"}  # an obligation with this in "What covers it" needs a gap
 MOVED_FORM = "risk-acceptance.md"  # a pointer to the form it joined
 HEADINGS = "scripts/headings.txt"
@@ -467,20 +468,35 @@ class Repo:
         """Each obligation names what covers it, or its gap. Each gap is in the plan."""
         page = self.root / "compliance/obligations.md"
         plan = self.root / "compliance/plan.md"
-        found = False
+        # One duty can have a row in more than one table, so put its rows together first.
+        duties = {}
         for headings, rows in tables(page.read_text(encoding="utf-8")) if page.exists() else []:
-            if "What covers it" not in headings or "Gap" not in headings:
-                continue
-            for row in rows:
-                found = True
-                cells = dict(zip(headings, row))
-                if cells["What covers it"].lower() in NOTHING and cells.get("Gap", "").lower() in NOTHING:
-                    self.problem("obligations", page, f"{row[0]} names nothing that covers it, and no gap")
-                gap = cells.get("Gap", "").lower()
-                if plan.exists() and gap not in NOTHING | {"none in the design"} and f"[{plain(row[0])}](" not in plan.read_text(encoding="utf-8"):
-                    self.problem("obligations", plan, f"{plain(row[0])} has a gap, and isn't in the plan")
-        if not found:
+            if "What covers it" in headings or "Gap" in headings:
+                for row in rows:
+                    duties.setdefault(row[0], {}).update(zip(headings, row))
+        planned = plan.read_text(encoding="utf-8") if plan.exists() else None
+        for duty, cells in duties.items():
+            covers, gap = cells.get("What covers it", "").lower(), cells.get("Gap", "").lower()
+            if covers in NOTHING and gap in NOTHING:
+                self.problem("obligations", page, f"{duty} names nothing that covers it, and no gap")
+            if planned is not None and gap not in NOTHING | {"none in the design"} and f"[{duty}](" not in planned:
+                self.problem("obligations", plan, f"{duty} has a gap, and isn't in the plan")
+        if not duties:
             self.problem("obligations", "compliance/obligations.md", "has no obligations")
+
+    def evidence(self):
+        """Every Evidence column starts with one of the four levels in Assurance 2, or None."""
+        for page in self.pages:
+            if self.name(page).split("/")[0] not in ("docs", "risk", "compliance"):
+                continue
+            for headings, rows in tables(page.read_text(encoding="utf-8")):
+                # In the first column it's the name of a row, not how far something has got.
+                if "Evidence" not in headings[1:]:
+                    continue
+                column = headings.index("Evidence", 1)
+                for row in rows:
+                    if len(row) > column and not re.match(rf"(?:{'|'.join(LEVELS)})\b", row[column]):
+                        self.problem("evidence", page, f"{row[0]} has the evidence {row[column]!r}, which isn't one of the levels")
 
     def testing(self):
         """Each standard is on the testing page, with its test or as one that has none."""
@@ -629,6 +645,7 @@ CHECKS = {
     "registers": Repo.registers_check,
     "exceptions": Repo.exceptions,
     "obligations": Repo.obligations,
+    "evidence": Repo.evidence,
     "testing": Repo.testing,
     "designs": Repo.designs,
     "templates": Repo.templates_check,

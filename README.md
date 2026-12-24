@@ -11,7 +11,7 @@
 A living, end-to-end enterprise security architecture reference, built around a fictional Australian financial group. Rules trace back to the risk or legal duty behind them, and forward to their evidence, or the gap where there’s none yet.
 
 - **For enterprise security architects:** principles, standards, patterns and blueprints, each traced to a business risk. Start with [Security](docs/security.md), then the [standards](docs/standards.md) and [blueprints](blueprints/README.md).
-- **For GRC leads:** risks and legal duties, each with an owner, a control, its proof and its gaps. Start with the [top risks](risk/risks.md), then the [obligations](compliance/obligations.md) and the [2027 plan](compliance/plan.md).
+- **For GRC leads:** risks and legal duties, each with an owner, a control, its proof and its gaps. Start with [risk on a page](risk/posture.md), then the [obligations](compliance/obligations.md) and the [2027 plan](compliance/plan.md).
 
 ## Architecture library
 
@@ -105,25 +105,4 @@ A real group would keep a library like this private, because it lists what isn�
 
 </details>
 
-## Architecture governance and change control
-
-Every change is a pull request, and the checks run before it merges.
-
-<details>
-<summary><b>How to change a rule</b></summary>
-
-1. **Assess the impact** with the [impact list](docs/requirements.md#2-impact-assessment).
-2. **Edit or add the file** in the [rule format](AGENTS.md#rule-files). An ID never changes, and is never used twice.
-3. **Run the checks.** They need Python and nothing else:
-
-   ```sh
-   python3 scripts/check.py
-   ```
-
-4. **Open a pull request.** The enterprise architect stands in for every owner, but can’t sign an exception they own or accept a company’s risk.
-
-Coding agents read [AGENTS.md](AGENTS.md) first.
-
-</details>
-
-<sub>The method behind it: [Enterprise security architecture handbook](https://arcvault.com.au/resources/enterprise-security-architecture/)</sub>
+<sub>The method behind it: [Enterprise security architecture handbook](https://arcvault.com.au/resources/enterprise-security-architecture/) · [Changing something here](AGENTS.md)</sub>

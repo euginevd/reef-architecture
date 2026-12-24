@@ -4,19 +4,38 @@ One page for the group risk committee every quarter, then the group board. Each 
 
 **Quarter:** starting count, 24 December 2026 · **Prepared by:** nobody yet, the chief risk officer’s job · **Seen by the committee on:** not yet
 
-| Measure | Owner | Target | Where the number comes from | This quarter | Last quarter |
-| --- | --- | --- | --- | --- | --- |
-| Risks above the appetite | Chief risk officer | None without a fix under way | [Risk register](risks.md) | 7: customer data, service outages, third parties, model risk, a missed obligation, financial crime and cyber attack | No report |
-| Limits in [the appetite](appetite.md) that are broken | Chief risk officer | None | The last column of the appetite | 4 of 11, with 6 not known | No report |
-| Must rules broken with no exception in date | Enterprise architect | None | [Exceptions](exceptions.md) | 21 listed there, and none signed | No report |
-| Exceptions past their end date | Enterprise architect | None | [Exceptions](exceptions.md) | None signed, so none has ended | No report |
-| Security holes fixed on time | CISO | 95% | Qualys and Wiz, against the [fix times](../docs/standards.md#fix-times) | Not measured | No report |
-| Serious incidents, and how fast critical alerts are picked up | CISO | Every critical alert within 15 minutes | ServiceNow and Microsoft Sentinel | Not measured | No report |
-| Regulator deadlines met | Chief risk officer | All | [Deadlines](../compliance/deadlines.md) and ServiceNow | Not measured | No report |
-| Recovery tests passed | Chief information officer | All, on time for their tier | Dated test results | None recorded | No report |
-| Material suppliers assessed, and their exit plans tested | Chief risk officer | All | [Service providers](service-providers.md) | 0 of 24 | No report |
-| AI systems approved before use | Chief risk officer | All | [AI systems](ai-systems.md) | 0 of 5 | No report |
-| Staff with security training up to date | Head of people | 95% | People system | Not measured | No report |
+| Measure | Target | This quarter | Last quarter |
+| --- | --- | --- | --- |
+| Risks above the appetite | None without a fix under way | 7: customer data, service outages, third parties, model risk, a missed obligation, financial crime and cyber attack | No report |
+| Limits in [the appetite](appetite.md) that are broken | None | 4 of 11, with 6 not known | No report |
+| Must rules broken with no exception in date | None | 21 listed there, and none signed | No report |
+| Exceptions past their end date | None | None signed, so none has ended | No report |
+| Security holes fixed on time | 95% | Not measured | No report |
+| Serious incidents, and how fast critical alerts are picked up | Every critical alert within 15 minutes | Not measured | No report |
+| Regulator deadlines met | All | Not measured | No report |
+| Recovery tests passed | All, on time for their tier | None recorded | No report |
+| Material suppliers assessed, and their exit plans tested | All | 0 of 24 | No report |
+| AI systems approved before use | All | 0 of 5 | No report |
+| Staff with security training up to date | 95% | Not measured | No report |
+
+<details>
+<summary><b>Who owns each measure, and where its number comes from</b></summary>
+
+| Measure | Owner | Where the number comes from |
+| --- | --- | --- |
+| Risks above the appetite | Chief risk officer | [Risk register](risks.md) |
+| Limits in [the appetite](appetite.md) that are broken | Chief risk officer | The last column of the appetite |
+| Must rules broken with no exception in date | Enterprise architect | [Exceptions](exceptions.md) |
+| Exceptions past their end date | Enterprise architect | [Exceptions](exceptions.md) |
+| Security holes fixed on time | CISO | Qualys and Wiz, against the [fix times](../docs/standards.md#fix-times) |
+| Serious incidents, and how fast critical alerts are picked up | CISO | ServiceNow and Microsoft Sentinel |
+| Regulator deadlines met | Chief risk officer | [Deadlines](../compliance/deadlines.md) and ServiceNow |
+| Recovery tests passed | Chief information officer | Dated test results |
+| Material suppliers assessed, and their exit plans tested | Chief risk officer | [Service providers](service-providers.md) |
+| AI systems approved before use | Chief risk officer | [AI systems](ai-systems.md) |
+| Staff with security training up to date | Head of people | People system |
+
+</details>
 
 **In words:**
 

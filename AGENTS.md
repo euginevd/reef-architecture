@@ -183,7 +183,7 @@ Then it says what was chosen, and why. The status is draft, accepted, replaced o
 One SVG file each in docs/images/, shown on at least one page with alt text that says the point it makes. One look for all of them:
 
 - **Shapes:** a rounded box is a part, a tinted frame is a group, and an arrow shows which way something goes. A blue box is the part the picture is about.
-- **Colours:** grey lines, dark text and one blue, on the file’s own light background, so it reads the same in GitHub’s dark mode. A loop of steps also tints each box by who does it, and names them in the box.
+- **Colours:** grey lines, dark text and one blue, on the file’s own light background, so it reads the same in GitHub’s dark mode. A loop of steps names who does each one in its box, and only the step the title is about is blue.
 - **Words:** a bold name with a short line under it. Text stays as text, at 13 for names and never under 11.5 on a drawing 760 wide.
 - **Facts:** nothing in a picture that isn’t in this repo or landing-zones. No made-up addresses, sizes or products.
 
@@ -213,6 +213,7 @@ python3 scripts/test_check.py   # the checks themselves, on good and broken samp
 | registers | Every ID in risk/ and compliance/ is unique. A blank is allowed, and gets listed |
 | exceptions | Each draft ends when the register says it does, and its owner isn’t the one who approves it |
 | obligations | Each one names what covers it, or its gap |
+| evidence | Every Evidence column in docs/, risk/ and compliance/ starts with one of the four levels, or None |
 | testing | Each standard is on the testing page, with its test or as one that has none |
 | designs | Each design names an obligation, and the blueprint it uses lists it |
 | templates | Each form names a policy, standard or page that asks for it, and that exists |

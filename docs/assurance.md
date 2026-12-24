@@ -21,6 +21,8 @@ Every doc describes the target. These four levels say how far each control has g
 3. **Tested with mocks:** has a test that runs without a cloud account.
 4. **Proven live:** tested in a real cloud.
 
+Every register shows these in a column called Evidence, and each cell starts with a level. If that level covers only part of the row, the cell says which part. None means there’s nothing to show. A Status column is something else: where a thing is in its life, such as draft or in use.
+
 The platform’s controls are tested with mocks, the split between companies included. landing-zones has code for four of the nine [blueprints](../blueprints/README.md): base, web app, data platform and AI agent. The other five are only designed, and so are the API gateway and the event stream. The bank’s account check ([Account check](../designs/account-check.md)) is only designed. Proving them live is the last step, and it needs the platform running in a real cloud.
 
 ## 4. Design reviews
