@@ -24,9 +24,9 @@ One bad email on an admin’s laptop gives an attacker the keys to everything. *
 
 ## In the meantime
 
-- Admins go through CyberArk, which records what they do.
-- Sign-in needs a passkey.
-- Cortex XDR watches their laptops.
+- Admins go through CyberArk, which records what they do. Not checked.
+- Sign-in needs a passkey. Not checked.
+- Cortex XDR is the tool that watches laptops. Nobody has checked how many have it.
 
 ## End date
 

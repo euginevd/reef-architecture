@@ -9,7 +9,7 @@ How customers reach each company, and how it knows it’s them. The four systems
 | Company | Ways in |
 | --- | --- |
 | Reef Bank | Mobile app, website, contact centre and 150 branches |
-| UnderCover | Website for quotes and policies, the travel-claims portal for claims, and contact centre |
+| UnderCover | Website for quotes and policies, contact centre, and the travel-claims portal once it’s live |
 | Health Assist | Member app and website, and contact centre |
 
 The systems behind them are [Digital banking](../systems/digital-banking.md), [UnderCover website](../systems/undercover-website.md), [Member app](../systems/member-app.md) and [Contact centre](../systems/contact-centre.md). Each file has its owner, class and tier.

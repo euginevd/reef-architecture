@@ -40,7 +40,7 @@ The level depends on how much harm the risk could do to customers, money or serv
 
 - **The worst one counts:** a risk takes the highest level that fits any column.
 - **A broken limit:** a risk on [the register](risks.md) is also Too high while its own limit in [Risk 2](appetite.md#2-appetite) is broken. One broken rule doesn’t do that by itself. Its exception is rated by the harm it could do.
-- **Likely within a year:** it goes up a level.
+- **Likely within a year:** it goes up a level, and the register says so.
 - **End date:** nobody accepts a risk for more than 12 months at a time.
 - **Always too high:** sharing customer data without a lawful reason and approval.
 - **More than one company:** each one the risk touches accepts its own share.

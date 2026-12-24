@@ -14,7 +14,8 @@ Every AI system the group builds or uses. The agent inventory in ServiceNow has 
 
 - **Models:** the approved list is in [Technology 2](../docs/technology.md#2-ai-models).
 - **Approval:** the model risk committee hasn’t approved any of these, because no committee has met.
-- **Hidden AI:** a bought product with AI switched on inside it belongs here too. None is recorded yet.
+- **Hidden AI:** a bought product with AI switched on inside it belongs here too. None is recorded yet. Every supplier is asked by 30 June 2027 ([Live systems](../compliance/baseline.md)).
+- **Models that aren’t AI:** the sums behind a loan decision and the rules that raise a money laundering alert are rated the same way ([POL-002](../policies/pol-002-responsible-ai.md)). Nobody has listed them yet, and the head of model risk does by 30 June 2027.
 
 ### How they’re rated
 

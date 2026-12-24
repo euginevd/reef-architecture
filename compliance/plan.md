@@ -1,8 +1,8 @@
 # The 2027 plan
 
-Every known gap, who closes it and by when. The dates and owners are a plan, and nobody has agreed to them.
+Every known gap in the duties and the live systems, who closes it and by when. A gap that breaks one of the group’s own rules has a draft in [the exceptions](../risk/exceptions.md#51-register) too. The dates and owners are a plan, and nobody has agreed to them.
 
-**A gap here means this repo has nothing to show.** The company may have it somewhere else, so each owner looks first. **A date in bold** brings down a risk that’s Too high ([Risk 4](../risk/risks.md#4-risks)), so it goes first if time runs short.
+**A gap here means this repo has nothing to show.** The company may have it somewhere else, so each owner looks first. **A date in bold** brings down a risk that’s Too high ([Risk 4](../risk/risks.md#4-risks)), so it goes first if time runs short. By 28 February each owner says what they can’t get done, and the chief risk officer moves the dates that aren’t in bold.
 
 ## Already due
 
@@ -18,9 +18,9 @@ The law asks for these today, so they come before anything new.
 | 28 February 2027 | [OBL-01](obligations.md#obl-01), [OBL-09](obligations.md#obl-09) | Take the tolerance levels, the risk strategy and the appetite to each board. Ask each one to set a separate limit for a cyber attack, or pay for a faster recovery | Chief risk officer |
 | 31 March 2027 | [OBL-02](obligations.md#obl-02) | Write each company’s [continuity plan](../templates/continuity-plan.md), then exercise it by 30 June | Each company’s chief executive |
 | 31 March 2027 | [OBL-04](obligations.md#obl-04), [OBL-29](obligations.md#obl-29) | Take all thirteen policies to their approvers, with information security, service providers and speaking up first | Each policy’s owner |
-| **31 March 2027** | [OBL-03](obligations.md#obl-03) | Assess the first five suppliers, then the rest by 30 September. Rehearse one exit | Each supplier’s owner, with the chief risk officer signing |
+| **31 March 2027** | [OBL-03](obligations.md#obl-03) | Assess the first six suppliers, then the rest by 30 September, with one exit rehearsed. Rehearse one for each other Critical operation by 23 December | Each supplier’s owner, with the chief risk officer signing |
 | 31 March 2027 | [OBL-10](obligations.md#obl-10) | Compare the [accountability split](accountability.md#4-accountability) with the regime’s own list | Chief risk officer |
-| 31 March 2027 | [OBL-21](obligations.md#obl-21) | Ask the bank’s card acquirer which assessment it needs, and when the last one was | CISO |
+| 30 April 2027 | [OBL-21](obligations.md#obl-21) | Ask the bank’s card acquirer which assessment it needs, and when the last one was | Head of payments |
 | 30 April 2027 | [OBL-20](obligations.md#obl-20), [OBL-23](obligations.md#obl-23) | Compare the health fund’s rules, and each company’s complaints process, with what’s done today | Each company’s chief executive |
 | 30 June 2027 | [OBL-25](obligations.md#obl-25) | Say who holds the recovery and exit plan, and link it to the critical operations | Chief risk officer |
 | 30 June 2027 | [OBL-05](obligations.md#obl-05) | Agree the classes for Microsoft 365, ServiceNow and GitHub | Chief information officer |
@@ -35,11 +35,12 @@ The law asks for these today, so they come before anything new.
 
 | By | Duty | Next step | Who |
 | --- | --- | --- | --- |
-| 31 March 2027 | [OBL-17](obligations.md#obl-17) | The scams code starts. The [scams design](../designs/scams.md) is funded, and its build is under way | Reef Bank’s head of financial crime |
+| 31 March 2027 | [OBL-17](obligations.md#obl-17) | The [scams design](../designs/scams.md) is funded, and its build is under way | Reef Bank’s head of financial crime |
 | 10 May 2027 | [OBL-18](obligations.md#obl-18) | Open banking sends customers to the bank’s app. A bought, hosted product runs it until the API gateway is in. If it won’t be ready, the bank tells the ACCC before the day | Reef Bank’s head of customer operations |
 | 30 June 2027 | [OBL-17](obligations.md#obl-17) | The last three scam policies are written | Reef Bank’s head of financial crime |
 | **1 July 2027** | [OBL-17](obligations.md#obl-17) | The name check, scam checks, holds and reversals are live and tested. It’s sooner if the lawyer says the law still starts on 31 March | Reef Bank’s head of financial crime, with the head of payments |
 | 30 September 2027 | [OBL-17](obligations.md#obl-17) | Staff have had scam training | Reef Bank’s head of financial crime |
+| 31 December 2027 | [OBL-17](obligations.md#obl-17) | Phone banking and branches have the name check too | Reef Bank’s head of customer operations |
 
 ## Replacing old systems
 
@@ -54,25 +55,34 @@ The law asks for these today, so they come before anything new.
 
 | By | Gap | Next step | Who |
 | --- | --- | --- | --- |
+| 31 January 2027 | Nobody has said what holds UnderCover’s travel claims today | Name it, and give it a file in [systems/](../systems/README.md) | UnderCover’s head of claims operations |
+| 31 January 2027 | The group risk committee has no members | Name its chair and members, and how many have to be there. It approves [GEX-08](../risk/exceptions.md#gex-08) and [GEX-09](../risk/exceptions.md#gex-09) | Chief risk officer |
 | 31 January 2027 | Agents already merge their own work ([GEX-01](../risk/exceptions.md#gex-01)) | Sign the exception or refuse it | CISO, who approves it |
 | **31 January 2027** | [OBL-07](obligations.md#obl-07): nobody watches alerts at night | Put a security person on call every night and weekend, until a provider starts | CISO |
+| **28 February 2027** | Nobody manages staff laptops and phones ([GEX-08](../risk/exceptions.md#gex-08)) | Ask for the money. Cover admins and staff on Critical systems by 30 June, and everyone by 30 November | CISO |
 | **28 February 2027** | The security tools, customer sign-in and what’s open to the internet haven’t been checked | Do the first round of [live system checks](baseline.md). The rest follow by 30 September | CISO |
 | **28 February 2027** | No clean servers to recover the data centres’ systems on | Cost them, and take the choice to the boards with the tolerance levels. Have them ready by 30 September | Head of cloud |
 | **28 February 2027** | No AI model or system has been rated | Hold the model risk committee’s first meeting and rate the allowed models, then both coding agents by 30 June ([GEX-12](../risk/exceptions.md#gex-12)) | Chief risk officer |
-| **31 March 2027** | Nothing stops a Restricted file leaving ([GEX-09](../risk/exceptions.md#gex-09)) | Design Purview’s rules and label files, warn by 30 June, and block by 30 September | CISO |
+| 31 March 2027 | Nobody has said which payment company UnderCover and Health Assist use | Name it, and put it through the [third-party lifecycle](../docs/suppliers.md) | Head of finance |
+| **31 March 2027** | Nothing stops a Restricted file leaving ([GEX-09](../risk/exceptions.md#gex-09)) | Design Purview’s rules and label files, warn by 30 June, and block by 30 September | Cloud security architect |
 | 31 March 2027 | No forensic or legal firm is signed up for an incident | Pick both through the [third-party lifecycle](../docs/suppliers.md) | CISO, with the head of legal |
-| 31 March 2027 | Nobody knows whether payments or core banking need CyberArk to run | Find out, and add it to the [suppliers](../risk/service-providers.md) if they do | CISO |
+| 31 March 2027 | Nobody knows whether payments or core banking need CyberArk to run | Find out, and add it to the [suppliers](../risk/service-providers.md) if they do | Heads of payments and banking operations |
 | **31 March 2027** | No night-time provider | Pick one through the [third-party lifecycle](../docs/suppliers.md) | CISO |
 | 31 March 2027 | Older cloud accounts nobody has counted | Count them, and name an owner for each | Head of cloud |
-| 31 March 2027 | Nobody has said what filters email, or whether faked email is refused | Check all the group’s domains, and fix what’s missing ([STD-054.4](../standards/std-054-secure-settings.md)) | CISO |
 | 31 March 2027 | BeyondTrust and HashiCorp Vault have no switch-off date | Set one, and have both off by 30 June ([GEX-16](../risk/exceptions.md#gex-16)) | Head of cloud |
+| 30 April 2027 | Nothing finds security holes in laptops or network devices ([GEX-21](../risk/exceptions.md#gex-21)) | Pick a tool, scan the firewalls first and the rest by 30 September | Head of cloud |
+| 30 April 2027 | Nobody has approved the secure settings ([STD-054.1](../standards/std-054-secure-settings.md)) | Approve them for each kind of machine and service, and pick the tool that allows only approved software | Enterprise security architect |
+| 30 April 2027 | Nobody has said what filters email, or whether faked email is refused | Check all the group’s domains, and fix what’s missing ([STD-054.4](../standards/std-054-secure-settings.md)) | Head of security operations |
+| 30 June 2027 | The group’s own teams have no agreement with the bank or the health fund ([SUP-23](../risk/service-providers.md#sup-23), [SUP-24](../risk/service-providers.md#sup-24)) | Write both, and tell APRA if it has to know | Chief information officer and chief risk officer |
+| 30 June 2027 | Nobody has listed AI inside bought products, or models that aren’t AI | Ask every supplier, list both and rate them ([Risk 8](../risk/ai-systems.md#8-ai-systems)) | Head of model risk |
+| 30 June 2027 | Nobody has shown where Microsoft 365, ServiceNow and GitHub process data ([GEX-07](../risk/exceptions.md#gex-07)), or who holds the keys ([GEX-20](../risk/exceptions.md#gex-20)) | Get a written answer from each, and fix the settings by 23 December | Chief information officer |
 | 30 June 2027 | Admins use their everyday laptops for admin work | Separate machines for Entra ID, CyberArk and backup admins, then the rest by 30 September ([GEX-18](../risk/exceptions.md#gex-18)) | Head of cloud |
-| 30 June 2027 | Nobody has checked Cloudflare’s own set-up | Check it against the approved settings ([STD-054](../standards/std-054-secure-settings.md)) | CISO |
+| 30 June 2027 | Nobody has checked Cloudflare’s own set-up | Check it against the approved settings ([STD-054](../standards/std-054-secure-settings.md)) | Cloud security architect |
 | 30 June 2027 | The group has no copy of its bought services’ data | Switch on the backup of Microsoft 365, ServiceNow and GitHub, then the rest by 30 September ([GEX-15](../risk/exceptions.md#gex-15)) | Head of cloud |
 | 30 June 2027 | No recovery test is recorded | Test payments and core banking, then the rest by 30 September ([GEX-17](../risk/exceptions.md#gex-17)) | Chief information officer |
 | 30 June 2027 | [OBL-07](obligations.md#obl-07): no incident plan has been tried | Practise a ransomware attack with [the guide](../risk/incidents.md) | CISO |
-| 30 June 2027 | No date for new cryptography on stored-data keys and data-centre links | Set one ([Technology 8](../docs/technology.md#8-cryptography)) | CISO |
-| 30 June 2027 | Four kinds of record have no keeping time, and complaints and call recordings have no owner | Settle both ([Data 2](../docs/data.md#2-retention)) | Privacy officer |
+| 30 June 2027 | No date for new cryptography on stored-data keys and data-centre links | Set one ([Technology 8](../docs/technology.md#8-cryptography)) | Enterprise security architect |
+| 30 June 2027 | Four kinds of record have no keeping time, and complaints and call recordings have no owner | Settle both ([Data 2](../docs/data.md#2-retention), [GEX-19](../risk/exceptions.md#gex-19)) | Privacy officer |
 | 30 June 2027 | [OBL-06](obligations.md#obl-06): no control is proven in a live cloud | Switch on the landing zone, and by 30 September date each result in [Requirements](../docs/requirements.md) | Head of cloud |
 
 ## Money

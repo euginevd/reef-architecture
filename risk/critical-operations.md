@@ -11,7 +11,7 @@ The work each company can’t stop for long, and what it relies on. CPS 230 name
 | <a id="ops-03"></a>OPS-03 | Reef Bank | Customer enquiries | Customer records, Contact centre | Important | 24 hours | 4 hours | Phones answered |
 | <a id="ops-04"></a>OPS-04 | Health Assist | Paying claims | Health claims system, Member system | Important | 24 hours | 4 hours | Urgent claims handled by hand |
 | <a id="ops-05"></a>OPS-05 | Health Assist | Customer enquiries | Member system, Member app, Contact centre | Important | 24 hours | 4 hours | Phones answered |
-| <a id="ops-06"></a>OPS-06 | UnderCover | Paying claims | Policy system, Contact centre, and travel-claims once it’s live | Important | 24 hours | 4 hours | Urgent claims handled by hand |
+| <a id="ops-06"></a>OPS-06 | UnderCover | Paying claims | Policy system, Contact centre, whatever holds claims today (not recorded yet), and travel-claims once it’s live | Important | 24 hours | 4 hours | Urgent claims handled by hand |
 | <a id="ops-07"></a>OPS-07 | Group | The shared platform and staff sign-in, which the rest rely on | landing-zones, Microsoft Entra ID | Critical | 4 hours | 15 minutes | The emergency accounts work, so urgent fixes can go ahead |
 
 - **How the tiers were checked:** a system’s recovery tier is never lower than the operation it holds up. That’s why the financial crime systems are Critical: a payment waits on their checks.

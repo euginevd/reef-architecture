@@ -167,7 +167,7 @@ Each decision is one file, named by its number and a few plain words, such as `d
 - **Good until:** A new decision replaces it
 ```
 
-Then it says what was chosen, and why. The status is draft, accepted, replaced or ended. An accepted record is never edited: a new decision replaces it. An agent can write a draft, and can’t sign one, even when it merges the pull request. It writes “Accepted” only for a choice Eugine made, and says so on the “Signed by” line. One that’s been joined into another is marked “Replaced” and says where it went, and its number is never used again. Closed records move to [decisions/closed.md](decisions/closed.md), word for word. [Decisions](decisions/README.md#the-five-lines) has the rest.
+Then it says what was chosen, and why. The status is draft, accepted, replaced or ended. An accepted record’s choice is never edited: a new decision replaces it. An agent can write a draft, and can’t sign one, even when it merges the pull request. It writes “Accepted” only for a choice Eugine made, and says so on the “Signed by” line. One that’s been joined into another is marked “Replaced” and says where it went, and its number is never used again. Closed records move to [decisions/closed.md](decisions/closed.md), word for word. [Decisions](decisions/README.md#the-five-lines) has the rest.
 
 ## Blueprints, designs and docs
 

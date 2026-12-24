@@ -27,9 +27,12 @@ How the group sees trouble, and who acts on it. **Owner:** CISO for security, an
 | A change made outside the pipeline | Each cloud |
 | One company’s system tries to reach another’s | Firewalls, Illumio |
 | Many files change at once, or a known attack tool runs | Cortex XDR |
+| A key that locks Restricted data is exported, deleted or used by something new | Thales, each cloud |
+| Email is set to forward outside, or an app is given access to mailboxes | Microsoft 365, Entra ID |
+| A pipeline, a branch rule or a deploy role is changed | GitHub, each cloud |
 | An AI agent asks for a tool or model it isn’t allowed | The AI gateway |
 
-**Email:** nobody has picked a tool that filters it, or said whether faked email is refused ([STD-054.4](../standards/std-054-secure-settings.md)).
+**Email:** nobody has said which tool filters it, or whether faked email is refused ([STD-054.4](../standards/std-054-secure-settings.md)).
 
 **The security operations centre** ([DEC-31](../decisions/dec-31-own-soc.md)):
 
@@ -49,4 +52,4 @@ What happens after that is in [Incidents](../risk/incidents.md): the levels, who
 - **A project gets:** alerts, health dashboards and scanning from its first day.
 - **Rules:** [STD-010.3](../standards/std-010-interfaces.md), [STD-038](../standards/std-038-immutable-logging.md), [STD-040](../standards/std-040-incident-response.md), [STD-049](../standards/std-049-vulnerability-management.md) and [STD-054](../standards/std-054-secure-settings.md).
 - **Detail:** [spec/tooling 3](https://github.com/euginevd/landing-zones/blob/main/docs/spec/tooling.md#3-security) and [runbooks/incident-response](https://github.com/euginevd/landing-zones/blob/main/docs/runbooks/incident-response.md) in landing-zones.
-- **Not there yet:** Wiz is still to be switched on, and alerts from AWS and Microsoft Defender don’t reach Sentinel ([Assurance 10](../docs/assurance.md#10-foundations)).
+- **Not there yet:** Wiz is still to be switched on, and alerts from AWS and Microsoft Defender don’t reach Sentinel. Nothing is recorded that scans laptops or network devices ([GEX-21](../risk/exceptions.md#gex-21), [Assurance 10](../docs/assurance.md#10-foundations)).

@@ -8,7 +8,7 @@ The group’s tool standards. A project uses these unless the architecture revie
 
 | Area | Group’s choice |
 | --- | --- |
-| [Identity and access](../platforms/identity.md) | Microsoft Entra ID, SailPoint for access reviews, CyberArk for privileged access and secrets. Amazon Cognito for customers. Microsoft Intune for laptops and phones is only proposed |
+| [Identity and access](../platforms/identity.md) | Microsoft Entra ID, SailPoint for access reviews, CyberArk for privileged access and secrets. Amazon Cognito for customers and Microsoft Intune for laptops and phones are only proposed |
 | [Integration](../platforms/integration.md) | Amazon API Gateway for APIs, and Amazon EventBridge for events |
 | [Code and pipeline](../platforms/delivery.md) | GitHub with Advanced Security, Terraform, JFrog Artifactory, GitHub Copilot and Claude Code |
 | [Network and edge](../platforms/network.md) | Palo Alto firewalls, Cloudflare, Illumio for older servers |

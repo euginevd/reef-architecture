@@ -31,7 +31,7 @@ What to do when something goes wrong, whether it’s an attack, a data breach or
 The CISO and the company’s risk team decide together, within four hours, and write down why. The chief risk officer settles it if they disagree. Treat it as material if any of these is true:
 
 - a critical operation stopped, or could have ([Risk 6](critical-operations.md#ops-01))
-- Restricted data was seen, lost or changed by someone who shouldn’t have had it
+- Restricted data about many customers was seen, lost or changed by someone who shouldn’t have had it, or one person could be seriously harmed
 - customers lost money, or could
 - another regulator has to be told
 
@@ -68,7 +68,7 @@ The privacy officer decides whether serious harm is likely, within 30 days. If i
 
 ## Review
 
-Every critical or high incident is reviewed within five working days. The lead writes it. The CISO signs it, or the chief risk officer for an outage.
+Every critical or high incident is reviewed within five working days. The lead writes it. The chief risk officer signs a critical one and any outage, and the CISO signs the rest.
 
 1. **What happened?** A timeline, from the first sign to the all-clear.
 2. **Who did it hurt?** Customers, staff and money.

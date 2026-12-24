@@ -7,14 +7,14 @@ One page for the group risk committee every quarter, then the group board. Each 
 | Measure | Owner | Target | Where the number comes from | This quarter | Last quarter |
 | --- | --- | --- | --- | --- | --- |
 | Risks above the appetite | Chief risk officer | None without a fix under way | [Risk register](risks.md) | 6: customer data, third parties, model risk, a missed obligation, financial crime and cyber attack | No report |
-| Limits in [the appetite](appetite.md) that are broken | Chief risk officer | None | The last column of the appetite | 4 of 11, with 5 not known | No report |
-| Must rules broken with no exception in date | Enterprise architect | None | [Exceptions](exceptions.md) | 17 places found, and none signed | No report |
+| Limits in [the appetite](appetite.md) that are broken | Chief risk officer | None | The last column of the appetite | 4 of 11, with 6 not known | No report |
+| Must rules broken with no exception in date | Enterprise architect | None | [Exceptions](exceptions.md) | 20 places found, and none signed | No report |
 | Exceptions past their end date | Enterprise architect | None | [Exceptions](exceptions.md) | None signed, so none has ended | No report |
 | Security holes fixed on time | CISO | 95% | Qualys and Wiz, against the [fix times](../docs/standards.md#fix-times) | Not measured | No report |
 | Serious incidents, and how fast critical alerts are picked up | CISO | Every critical alert within 15 minutes | ServiceNow and Microsoft Sentinel | Not measured | No report |
 | Regulator deadlines met | Chief risk officer | All | [Deadlines](../compliance/deadlines.md) and ServiceNow | Not measured | No report |
 | Recovery tests passed | Chief information officer | All, on time for their tier | Dated test results | None recorded | No report |
-| Material suppliers assessed, and their exit plans tested | Chief risk officer | All | [Service providers](service-providers.md) | 0 of 14 | No report |
+| Material suppliers assessed, and their exit plans tested | Chief risk officer | All | [Service providers](service-providers.md) | 0 of 24 | No report |
 | AI systems approved before use | Chief risk officer | All | [AI systems](ai-systems.md) | 0 of 5 | No report |
 | Staff with security training up to date | Head of people | 95% | People system | Not measured | No report |
 

@@ -25,14 +25,14 @@ A wrong or harmful change goes in with nobody looking. **Medium** while nothing 
 ## In the meantime
 
 - Every pull request has to pass its checks first.
-- The enterprise architect reads through what agents merged, at each monthly [health check](../../docs/assurance.md#6-health-check).
+- The enterprise architect reads through what agents merged, at each monthly [health check](../../docs/assurance.md#6-health-check). None has been run yet, and the first is due by 31 January 2027.
 - Git keeps every version, so a change can be undone.
 - Nothing these repos describe is running, and their deploy workflows are switched off.
 - An agent’s merge signs nothing.
 
 ## End date
 
-23 December 2027. Before then, AML-08 and TC-08 turn on a rule that a person has to approve each merge. The owner fixes it here when a second person joins.
+23 December 2027. That’s the latest it can last. Before then, AML-08 and TC-08 turn on a rule that a person has to approve each merge. Here, the owner turns on the same rule when a second person joins, or takes it back to the CISO.
 
 ## Who agreed
 

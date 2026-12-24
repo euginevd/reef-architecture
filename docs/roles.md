@@ -22,7 +22,7 @@ Turns the group’s security rules into the controls every project gets, on all 
 | Each company | Accepts its own risk, at the level in [Risk 3](../risk/strategy.md#3-levels). Its board stays answerable for its security |
 | Chief risk officer | Looks after the risk strategy, the registers, the obligations and the AI rules, and leads the governance, risk and compliance team |
 | Privacy officer | Owns the privacy policy, and signs each privacy impact assessment |
-| Group risk committee | Watches the risks, and approves an exception when the approver owns it. Who’s on it, and how many have to be there, isn’t settled |
+| Group risk committee | Watches the risks, and approves an exception when the approver owns it. Who’s on it, and how many have to be there, is due by 31 January 2027 |
 | Model risk committee | Rates and approves every AI system before it’s used |
 | Head of model risk | Leads the AI and model checks, and reports to the chief risk officer |
 | Security engineering, and the identity team | Run the keys and the sign-in, and approve guardrail changes |
@@ -34,7 +34,7 @@ Turns the group’s security rules into the controls every project gets, on all 
 | AML/CTF compliance officer | Owns the bank’s money laundering program, and sends its reports |
 | Head of internal audit | Leads internal audit, which checks all of it independently, and reports to the audit committee |
 
-The enterprise architect decides the target state, the order of the work and which group-wide rules go to the review board. The group pays for the role, not the projects, so project work can’t take it over. How much of the week stays on strategy isn’t set yet.
+The enterprise architect decides the target state, the order of the work and which group-wide rules go to the review board. The group pays for the role, not the projects, so project work can’t take it over.
 
 ## 3. RACI
 

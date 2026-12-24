@@ -20,13 +20,13 @@ Nobody rated the two agents when they were brought in. The models on the [allowe
 
 ## Risk
 
-Code with a hole or a secret in it gets through, or private code goes where it shouldn’t. **Medium.**
+Code with a hole or a secret in it gets through, or private code goes where it shouldn’t. **High:** about 500 people write code, and some of it runs live systems.
 
 ## In the meantime
 
-- Copilot’s data can leave Australia unless it’s limited to models that keep it here ([GitHub](../../systems/github.md)), so no Restricted data goes near it.
-- Every change passes the same checks, whoever wrote it.
-- Nothing the repos describe is live, so they can’t reach customer data or a live cloud.
+- Copilot’s data can leave Australia unless it’s limited to models that keep it here ([GitHub](../../systems/github.md)), so no Restricted data should go near it. Not checked.
+- In the repos linked from here, every change passes the same checks, whoever wrote it.
+- Those repos run nothing live. Teams that look after live systems use the same tools, and nobody has checked what the tools can reach there.
 
 ## End date
 
@@ -38,7 +38,7 @@ Nobody yet. The chief risk officer approves it, and the group board agrees to th
 
 ## What’s left
 
-Medium, and lower if a person reviews every change ([GEX-01](../exceptions.md#gex-01)).
+High until both agents are rated and what they can reach is checked. Medium after that, and lower if a person reviews every change ([GEX-01](../exceptions.md#gex-01)).
 
 ## Comes back early if
 

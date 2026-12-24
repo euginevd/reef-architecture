@@ -38,9 +38,10 @@ These are the 12 clauses that were in landing-zones, word for word.
 
 *TLS is Transport Layer Security, which encrypts data as it travels. HSMs are hardware security modules, which hold keys. ASD Essentials is the Australian Signals Directorate’s baseline for enterprise systems.*
 
-Four things to know when reading it:
+Five things to know when reading it:
 
 - **Clause 3 is the minimum.** [STD-001](../standards/std-001-residency.md) goes further, and keeps Confidential data in Sydney and Melbourne too.
-- **Clause 7 isn’t met on Azure yet.** Those keys are imported, so they live inside Azure ([GEX-03](../risk/exceptions.md#gex-03)).
+- **Clause 7 isn’t met on Azure yet.** Those keys are imported, so they live inside Azure ([GEX-03](../risk/exceptions.md#gex-03)). Nobody has shown it for Microsoft 365 or Health Assist’s bought systems either ([GEX-20](../risk/exceptions.md#gex-20)).
+- **Clause 7 asks for more than the standard.** It wants the group’s keys on everything stored, and [STD-003.2](../standards/std-003-encrypted-everywhere.md) asks for them on Restricted data only. The board settles which when it sees this policy.
 - **Clause 11’s timeframes** are in [STD-049](../standards/std-049-vulnerability-management.md), and [ASD Essentials](../compliance/essentials.md) shows how the rules line up with ASD Essentials.
 - **Clause 12 is shorter than the process.** [Risk 5](../risk/exceptions.md#5-exceptions) has the rule’s owner approve an exception. The board settles the wording when it sees this policy.
