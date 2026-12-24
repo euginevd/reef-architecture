@@ -2,7 +2,7 @@
 id: POL-011
 name: Financial crime and scams
 owner: AML/CTF compliance officer
-approver: Reef Bank’s board
+approver: Group board, with Reef Bank’s board for clauses 1 to 7
 version: 0.1
 status: draft
 approved-on:

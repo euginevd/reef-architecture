@@ -58,8 +58,8 @@ Read it from the top down. Each part is there because of the ones above it.
 | Part | What it holds |
 | --- | --- |
 | 1. [Risk](risk/README.md) | What could go wrong, how much is all right, and who owns it |
-| 2. [Policies](policies/README.md) | What the group commits to |
-| 3. [Compliance](compliance/README.md) | The laws, and who shows each one is met |
+| 2. [Compliance](compliance/README.md) | The laws, and who shows each one is met |
+| 3. [Policies](policies/README.md) | What the group commits to |
 | 4. [Principles](docs/vision.md#1-principles) | What the group believes, in ten |
 | 5. [Standards](docs/standards.md) | The 32 rules a design has to meet |
 | 6. [Patterns](docs/standards.md#patterns) | Twelve approved ways to solve one problem |
@@ -80,6 +80,8 @@ Each rule is one short file with an owner, a reason, an example that passes and 
 - **Not approved:** Twelve of the thirteen policies are drafts, and no board has approved anything. [What’s still proposed](docs/proposed.md) lists the rest.
 
 A blank in a register means nobody has settled it yet.
+
+A real group would keep a library like this private, because it lists what isn’t protected yet.
 
 ## Change a rule
 

@@ -18,7 +18,7 @@ A policy says what the group commits to, whichever company or project it’s for
 | [POL-008](pol-008-business-continuity.md) | Business continuity | Chief risk officer | Group board | 0.1 | Draft | 24 December 2027 |
 | [POL-009](pol-009-privacy.md) | Privacy | Privacy officer | Group chief executive | 0.1 | Draft | 24 December 2027 |
 | [POL-010](pol-010-risk-management.md) | Risk management | Chief risk officer | Group board | 0.1 | Draft | 24 December 2027 |
-| [POL-011](pol-011-financial-crime.md) | Financial crime and scams | AML/CTF compliance officer | Reef Bank’s board | 0.1 | Draft | 24 December 2027 |
+| [POL-011](pol-011-financial-crime.md) | Financial crime and scams | AML/CTF compliance officer | Group board, with Reef Bank’s board for clauses 1 to 7 | 0.1 | Draft | 24 December 2027 |
 | [POL-012](pol-012-customer-care.md) | Customer care | Group chief executive | Group board | 0.1 | Draft | 24 December 2027 |
 | [POL-013](pol-013-speaking-up.md) | Speaking up | Chief risk officer | Group board | 0.1 | Draft | 24 December 2027 |
 

@@ -8,6 +8,7 @@ How the group knows its controls work, and how often each one is tested over a y
 | --- | --- | --- | --- | --- |
 | Guardrails | Tests, including an insecure sample each one must catch | Every change | The pipeline |  |
 | Live settings | Each cloud’s own security service, and a check for changes made outside the pipeline | Weekly | Platform team |  |
+| Settings outside the clouds | Servers, laptops, network devices and bought services compared with the approved settings ([STD-054.3](../standards/std-054-secure-settings.md)) | Monthly | Each one’s owner, with security operations checking a sample |  |
 | Exceptions, sign-offs and reviews | The health check lists any that are late ([Assurance 6](../docs/assurance.md#6-health-check)) | Monthly | Enterprise architect |  |
 | People’s access | Managers review it | Every quarter | Managers |  |
 | Recovery | Dated tests | Twice a year for Critical, yearly for the rest | Each app’s team |  |

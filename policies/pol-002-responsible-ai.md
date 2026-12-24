@@ -11,7 +11,7 @@ review-by: 2027-12-24
 
 Purpose: AI helps the group answer faster, and people stay responsible for what it does.
 
-Covers: every AI system in every company, whether it’s built, bought or switched on inside another product.
+Covers: every AI system in every company, whether it’s built, bought or switched on inside another product. Any other model that shapes a decision about a customer, money or a regulator is listed and rated the same way.
 
 We commit to:
 

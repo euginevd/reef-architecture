@@ -24,8 +24,8 @@ Someone sends customer details to the wrong person, and nothing stops it. **High
 
 ## In the meantime
 
-- The rule for staff is in [POL-005](../../policies/pol-005-acceptable-use.md).
-- Customer systems hold the master copies, so most work doesn’t need a file.
+- The rule for staff is in [POL-005](../../policies/pol-005-acceptable-use.md). It’s a draft, and nothing enforces it.
+- Customer systems hold the master copies, so most work shouldn’t need a file. Not checked.
 
 ## End date
 

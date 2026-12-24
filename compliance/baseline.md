@@ -32,12 +32,14 @@ What protects the rest comes first, then Critical systems, then the ones with th
 
 | By | Systems | Who asks their owners | Result |
 | --- | --- | --- | --- |
-| 28 February 2027 | The security tools: Entra ID, CyberArk, Thales, the firewalls, Commvault and Sentinel | CISO’s team, with internal audit looking on | Not checked |
+| 28 February 2027 | The security tools: Entra ID, CyberArk, Thales, the firewalls, Commvault, Sentinel, Cortex XDR and SailPoint | CISO’s team, with internal audit looking on | Not checked |
 | 28 February 2027 | Open to the internet only: every address and website the group owns | CISO’s team | Not checked |
 | 28 February 2027 | Customer sign-in only: Digital banking, UnderCover website and Member app | Enterprise security architect | Not checked |
 | 31 March 2027 | The older cloud accounts, which nobody has counted | Head of cloud | Not counted |
+| 31 March 2027 | Whatever UnderCover uses for travel claims today, once it’s named | Enterprise security architect | Not checked |
 | 31 March 2027 | Core banking, Payments and cards, Digital banking and Financial crime systems | Enterprise security architect | Not checked |
-| 30 June 2027 | Two extra questions for every bought service: can the group hold its own copy, and its own keys ([GEX-15](../risk/exceptions.md#gex-15)) | Head of cloud | Not checked |
+| 30 June 2027 | The other security tools: Cloudflare, Illumio, Wiz, Qualys, Venafi and Artifactory | Cloud security architect | Not checked |
+| 30 June 2027 | Three extra questions for every bought service: can the group hold its own copy ([GEX-15](../risk/exceptions.md#gex-15)) and its own keys ([GEX-20](../risk/exceptions.md#gex-20)), and is any AI switched on inside it | Head of cloud | Not checked |
 | 30 June 2027 | Customer records, Lending, Policy system, Member system, Health claims system and Contact centre | Enterprise security architect | Not checked |
 | 31 July 2027 | UnderCover website, Member app, Microsoft 365, ServiceNow and GitHub | Cloud security architect | Not checked |
 | 30 September 2027 | Data warehouse, Finance system and People system | Enterprise security architect | Not checked |

@@ -83,7 +83,7 @@ This is the account check in [Account check](../designs/account-check.md), taken
 
 ## 6. Health check
 
-Once a month, the enterprise architect goes through the group’s records and lists what’s late. The list goes to the architecture review board, and each owner fixes their own. None has been run yet. Monthly and 30 days are the group’s own picks.
+Once a month, the enterprise architect goes through the group’s records and lists what’s late. The list goes to the architecture review board, and each owner fixes their own. None has been run yet, and the first is due by 31 January 2027. Monthly and 30 days are the group’s own picks.
 
 | Look for | It’s late when |
 | --- | --- |

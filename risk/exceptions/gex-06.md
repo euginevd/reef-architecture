@@ -30,7 +30,7 @@ A supplier fails, is attacked or changes its terms, and the group finds out then
 
 ## End date
 
-23 December 2027. Each supplier’s owner fills in its assessment, in the order [Risk 7](../service-providers.md#7-service-providers) gives, and the chief risk officer checks and signs it. Each owner also rehearses the exit plan for one critical workload.
+23 December 2027. Each supplier’s owner fills in its assessment, in the order [Risk 7](../service-providers.md#7-service-providers) gives, and the chief risk officer checks and signs it. The first exit plan is rehearsed by 30 September, and one for each other Critical operation by the end date.
 
 ## Who agreed
 

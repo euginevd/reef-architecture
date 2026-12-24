@@ -6,7 +6,7 @@ type: standard
 strength: must
 ---
 
-1. **Hardened (must):** every server, laptop, network device, cloud account and bought service starts from approved secure settings. Default accounts, old sign-in methods and services nobody needs are off.
+1. **Hardened (must):** every server, laptop, network device, cloud account and bought service starts from approved secure settings. Those are the CIS Benchmark for it, or the supplier’s own security guide if there isn’t one, with any change the CISO approves. Default accounts, old sign-in methods and services nobody needs are off.
 2. **Approved software only (must):** only software the group has approved can run on servers and laptops. Office macros from the internet are blocked.
 3. **Kept that way (must):** settings are compared with the approved ones at least monthly, and a difference is fixed or explained.
 4. **Email (must):** every domain the group owns tells other mail systems to refuse email that fakes its name, and incoming email is checked for bad links and files.

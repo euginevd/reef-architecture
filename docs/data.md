@@ -35,7 +35,7 @@ Three markers narrow a class further: **tipping-off** for the bank’s suspiciou
 | Complaints |  |  |
 | Call recordings |  |  |
 
-A blank means nobody has settled it, and the privacy officer does by 30 June 2027. A court case or an investigation stops the clock.
+A blank means nobody has settled it, and the privacy officer does by 30 June 2027 ([GEX-19](../risk/exceptions.md#gex-19)). A court case or an investigation stops the clock.
 
 ## 3. Loss prevention
 
@@ -97,9 +97,9 @@ Which system holds the master copy of each kind of data, and which ones only use
 | Data warehouse | Nothing. It holds copies, for reports | Overnight files from the bank’s main systems |
 | aml-agents | Its findings and draft reports | Alerts, customers and transactions, read only |
 | Policy system | Policies |  |
-| travel-claims | Travel claims, decisions and payouts | Policies |
+| travel-claims | Travel claims, decisions and payouts, once it’s live. Nobody has said what holds them today, and it’s due by 31 January 2027 | Policies |
 | Member system | Members and their cover |  |
-| Health claims system | Claims, invoices and benefits |  |
+| Health claims system | Claims, invoices and benefits | Members and cover. Hospital claims, through ECLIPSE ([Hospitals and Medicare](../designs/hospitals.md)) |
 | health-assist |  | Members, cover and claims |
 | Digital banking | Sign-in details, contact choices and activity records | Customers, accounts, loans and payments, by API |
 | UnderCover website | Sign-in details, contact choices and activity records | Policies |

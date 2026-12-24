@@ -24,7 +24,7 @@ Staff documents, email or code are handled in another country. **Medium:** staff
 
 ## In the meantime
 
-- GitHub and ServiceNow are classed Confidential, so customer data isn’t allowed in either.
+- GitHub and ServiceNow are classed Confidential, so customer data isn’t allowed in either. Not checked.
 - Microsoft’s standard terms already keep email, files and chats stored in Australia.
 - [STD-006](../../standards/std-006-data-loss.md) will stop Restricted files leaving by email or Teams, once Purview’s rules are designed.
 

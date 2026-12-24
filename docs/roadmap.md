@@ -17,7 +17,7 @@ The enterprise architect owns the target state and the roadmap, and checks both 
 
 ## 2. Steps
 
-<sub>Now runs to mid 2027, next to mid 2028 and later to mid 2031. The dates are rough.</sub>
+<sub>Now runs to September 2027, next to mid 2028 and later to mid 2031. The dates are rough.</sub>
 
 | Now | Next | Later |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ The enterprise architect owns the target state and the roadmap, and checks both 
 | **2. The basics of governance:** duties already due come first, then night-time monitoring, clean recovery servers, supplier checks and the first independent test ([the 2027 plan](../compliance/plan.md)) | **By the end of 2027:** quantum-safe encryption starts at the public edge, and the bank picks what replaces Payments and cards | **Payments and cards is replaced** before its support ends on 31 December 2029 |
 | **3. Reef Bank is ready for the scams rules,** which start on 1 July 2027 ([Scams](../designs/scams.md)), and for the open banking change on 10 May 2027 ([Open banking](../designs/sharing.md)) | **The data warehouse moves to the new data platform,** before its support ends on 30 June 2028 ([DEC-28](../decisions/dec-28-data-warehouse.md)) | **Core banking is replaced step by step,** with the old one off by June 2031 ([DEC-27](../decisions/dec-27-core-banking.md)) |
 | **4. First AI agents go live,** with a person approving ([DEC-29](../decisions/dec-29-first-agents.md)). The bank settles build or buy for aml-agents first ([GEX-14](../risk/exceptions.md#gex-14)). UnderCover joins the platform first: its exit plan, then the last fixes for travel-claims (TC-05, TC-22 to TC-25) | **Newer AI models,** tested and swapped in before today’s could end on 22 September 2027 |  |
-| **5. Live systems are checked** with fifteen checks ([Compliance](../compliance/baseline.md)) | **Laptops and phones are managed,** if the money for Microsoft Intune is approved ([GEX-08](../risk/exceptions.md#gex-08)) |  |
+| **5. Live systems are checked** with fifteen checks ([Compliance](../compliance/baseline.md)) | **Laptops and phones are managed** by 30 November 2027, if the money for Microsoft Intune is approved ([GEX-08](../risk/exceptions.md#gex-08)). Admins’ come first, by 30 June |  |
 |  | **Health Assist joins the platform:** its request and accounts, once health-assist has a business case (LZ-21, HA-02) |  |
 |  | **Lending and customer channels are compared with their designs** ([Lending](../designs/lending.md), [Customer channels](../designs/channels.md)), and the work gets a date |  |
 

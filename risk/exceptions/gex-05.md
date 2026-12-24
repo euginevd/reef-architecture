@@ -24,7 +24,7 @@ If all of Sydney is lost, the agents are down until it’s back or they’re res
 
 ## In the meantime
 
-- Backups are copied to Melbourne.
+- Backups are copied to Melbourne, in code only.
 - Analysts and claims handlers already make every decision that matters, and can carry on without the agents.
 - None of the three is live.
 

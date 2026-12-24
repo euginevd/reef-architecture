@@ -27,7 +27,7 @@ Microsoft, or someone who gets into Azure, could use a key without the group’s
 - Each company has its own keys, and its own people look after them.
 - Two people have to be there to import one.
 - The group keeps the original, and can switch the Azure copy off.
-- Azure is code only, so it holds no Restricted data today.
+- Azure is code only, so it holds no Restricted data today, and none of the points above has been proven live.
 
 ## End date
 
