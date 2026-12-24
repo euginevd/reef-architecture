@@ -21,6 +21,8 @@ Each policy lists the standards under it, and [Requirements 1](requirements.md#1
 | <a id="resilience"></a>Resilience | [STD-040 Incident response](../standards/std-040-incident-response.md)<br>[STD-041 Immutable backups](../standards/std-041-immutable-backups.md)<br>[STD-042 Supplier checks and exit plans](../standards/std-042-supplier-risk.md) | CISO, and the chief risk officer for [STD-042](../standards/std-042-supplier-risk.md) |
 | <a id="delivery"></a>Delivery | [STD-022 Change control](../standards/std-022-change-control.md)<br>[STD-024 Software supply chain](../standards/std-024-supply-chain.md)<br>[STD-046 Application register and budget](../standards/std-046-application-register.md)<br>[STD-052 Old systems switched off](../standards/std-052-switch-off.md) | CISO for [STD-022](../standards/std-022-change-control.md) and [STD-024](../standards/std-024-supply-chain.md), and the architecture review board for the other two |
 
+**“Agent” in the AI standards** means any AI system, whether it acts, answers or sits inside a bought product. [Technology 1](technology.md#1-tools) names the product behind words like “the group’s sign-in”.
+
 **Not repeated here:** what the principles already cover, such as an owner for every data set ([PRI-005](../principles/pri-005-data-owners.md)), everything as code ([PRI-006](../principles/pri-006-as-code.md)) and a tested recovery tier ([PRI-008](../principles/pri-008-failure.md)).
 
 ## Patterns

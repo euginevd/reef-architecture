@@ -23,13 +23,15 @@ The group’s material service providers, from its baseline ([Technology 4](../d
 
 No provider has been assessed and no exit plan has been tested, so the last two columns are blank ([GEX-06](exceptions.md#gex-06)).
 
+**How much rides on one supplier:** Microsoft holds sign-in, email, code and security monitoring, and Amazon Web Services runs most of the cloud. The group risk committee looks at both ([POL-006.6](../policies/pol-006-service-providers.md)).
+
 **The order to assess them:** Amazon Web Services, Microsoft, the bank’s core system vendor, the card processor and payment networks, the contact centre’s supplier, then the rest.
 
 **Looked at, and left off:**
 
 | Supplier | Why it isn’t material |
 | --- | --- |
-| CyberArk | The emergency accounts work without it |
+| CyberArk | Not settled. The emergency accounts work without it, and nobody has checked whether payments or core banking fetch passwords from it. That’s due by 31 March 2027 |
 | SailPoint | If it stops, access stays as it is, and managers ask by hand |
 | Venafi, Illumio, JFrog and Apptio | Certificates, network rules and running apps carry on if they stop, and only changes wait |
 | Wiz, Qualys and Datadog | They find problems. Nothing a customer uses stops without them |

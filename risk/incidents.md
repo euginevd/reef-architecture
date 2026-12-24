@@ -50,7 +50,7 @@ Then send each notice in [Compliance 3](../compliance/deadlines.md#3-deadlines).
 ## A supplier’s breach
 
 1. **Cut access:** turn off the supplier’s sign-ins, keys and links until they’re known to be safe.
-2. **Get the facts:** what happened, when, whose data, and who else is behind it. The contract says they tell the group within 24 hours.
+2. **Get the facts:** what happened, when, whose data, and who else is behind it. The contract should say they tell the group within 24 hours.
 3. **Work out whose data it was.** The group still has its own notices to send, whatever the supplier does.
 4. **Watch for what follows,** such as phishing or sign-ins that use what was stolen.
 5. **Decide whether to stay.** A serious breach means a fresh [supplier assessment](../templates/supplier.md), and maybe the exit plan.

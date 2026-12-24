@@ -10,4 +10,4 @@ Where reports and analysis run, on copies of data and away from the systems that
 - **How it works:** [PAT-007](../patterns/pat-007-data-platform.md). Data arrives by event or overnight file, and every table has an owner, a class, a source and a time limit.
 - **Rules:** [STD-001](../standards/std-001-residency.md), [STD-006](../standards/std-006-data-loss.md), [STD-007](../standards/std-007-data-retention.md) and [STD-010.3](../standards/std-010-interfaces.md).
 - **Detail:** [blueprints/data-platform](https://github.com/euginevd/landing-zones/tree/main/blueprints/data-platform) in landing-zones.
-- **Not designed yet:** the tool people build reports with, and the move from the warehouse table by table.
+- **Not designed yet:** the tool people build reports with. The move has [a design](../designs/warehouse.md).

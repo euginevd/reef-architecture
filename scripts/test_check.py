@@ -34,6 +34,7 @@ BROKEN = {
     "systems-list": ("systems", "front-door: Plan doesn't match its file"),
     "costs": ("costs", "Total is A$1,300, and the pages add up to A$1,200"),
     "decisions": ("decisions", "must start with"),
+    "decisions-closed": ("decisions", "DEC-01 is closed, so no other record can use it"),
     "policies": ("policies", "must have Purpose, Covers"),
     "policies-approved": ("policies", "has no approval date"),
     "policies-file-name": ("policies", "file name should be pol-002, then one or two words"),

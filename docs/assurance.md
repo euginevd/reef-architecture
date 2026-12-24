@@ -93,6 +93,7 @@ Once a month, the enterprise architect goes through the group’s records and li
 | Decisions | One is still a draft after 30 days |
 | Yearly reviews, such as interfaces between companies | One is past its date |
 | Requirements and controls | A requirement has no test, or a control has no reason ([Requirements 1](requirements.md#1-coverage)) |
+| Tests | One has no result, or is past the date it’s next due ([Compliance 5](../compliance/testing.md#5-testing)) |
 | Technical debt | The change that clears it is done, and it’s still on the list ([Roadmap 4](roadmap.md#4-technical-debt)) |
 | Policies and registers | A policy is past its review date, or a register still has a blank that someone was asked to fill ([Policies](../policies/README.md), and [Risk 4](../risk/risks.md#4-risks) to [8](../risk/ai-systems.md#8-ai-systems)) |
 
@@ -122,7 +123,7 @@ Tested with mocks stays at 2, because it shows that the code is right and not th
 | 9. Comprehensive validation and assurance | 2 | Tests for every module and policy, run without a cloud account | Live checks and a recovery test, with dates |
 | 10. Continuous and actionable monitoring | 1 | Locked logs (GR-06) are tested with mocks. Alerts from AWS and Microsoft Defender don’t reach Sentinel yet | Every alert in Sentinel, and one followed through to a fix |
 
-Reaching 3 needs the platform running in a real cloud, so there’s an order but no date ([Roadmap 2](roadmap.md#2-steps)).
+Reaching 3 needs the platform running in a real cloud, due by 30 June 2027 ([the 2027 plan](../compliance/plan.md)). There’s no date for all ten yet.
 
 **Credit:** the names and numbers are from ASD’s [Foundations for modern defensible architecture](https://www.cyber.gov.au/business-government/secure-design/secure-by-design/modern-defensible-architecture/foundations-for-modern-defensible-architecture), used under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The scale and the scores aren’t ASD’s.
 

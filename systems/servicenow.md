@@ -16,4 +16,4 @@ Where staff ask for things, and where the group keeps its lists of systems, agen
 
 **Where the data is:** Australian hosting is what the group needs ([STD-001](../standards/std-001-residency.md)). ServiceNow’s own pages couldn’t be read, so its cities, and whether its support staff overseas can see the data, have to be confirmed in the contract.
 
-**Backup:** [Backup](../platforms/backup.md) has the group’s own copy.
+**Backup:** the group has no copy of its own yet ([GEX-15](../risk/exceptions.md#gex-15)). [Backup](../platforms/backup.md) has the design.

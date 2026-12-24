@@ -50,8 +50,8 @@ aml-agents goes live in its own stages, behind its own gates ([aml-agents, Rollo
 
 | By | What |
 | --- | --- |
-| End of 2027 | Post-quantum key exchange at the public edge |
 | 31 March 2027 | The older cloud accounts are counted, and each has an owner |
+| End of 2027 | Post-quantum key exchange at the public edge |
 | 31 December 2027 | 80% of the older cloud accounts managed as code |
 | 30 June 2028 | 95% of the older cloud accounts managed as code |
 | 30 June 2028 | The data warehouse is off, because its support ends |

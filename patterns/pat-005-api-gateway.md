@@ -6,7 +6,7 @@ type: pattern
 strength: should
 ---
 
-Every API that another system calls goes through the group’s one gateway service, Amazon API Gateway. Each company has its own area on it.
+Every API that another system calls goes through the group’s one gateway service. Each company has its own area on it.
 
 1. The team registers the API in the catalogue, with its owner, version, documentation and data class.
 2. The gateway checks who’s calling, with a short-lived token, and what they may ask for. The system behind it checks again.

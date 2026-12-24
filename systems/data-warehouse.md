@@ -14,4 +14,4 @@ plan: replace
 
 Holds copies of the bank’s data for reports. It has no master copy of anything.
 
-See also: [Data](../platforms/data.md), which replaces it.
+See also: [Data](../platforms/data.md), which replaces it, and [how it moves](../designs/warehouse.md).

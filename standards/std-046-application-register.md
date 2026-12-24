@@ -6,7 +6,7 @@ type: standard
 strength: must
 ---
 
-1. **Register (must):** every app has a record in ServiceNow, with its owner and a four-letter code that’s never reused, and everything it runs carries the platform’s required tags.
+1. **Register (must):** every app has a record in the group’s register, with its owner and a four-letter code that’s never reused, and everything it runs carries the platform’s required tags.
 2. **Budget (should):** each account has a monthly budget, with alerts.
 
 Why: someone answers for every system, and a mistake shows up in days, not on the bill.  

@@ -8,7 +8,7 @@
 
 ## We chose
 
-Amazon Web Services (AWS) is the main cloud. New work goes there unless it needs something only Azure or Google Cloud has. The choice is the same as in [DEC-32](dec-32-aws-main.md), which gave a wrong reason: that most of the group’s work already runs there. Nothing runs on the landing zone yet.
+Amazon Web Services (AWS) is the main cloud. New work goes there unless it needs something only Azure or Google Cloud has. The choice is the same as in [DEC-32](closed.md#dec-32), which gave a wrong reason: that most of the group’s work already runs there. Nothing runs on the landing zone yet.
 
 ## Why
 

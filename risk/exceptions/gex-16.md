@@ -33,7 +33,7 @@ An old store of admin passwords that nobody watches is an easy way in. **High.**
 
 ## Who agreed
 
-Nobody yet. The architecture review board approves it, and the chief information officer accepts what’s left.
+Nobody yet. The architecture review board approves it, and the group chief executive accepts what’s left.
 
 ## What’s left
 

@@ -42,7 +42,7 @@ Each layer sets the rules for the one below. The full detail is written once, an
 
 None of these has been measured yet, and no targets are set.
 
-**Top risks:** customer data, service outages, financial crime, cyber attack and ageing systems. The risk register has each one, with its owner, level and controls ([Risk 4](../risk/risks.md#4-risks)).
+**Top risks:** [Risk 4](../risk/risks.md#4-risks) has each one, with its owner, level and controls.
 
 **Risk appetite:** very low for customer data reaching another company. [Risk 2](../risk/appetite.md#2-appetite) has the full statement, and [Risk 3](../risk/strategy.md#3-levels) says who accepts each level of risk.
 
@@ -140,7 +140,7 @@ What the docs describe, and how each thing links to the rest. People and coding 
 | Risk | An owner, a level, its controls, and the policies and requirements that answer it | [Risk 4](../risk/risks.md#4-risks) |
 | Requirement | A control, an owner and a test | [Requirements](requirements.md) |
 | Principle | A check, and any exceptions to it | [Vision 1](vision.md#1-principles) and [1.1](vision.md#11-checks) |
-| Standard | Its policy, the requirement it checks, and any exceptions to it | [Standards](standards.md), each policy, and [Requirements 1](requirements.md#1-coverage) |
+| Standard | Its policy, the requirement it checks where there is one, and any exceptions to it | [Standards](standards.md), each policy, and [Requirements 1](requirements.md#1-coverage) |
 | Pattern | The standards it meets | [Standards](standards.md#patterns) |
 | Blueprint | The patterns and standards it uses, and who uses it | [Blueprints](../blueprints/README.md) |
 | Design | Its blueprint, patterns, standards, owner and the obligations it meets | [Designs](../designs/README.md) |
