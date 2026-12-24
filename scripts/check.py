@@ -6,7 +6,7 @@
     python3 scripts/check.py --root FOLDER       another copy of the repo
 
 It prints each problem as "check: file: what's wrong", then lists the blanks in
-systems/. Blanks are allowed. It exits with 1 if there's any problem.
+systems/, policies/, risk/ and compliance/. Blanks are allowed. It exits with 1 if there's any problem.
 """
 
 import argparse
@@ -22,6 +22,12 @@ SYSTEM_KEYS = ["name", "code", "company", "owner", "lifecycle", "runs-on", "data
 RECORD_LINES = ["Number", "Owner", "Status", "Signed by", "Good until"]
 RECORD_STATUSES = {"Draft", "Accepted", "Replaced", "Ended"}
 REQUIREMENTS = [f"REQ-{n:02}" for n in range(1, 12)]
+POLICY_KEYS = ["id", "name", "owner", "approver", "version", "status", "approved-on", "review-by"]
+POLICY_STATUSES = {"draft", "in use", "approved"}
+POLICY_PARTS = ["Purpose", "Covers", "We commit to", "Answers to", "Standards"]
+DATE = r"\d{4}-\d{2}-\d{2}"
+NOTHING = {"", "nothing", "nothing here", "none"}  # an obligation with this in "What covers it" needs a gap
+HEADINGS = "scripts/headings.txt"
 SAMPLES = "scripts/samples"  # broken on purpose, so left out
 
 SECRETS = {
@@ -66,6 +72,20 @@ def plain(text):
     return re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)
 
 
+def tables(text):
+    """Every table in a page, as (its headings, its rows)."""
+    for block in re.findall(r"(?:^\|.*\|[ \t]*(?:\n|\Z))+", without_code(text), re.M):
+        rows = [[cell.strip() for cell in line.strip()[1:-1].split("|")] for line in block.splitlines()]
+        if len(rows) > 2 and all(re.fullmatch(r":?-+:?", cell) for cell in rows[1]):
+            yield [plain(cell) for cell in rows[0]], [[plain(cell).strip() for cell in row] for row in rows[2:]]
+
+
+def section(text, name):
+    """What's under a level 2 heading, with or without a number in front."""
+    match = re.search(rf"^## (?:\d+\. )?{name}\n(.*?)(?=^## |\Z)", text, re.S | re.M)
+    return match[1] if match else ""
+
+
 def anchors(text):
     """Every place in a page that a link can point to."""
     found = set(re.findall(r"""<a\s[^>]*\b(?:id|name)=["']([^"']+)""", text))
@@ -99,6 +119,9 @@ class Repo:
         self.rules = [p for p in self.files if self.name(p).split("/")[0] in RULE_FOLDERS]
         self.systems = [p for p in self.files if self.name(p).startswith("systems/")]
         self.decisions = [p for p in self.files if self.name(p).startswith("decisions/") and p.name != "README.md"]
+        self.policies = [p for p in self.files if self.name(p).startswith("policies/") and p.name != "README.md"]
+        self.templates = [p for p in self.files if self.name(p).startswith("templates/") and p.name != "README.md"]
+        self.registers = [p for p in self.pages if self.name(p).split("/")[0] in ("risk", "compliance")]
 
     def name(self, path):
         return path.relative_to(self.root).as_posix()
@@ -168,6 +191,9 @@ class Repo:
             if not number or number[1].lower() != match[1]:
                 self.problem("ids", path, "its number doesn't match its file name")
             seen.setdefault(match[1].upper(), []).append((path, None))
+        for path in self.policies:
+            top = dict(front_matter(path.read_text(encoding="utf-8"))[0] or [])
+            seen.setdefault(top.get("id", ""), []).append((path, top.get("name")))
         for rule_id, uses in seen.items():
             for path, _ in uses[1:]:
                 self.problem("ids", path, f"{rule_id} is already used by {self.name(uses[0][0])}")
@@ -177,7 +203,7 @@ class Repo:
                     self.problem("ids", path, f"{rule_id} was used by {old_path}, which is gone, so it can't be used again")
 
     def retired(self):
-        """(ID, file, name) for each rule or decision that Git shows was deleted."""
+        """(ID, file, name) for each rule, decision or policy that Git shows was deleted."""
         def git(*args):
             return subprocess.run(["git", "-C", str(self.root), *args], capture_output=True, text=True, encoding="utf-8")
 
@@ -188,12 +214,12 @@ class Repo:
         if git("rev-parse", "--is-shallow-repository").stdout.strip() == "true":
             self.problem("ids", ".", "Git history is cut short, so deleted IDs can't be checked. Run: git fetch --unshallow")
             return
-        log = git("log", "--diff-filter=D", "--no-renames", "--name-only", "--format=commit %H", "--", *RULE_FOLDERS, "decisions")
+        log = git("log", "--diff-filter=D", "--no-renames", "--name-only", "--format=commit %H", "--", *RULE_FOLDERS, "decisions", "policies")
         commit = None
         for line in log.stdout.splitlines():
             if line.startswith("commit "):
                 commit = line[7:]
-            match = re.match(r"(?:principles|standards|patterns|decisions)/((?:pri|std|pat|dec)-\d+)-", line)
+            match = re.match(r"(?:principles|standards|patterns|decisions|policies)/((?:pri|std|pat|dec|pol)-\d+)-", line)
             if match:
                 left = git("ls-tree", "--name-only", commit, line.split("/")[0] + "/").stdout
                 if f"/{match[1]}-" in left:  # renamed, and it kept its ID
@@ -268,6 +294,144 @@ class Repo:
                     self.problem("decisions", path, f"{match[1]} is blank")
             if found[2][2] and found[2][2] not in RECORD_STATUSES:
                 self.problem("decisions", path, f"status {found[2][2]!r} isn't draft, accepted, replaced or ended")
+
+    def policies_check(self):
+        """Each policy has every line in the format, its ID matches its file name, and an approved one has a date."""
+        if not self.policies:
+            self.problem("policies", "policies/", "has no policies")
+        for path in self.policies:
+            top, body = front_matter(path.read_text(encoding="utf-8"))
+            if [key for key, _ in top or []] != POLICY_KEYS:
+                self.problem("policies", path, f"top lines must be {', '.join(POLICY_KEYS)}, in that order")
+                continue
+            values = dict(top)
+            if not re.fullmatch(r"POL-\d{3}", values["id"]) or path.name != slug(f"{values['id']} {values['name']}") + ".md":
+                self.problem("policies", path, f"file name should be {slug(values['id'] + ' ' + values['name'])}.md")
+            for key, value in top:
+                if not value and key != "approved-on":
+                    self.problem("policies", path, f"{key} is blank")
+            if values["status"] not in POLICY_STATUSES:
+                self.problem("policies", path, f"status {values['status']!r} isn't draft, in use or approved")
+            if values["status"] == "approved" and not values["approved-on"]:
+                self.problem("policies", path, "is approved, and has no approval date")
+            for key in ("approved-on", "review-by"):
+                if values[key] and not re.fullmatch(DATE, values[key]):
+                    self.problem("policies", path, f"{key} isn't a date such as 2027-12-24")
+            if not values["approved-on"]:
+                self.blanks.append((self.name(path), ["approved-on"]))
+            found = re.findall(rf"^({'|'.join(POLICY_PARTS)}):", body, re.M)
+            if found != POLICY_PARTS:
+                self.problem("policies", path, f"must have {', '.join(POLICY_PARTS)}, once each and in that order")
+                continue
+            for part in POLICY_PARTS:
+                if part != "We commit to" and not re.search(rf"^{part}: *\S", body, re.M):
+                    self.problem("policies", path, f"{part} is blank")
+            clauses = body.split("We commit to:")[1].split("Answers to:")[0]
+            numbers = [int(n) for n in re.findall(r"^(\d+)\. +\S", clauses, re.M)]
+            if not numbers or numbers != list(range(1, len(numbers) + 1)):
+                self.problem("policies", path, "its clauses must be numbered from 1, with none missing")
+
+    def coverage(self):
+        """Every standard is listed once in policies/README.md, under a policy or under No policy."""
+        page = self.root / "policies/README.md"
+        if not page.exists():
+            self.problem("coverage", "policies/README.md", "is missing")
+            return
+        standards = {top.get("id") for path, top in self.rule_tops() if self.name(path).startswith("standards/")}
+        policies = {path.stem[:7].upper() for path in self.policies}
+        counts, listed = {}, []
+        for _, rows in tables(section(page.read_text(encoding="utf-8"), "Coverage")):
+            for row in rows:
+                policy = re.match(r"POL-\d{3}|No policy", row[0])
+                if not policy:
+                    self.problem("coverage", page, f"the row {row[0]!r} doesn't start with a policy or No policy")
+                    continue
+                listed.append(policy[0])
+                for first, last in re.findall(r"\bSTD-(\d{3})(?: to STD-(\d{3}))?", row[1]):
+                    for number in range(int(first), int(last or first) + 1):
+                        counts[f"STD-{number:03}"] = counts.get(f"STD-{number:03}", 0) + 1
+        for policy in sorted(policies - set(listed)):
+            self.problem("coverage", page, f"{policy} has no row")
+        for policy in sorted(set(listed) - policies - {"No policy"}):
+            self.problem("coverage", page, f"{policy} has a row, and no file")
+        for standard in sorted(standards | set(counts)):
+            if standard not in standards:
+                self.problem("coverage", page, f"{standard} is listed, and doesn't exist")
+            elif counts.get(standard, 0) != 1:
+                self.problem("coverage", page, f"{standard} must be listed once, and is listed {counts.get(standard, 0)} times")
+
+    def registers_check(self):
+        """Every ID in risk/ and compliance/ is unique. A blank is allowed, and gets listed."""
+        seen = {}
+        for path in self.registers:
+            for headings, rows in tables(path.read_text(encoding="utf-8")):
+                for row in rows:
+                    if headings[0] == "ID":
+                        if not re.fullmatch(r"[A-Z]{3,4}-\d{2}", row[0]):
+                            self.problem("registers", path, f"{row[0]!r} isn't an ID such as RISK-01")
+                        elif row[0] in seen:
+                            self.problem("registers", path, f"{row[0]} is already used in {self.name(seen[row[0]])}")
+                        seen.setdefault(row[0], path)
+                    if len(row) != len(headings):
+                        self.problem("registers", path, f"the row {row[0]!r} has {len(row)} cells, and the table has {len(headings)}")
+                    blank = [heading for heading, cell in zip(headings, row) if not cell]
+                    if blank:
+                        self.blanks.append((f"{self.name(path)}: {row[0]}", blank))
+        for folder in ("risk", "compliance"):
+            if not any(self.name(path).startswith(folder + "/") for path in self.registers):
+                self.problem("registers", folder + "/", "has no pages")
+
+    def obligations(self):
+        """Each obligation names what covers it, or its gap."""
+        page = self.root / "compliance/obligations.md"
+        found = False
+        for headings, rows in tables(page.read_text(encoding="utf-8")) if page.exists() else []:
+            if "What covers it" not in headings or "Gap" not in headings:
+                continue
+            for row in rows:
+                found = True
+                cells = dict(zip(headings, row))
+                if cells["What covers it"].lower() in NOTHING and cells.get("Gap", "").lower() in NOTHING:
+                    self.problem("obligations", page, f"{row[0]} names nothing that covers it, and no gap")
+        if not found:
+            self.problem("obligations", "compliance/obligations.md", "has no obligations")
+
+    def templates_check(self):
+        """Each form names a policy, standard or page that asks for it, and that exists."""
+        if not self.templates:
+            self.problem("templates", "templates/", "has no forms")
+        for path in self.templates:
+            text = path.read_text(encoding="utf-8")
+            asked = re.search(r"^\|.*\| *Asked for by *\|\s*\n\|[-| :]+\|\s*\n\|.*\|([^|\n]*)\| *$", text, re.M)
+            goals = re.findall(r"\[([^\]]*)\]\(<?([^)\s>#]+)", asked[1]) if asked else []
+            if not goals:
+                self.problem("templates", path, "doesn't name what asks for it, with a link")
+            for name, target in goals:
+                goal = self.resolve(path, target)
+                if goal is None or not goal.is_file():
+                    self.problem("templates", path, f"{name} asks for it, and doesn't exist")
+                    continue
+                clause = re.fullmatch(r"POL-\d{3}\.(\d+)", name)
+                if clause and not re.search(rf"^{clause[1]}\. ", goal.read_text(encoding="utf-8"), re.M):
+                    self.problem("templates", path, f"{name} asks for it, and that policy has no clause {clause[1]}")
+
+    def headings(self):
+        """No numbered heading on a docs/ page has gone or changed, going by scripts/headings.txt."""
+        kept = self.root / HEADINGS
+        listed = kept.read_text(encoding="utf-8").splitlines() if kept.exists() else []
+        if not listed:
+            self.problem("headings", HEADINGS, "is missing or empty")
+        now = []
+        for page in self.pages:
+            if self.name(page).startswith("docs/"):
+                text = re.sub(r"^```.*?^```", "", page.read_text(encoding="utf-8"), flags=re.S | re.M)
+                now += [f"{self.name(page)}: {plain(h)}" for h in re.findall(r"^#{2,6} (\d+(?:\.\d+)*\.? .+?)\s*$", text, re.M)]
+        for line in listed:
+            if line not in now:
+                self.problem("headings", line.split(": ")[0], f"the heading {line.partition(': ')[2]!r} has gone or changed")
+        for line in now:
+            if line not in listed:
+                self.problem("headings", line.split(": ")[0], f"the heading {line.partition(': ')[2]!r} is new, so add it to {HEADINGS}")
 
     def links(self):
         """Every link to another file works, and so does the section it points to."""
@@ -346,6 +510,12 @@ CHECKS = {
     "requirements": Repo.requirements,
     "systems": Repo.systems_check,
     "decisions": Repo.decisions_check,
+    "policies": Repo.policies_check,
+    "coverage": Repo.coverage,
+    "registers": Repo.registers_check,
+    "obligations": Repo.obligations,
+    "templates": Repo.templates_check,
+    "headings": Repo.headings,
     "links": Repo.links,
     "images": Repo.images,
     "made-up": Repo.made_up,
@@ -364,10 +534,10 @@ def main():
     for check, where, what in repo.problems:
         print(f"{check}: {where}: {what}")
     if repo.blanks:
-        print("Blanks in systems/, which are allowed:")
+        print("Blanks, which are allowed:")
         for name, blank in repo.blanks:
             print(f"  {name}: {', '.join(blank)}")
-    print(f"{len(repo.rules)} rules, {len(repo.systems)} systems, {len(repo.decisions)} decisions. "
+    print(f"{len(repo.rules)} rules, {len(repo.systems)} systems, {len(repo.decisions)} decisions, {len(repo.policies)} policies, {len(repo.templates)} forms. "
           f"{len(repo.problems)} problem{'' if len(repo.problems) == 1 else 's'}.")
     return 1 if repo.problems else 0
 

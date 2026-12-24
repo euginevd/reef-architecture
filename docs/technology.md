@@ -48,7 +48,7 @@ Each workload picks a tier by how much its loss would hurt. The times are the gr
 
 The platform builds the second region for the top two tiers, and each team proves with a dated test that its app meets the times.
 
-**Tolerance levels are separate.** CPS 230 asks each APRA-regulated company to set three for every critical operation: the longest disruption it would accept, the most data it could lose, and the minimum service it would keep up in the meantime. A tier helps meet them, and doesn’t replace them.
+**Tolerance levels are separate.** CPS 230 asks each APRA-regulated company to set three for every critical operation: the longest disruption it would accept, the most data it could lose, and the minimum service it would keep up in the meantime. A tier helps meet them, and doesn’t replace them. They go in [Risk 6](../risk/critical-operations.md#6-critical-operations).
 
 ## 4. Baseline
 
@@ -57,7 +57,7 @@ What the fictional group already runs, which is its current state. The main syst
 - **Data centres:** Sydney and Melbourne, active and standby. The bank’s systems of record and UnderCover’s policy system run here, and so do the Thales key modules. Health Assist has nothing here.
 - **Cloud:** the landing zone, with AWS carrying most of it.
 - **Staff systems:** Entra ID for sign-in, Microsoft 365, ServiceNow and GitHub, all as a service. Microsoft Sentinel runs in Azure.
-- **Material service providers:** AWS, Microsoft, Google, ServiceNow and each company’s core system vendors.
+- **Material service providers:** their register is in [Risk 7](../risk/service-providers.md#7-service-providers).
 
 ## 5. Reference architectures
 
@@ -80,3 +80,26 @@ Each one has its own file in reference/, with its diagram and a link to its blue
 The network at group level. Each cloud’s own network, its links and its addresses are in the [landing-zones network spec](https://github.com/euginevd/landing-zones/blob/main/docs/spec/network.md).
 
 ![Every way in, out and across goes through a checked point](images/network.svg)
+
+## 7. Status
+
+Where each technology is in its life, so nobody starts something new on one that’s on its way out. The list is *proposed*.
+
+| Status | What it means | Which ones |
+| --- | --- | --- |
+| Adopt | Use it for anything new | Everything in sections 1 and 2 |
+| Hold | Keep it running, and start nothing new on it | The platform’s own stand-ins for the model gateway and agent identity service from Amazon Web Services (AWS), until LZ-30 replaces them |
+| Retire | Move off it | BeyondTrust and HashiCorp Vault, replaced by CyberArk. Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
+
+## 8. Cryptography
+
+Where the group relies on cryptography, and what has to change before quantum computers can break today’s methods. The dates are in [Roadmap 3](roadmap.md#3-fixed-dates), and the full standard is in [landing-zones](https://github.com/euginevd/landing-zones/blob/main/docs/standards/keys-and-secrets.md).
+
+| Where it’s used | What it protects | What changes | By |
+| --- | --- | --- | --- |
+| The public edge | Customers’ connections | New key exchange, then new signing | End of 2027, then end of 2029 |
+| Traffic inside the group | Data moving between systems | New key exchange, then new signing | End of 2028, then end of 2030 |
+| Code and image signing | Proof that code came from the pipeline | New signing methods, then the old ones go | End of 2028, then end of 2030 |
+| Incident evidence signing | Proof that evidence wasn’t changed | Not planned yet (*proposed* gap) |  |
+| Keys for stored data | Every database, file and backup | Nothing listed in the plan yet |  |
+| Links to the data centres | Traffic between the cloud and the group’s own systems | Nothing listed in the plan yet |  |

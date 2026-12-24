@@ -31,4 +31,4 @@ These are the expected test results. None of the tests has been run:
 - **Too many tries:** refused.
 - **Everything in order:** yes or no, and nothing else.
 
-Refused means no answer at all, so nobody can mistake it for a no. The example records for this check are in [DEC-01](../decisions/dec-01-the-bank-answers-yes-or-no.md), [Assurance 4.1](../docs/assurance.md#41-example-review) and [Assurance 5](../docs/assurance.md#5-sign-off).
+Refused means no answer at all, so nobody can mistake it for a no. The example records for this check are in [DEC-01](../decisions/dec-01-the-bank-answers-yes-or-no.md), [Assurance 4.1](../docs/assurance.md#41-example-review) and [Risk 3.1](../risk/strategy.md#31-sign-off).

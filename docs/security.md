@@ -2,12 +2,12 @@
 
 What security has to deliver for every company, what must not happen, and who trusts whom. It starts from what the business needs protected, and traces each need down to a control and its proof.
 
-The rules every project follows are in [Standards](standards.md), and the proof is in [Assurance](assurance.md). How one cloud enforces a rule is in the [landing-zones standards](https://github.com/euginevd/landing-zones/tree/main/docs/standards). What one app adds on top is in its own doc’s Security tab.
+The policy behind it is [POL-001](../policies/pol-001-information-security.md). The rules every project follows are in [Standards](standards.md), and the proof is in [Assurance](assurance.md). How one cloud enforces a rule is in the [landing-zones standards](https://github.com/euginevd/landing-zones/tree/main/docs/standards). What one app adds on top is in its own doc’s Security tab.
 
 ## 1. Position
 
 - **Customer data comes first:** the platform is shared, but customer data stays with the company that holds it. Sharing any of it takes an approved interface.
-- **Security comes from the business:** every control traces back to a risk or goal in [Context 2](context.md#2-drivers), through a requirement.
+- **Security comes from the business:** every control traces back to a risk ([Risk 4](../risk/risks.md#4-risks)) or a goal ([Context 2](context.md#2-drivers)), through a requirement.
 - **The platform carries most of it:** each project gets the shared controls from day one, and adds only what its own app needs.
 - **People stay in charge of AI:** agents use approved models and tools, and can be stopped ([Standards 6](standards.md#standards-6)).
 - **Someone owns it:** the CISO runs security for the group, and each company’s board stays answerable for its own.
@@ -20,9 +20,9 @@ Security works down in six layers, from the business to the proof. The method be
 
 | Layer | What it answers | Where it is |
 | --- | --- | --- |
-| Business | What does the business need to protect? | [Context 1 to 4](context.md#1-group) |
+| Business | What does the business need to protect? | [Context 1](context.md#1-group) to [3](context.md#3-organisation), [Risk](../risk/risks.md) and [Compliance](../compliance/obligations.md) |
 | Needs | What must security deliver, and what must not happen? | [Sections 3](#3-attributes) to [5](#5-domains) |
-| Rules | Which rules and guardrails apply? | [Standards](standards.md), and the guardrails in landing-zones |
+| Rules | Which rules and guardrails apply? | [Policies](../policies/README.md), [Standards](standards.md), and the guardrails in landing-zones |
 | Build | How is each rule built? | landing-zones |
 | Tools | Which products do it? | [Technology 1](technology.md#1-tools), and landing-zones |
 | Checks | How is it run and checked? | [Assurance](assurance.md), and the runbooks in landing-zones |

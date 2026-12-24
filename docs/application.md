@@ -30,3 +30,19 @@ This is the group’s first pattern: [PAT-001](../patterns/pat-001-share-through
 ### 2.1 Account check
 
 The first interface that follows it is the [account check](../reference/account-check.md). It’s designed, and no repo has it yet.
+
+## 3. Interfaces
+
+The connections between systems that matter at group level. The IDs are *proposed*. An interface inside one app stays in that app’s doc.
+
+| ID | From | To | What moves | How | Status |
+| --- | --- | --- | --- | --- | --- |
+| <a id="int-01"></a>INT-01 | UnderCover | Reef Bank | The account check ([Application 2.1](../reference/account-check.md)) | The platform’s hub and firewall | Designed |
+| <a id="int-02"></a>INT-02 | aml-agents | Core banking, Customer records and Financial crime systems | Alerts, customers and transactions, read only. Drafts go back to the case | Private link, through the tool gateway | Stand-ins only |
+| <a id="int-03"></a>INT-03 | travel-claims | Policy system | Policies and cover, read only | Private link, through the tool gateway | Stand-ins only |
+| <a id="int-04"></a>INT-04 | travel-claims | The customer’s PayID | Payouts | Code only, never an agent | Simulated |
+| <a id="int-05"></a>INT-05 | Reef Bank | The Australian Transaction Reports and Analysis Centre (AUSTRAC) | Suspicious matter reports | A person lodges each one | Outside the repos |
+| <a id="int-06"></a>INT-06 | Every account on the platform | Microsoft Sentinel | Security logs | Built in from the first minute | Code only |
+| <a id="int-07"></a>INT-07 | arch-desk | This repo | Principles, standards, patterns and systems, read only | From a copy of the repo | Rules loaded on 23 December 2026 |
+
+**Not designed yet:** what UnderCover sends its underwriter, and how Health Assist deals with hospitals and Medicare.

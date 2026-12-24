@@ -1,0 +1,72 @@
+docs/application.md: 1. Application portfolio
+docs/application.md: 1.1 System map
+docs/application.md: 2. Sharing between companies
+docs/application.md: 2.1 Account check
+docs/application.md: 3. Interfaces
+docs/assurance.md: 1. Owners
+docs/assurance.md: 2. Evidence levels
+docs/assurance.md: 3. Regulator deadlines
+docs/assurance.md: 4. Design reviews
+docs/assurance.md: 4.1 Example review
+docs/assurance.md: 5. Sign-off
+docs/assurance.md: 6. Health check
+docs/assurance.md: 7. Security checks
+docs/assurance.md: 8. Risk levels
+docs/assurance.md: 8.1 Before and after
+docs/assurance.md: 9. Security exceptions
+docs/assurance.md: 10. Foundations
+docs/assurance.md: 11. IRAP
+docs/business.md: 1. Capabilities
+docs/business.md: 1.1 Maturity
+docs/business.md: 2. Banking names
+docs/business.md: 3. Value streams
+docs/business.md: 4. Operating model
+docs/context.md: 1. Group
+docs/context.md: 2. Drivers
+docs/context.md: 3. Organisation
+docs/context.md: 4. Constraints
+docs/context.md: 4.1 Assumptions
+docs/context.md: 5. Frameworks
+docs/context.md: 5.1 Documents
+docs/context.md: 5.2 Sources
+docs/context.md: 5.3 Stakeholders
+docs/context.md: 5.4 Metamodel
+docs/data.md: 1. Classes
+docs/data.md: 2. Retention
+docs/data.md: 3. Loss prevention
+docs/data.md: 4. AI data
+docs/data.md: 5. Data owners
+docs/data.md: 6. Data model
+docs/data.md: 7. Data by system
+docs/portfolio.md: 1. Register
+docs/portfolio.md: 2. Adding one
+docs/portfolio.md: 3. Ideas
+docs/requirements.md: 1. Coverage
+docs/requirements.md: 2. Impact assessment
+docs/requirements.md: 3. Non-functional
+docs/roadmap.md: 1. Current and target
+docs/roadmap.md: 2. Steps
+docs/roadmap.md: 2.1 Transition architectures
+docs/roadmap.md: 3. Fixed dates
+docs/roadmap.md: 4. Technical debt
+docs/roles.md: 1. Cloud Security Architect
+docs/roles.md: 2. Who they work with
+docs/roles.md: 3. RACI
+docs/security.md: 1. Position
+docs/security.md: 2. Layers
+docs/security.md: 3. Attributes
+docs/security.md: 3.1 Traceability
+docs/security.md: 4. Threats
+docs/security.md: 5. Domains
+docs/security.md: 5.1 Trust boundaries
+docs/technology.md: 1. Tools
+docs/technology.md: 2. AI models
+docs/technology.md: 3. Recovery tiers
+docs/technology.md: 4. Baseline
+docs/technology.md: 5. Reference architectures
+docs/technology.md: 6. Network
+docs/technology.md: 7. Status
+docs/technology.md: 8. Cryptography
+docs/vision.md: 1. Principles
+docs/vision.md: 1.1 Checks
+docs/vision.md: 2. AI policy

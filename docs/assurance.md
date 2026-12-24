@@ -1,6 +1,8 @@
 # Assurance
 
-How the group shows its controls exist, work and meet the rules in [Context 4](context.md#4-constraints). Each platform and solution keeps its own evidence.
+How the group shows its controls exist, work and meet the rules in [Compliance 1](../compliance/rules.md#1-rules). Each platform and solution keeps its own evidence.
+
+Sections 3, 5, 7, 8 and 9 now live in [risk/](../risk/strategy.md) and [compliance/](../compliance/rules.md). Their headings stay here with a pointer, because other pages link to them.
 
 ## 1. Owners
 
@@ -25,17 +27,7 @@ The platform’s controls are tested with mocks, the split between companies inc
 
 ## 3. Regulator deadlines
 
-| When | Who is told | By when |
-| --- | --- | --- |
-| A material security incident | APRA | 72 hours (CPS 234) |
-| A material control weakness | APRA | 10 business days (CPS 234) |
-| A material operational risk incident | APRA | 72 hours (CPS 230) |
-| A critical operation outside its tolerance | APRA | 24 hours (CPS 230) |
-| A new or changed agreement for a critical service | APRA | 20 business days (CPS 230) |
-| A material offshoring arrangement, new or significantly changed | APRA | Before it starts (CPS 230) |
-| An eligible data breach | The privacy regulator and the people affected | As soon as practicable |
-
-The affected company’s risk team sends each one, except the agreement and offshoring notices, which come from group risk. A fault in the shared platform can mean a notice from more than one company.
+Who gets told, by when and who sends it is in [Compliance 3](../compliance/deadlines.md#3-deadlines).
 
 ## 4. Design reviews
 
@@ -43,8 +35,8 @@ The architecture review board looks at each project twice: at design, and again 
 
 1. Does it pass the check for each principle, or have an exception that’s in date ([Vision 1.1](vision.md#11-checks))?
 2. Does it meet the 11 requirements, and at what evidence level?
-3. Does it meet the standards, with the group’s tools and approved models (Standards, [Technology 1](technology.md#1-tools) and [2](technology.md#2-ai-models))?
-4. If it has an AI agent, does it meet the AI policy ([Vision 2](vision.md#2-ai-policy))?
+3. Does it meet the standards, with the group’s tools and approved models ([Standards](standards.md), [Technology 1](technology.md#1-tools) and [2](technology.md#2-ai-models))?
+4. If it has an AI agent, does it meet the AI policy ([POL-002](../policies/pol-002-responsible-ai.md))?
 5. Does the build follow every accepted decision, and none that’s been replaced ([Decisions 4](../decisions/README.md#the-five-lines))?
 
 Each review ends in go, go with conditions, or not yet. The answers go in the project’s own Assurance tab.
@@ -78,26 +70,12 @@ This is the account check in [Application 2.1](../reference/account-check.md), t
 | Tools and models | Uses the platform’s hub and firewall, with no AI model | Nothing new was added |
 | AI policy | Doesn’t apply, because there’s no agent | Still doesn’t apply |
 | Decisions | Not asked until review 2 | The bank answers only yes or no, as [DEC-01](../decisions/dec-01-the-bank-answers-yes-or-no.md) says ([Decisions 3](../decisions/dec-01-the-bank-answers-yes-or-no.md)) |
-| Residual risk, the risk left after the controls | Low: someone guesses account numbers | The system owner has accepted it ([section 5](#5-sign-off)) |
+| Residual risk, the risk left after the controls | Low: someone guesses account numbers | The system owner has accepted it ([Risk 3.1](../risk/strategy.md#31-sign-off)) |
 | Outcome | Example: go, with one must-fix condition. The bank’s system owner sets UnderCover’s daily cap before the build starts. The proof is the cap, written into the design | Go if every test passes and the condition is closed. Otherwise, not yet |
 
 ## 5. Sign-off
 
-The review passes the design. An owner then accepts the residual risk, for 12 months at most, at the level set in [section 8](#8-risk-levels). Going live is a separate yes, from the change advisory board ([Context 3](context.md#3-organisation)).
-
-*Example only. Nobody has signed this, and the tests haven’t been run.*
-
-| Part | Account check |
-| --- | --- |
-| Number | SIGN-01 |
-| Owner | The bank’s system owner |
-| Status | Draft |
-| Residual risk | Someone uses the check to guess which account numbers are real |
-| Level | Low. A guess can only get a yes or no, and never money, a balance or access |
-| What’s in place | Consent, a limit on tries, and logs on both sides. All designed, and none built or tested |
-| Signed by | Nobody yet. The bank’s system owner signs it once the tests pass |
-| Good until | 12 months from the signature |
-| Comes back early if | It handles new data, another company connects, the design changes, an attack gets through or a test fails |
+The review passes the design, and an owner then accepts the residual risk. How that works is in [Risk 3.1](../risk/strategy.md#31-sign-off), with the account check as the example.
 
 ## 6. Health check
 
@@ -107,58 +85,30 @@ Once a month, the enterprise architect goes through the group’s records and li
 | --- | --- |
 | Must-fix conditions | One is still open past its date |
 | Exceptions | One is past its end date, or ends in the next 30 days |
-| Sign-offs | One is past its good until date, or something that brings it back early has happened ([section 5](#5-sign-off)) |
+| Sign-offs | One is past its good until date, or something that brings it back early has happened ([Risk 3.1](../risk/strategy.md#31-sign-off)) |
 | Decisions | One is still a draft after 30 days |
 | Yearly reviews, such as interfaces between companies | One is past its date |
 | Requirements and controls | A requirement has no test, or a control has no reason ([Requirements 1](requirements.md#1-coverage)) |
 | Technical debt | The change that clears it is done, and it’s still on the list ([Roadmap 4](roadmap.md#4-technical-debt)) |
+| Policies and registers (*proposed*) | A policy is past its review date, or a register still has a blank that someone was asked to fill ([Policies 2](../policies/README.md#2-register), and [Risk 4](../risk/risks.md#4-risks) to [8](../risk/ai-systems.md#8-ai-systems)) |
 
 ## 7. Security checks
 
-How the group knows its security works.
-
-| What | How it’s checked |
-| --- | --- |
-| Guardrails | Tests on every change, including an insecure sample each one must catch |
-| Live settings | Each cloud’s own security service, and a weekly check for changes made outside the pipeline |
-| People’s access | Reviewed every quarter by managers |
-| Recovery | Dated tests, twice a year for critical systems and yearly for the rest |
-| AI agents | Evaluated and red-teamed before release, with a kill switch test yearly and after a major change |
-| Exceptions, sign-offs and reviews | The monthly health check lists any that are late ([section 6](#6-health-check)) |
+What gets tested, how often and by whom is in [Compliance 5](../compliance/testing.md#5-testing).
 
 ## 8. Risk levels
 
-The level depends on how much harm the risk could do to customers, services or money. A bigger risk needs a more senior person to accept it. Inherent risk is the level before any controls, and residual risk is what’s left once they work. The residual one is what gets accepted.
-
-| Level | Harm | Who accepts it |
-| --- | --- | --- |
-| Low | Minor | The system owner |
-| Medium | Serious | The business owner, with an end date |
-| High | Severe | The company’s chief executive, with a fix under way |
-| Too high | Past the risk appetite ([Context 2](context.md#2-drivers)) | Nobody. The design changes |
-
-- **Likely within a year:** it goes up a level.
-- **End date:** nobody accepts a risk for more than 12 months at a time.
-- **Always too high:** sharing customer data without a lawful reason and approval.
-- **More than one company:** each one the risk touches accepts its own share.
-- **The board:** each company’s board sets its appetite and stays answerable, whoever accepts the risk. Accepting one never cancels a legal duty.
+The levels, and who accepts each one, are in [Risk 3](../risk/strategy.md#3-levels). A project uses the same levels.
 
 ### 8.1 Before and after
 
-The group’s five top risks ([Context 2](context.md#2-drivers)), before the controls and after. The levels are *proposed*. The residual one counts only once the controls are proven live, so until then each risk is treated as if it’s still at its inherent level.
-
-| Risk | Inherent | Main controls | Residual |
-| --- | --- | --- | --- |
-| Customer data stolen, leaked or mixed | Too high | Separate accounts and keys, the data perimeter, and Restricted data kept in Australia | Medium |
-| Service outages | High | Recovery tiers, a second region, and work by hand until systems are back | Medium |
-| A material service provider fails | High | A tested exit plan, and only approved services | Medium |
-| Trouble spreading between companies | High | One company’s keys and network can be cut off alone | Low |
-| A model gives wrong answers | High | Approved models, a person deciding anything material, and a kill switch | Medium |
+The group’s top risks, before and after their controls, are in the risk register ([Risk 4](../risk/risks.md#4-risks)).
 
 ## 9. Security exceptions
 
-- **Exceptions:** each one has an owner, platform and security approval, and an end date within 12 months. It covers one control in one place, and its residual risk is accepted at its level ([section 8](#8-risk-levels)). An exception to one of the group’s eight principles goes to the architecture review board instead ([Vision 1](vision.md#1-principles)).
-- **Changes:** the security rules are reviewed every year, and after a major incident or a change in the law. Before one changes, an impact assessment lists what depends on it ([Requirements 2](requirements.md#2-impact-assessment)).
+How an exception works, and the rules that aren’t met today, are in [Risk 5](../risk/exceptions.md#5-exceptions).
+
+The security rules are reviewed every year, and after a major incident or a change in the law. Before one changes, an impact assessment lists what depends on it ([Requirements 2](requirements.md#2-impact-assessment)).
 
 ## 10. Foundations
 

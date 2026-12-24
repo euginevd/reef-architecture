@@ -59,4 +59,4 @@ Shortcuts taken on purpose, what each one costs until it’s fixed, and the chan
 | Coding agents can merge their own work in aml-agents and travel-claims | A change can go in with no person looking at it | AML-08, TC-08 |
 | travel-claims’ release floor sits below its own bar | A release can pass at 80% when the bar is 90% | TC-17 |
 
-The IDs are entries in each doc’s Changes tab. The health check in [Assurance 6](assurance.md#6-health-check) looks at this list too.
+The IDs are entries in each doc’s Changes tab. The health check in [Assurance 6](assurance.md#6-health-check) looks at this list too. A shortcut that breaks a must rule also needs an exception ([Risk 5.1](../risk/exceptions.md#51-register)).

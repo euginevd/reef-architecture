@@ -1,6 +1,6 @@
 # Requirements
 
-Eleven things every platform and solution has to meet, each traced from a risk or goal in [Context 2](context.md#2-drivers) to the control that meets it and the test that proves it. The table is the group’s requirements traceability matrix, which links each requirement to its reason, its control and its test. A project’s own doc points to these by number and adds its own.
+Eleven things every platform and solution has to meet, each traced from a risk ([Risk 4](../risk/risks.md#4-risks)) or a goal ([Context 2](context.md#2-drivers)) to the control that meets it and the test that proves it. The table is the group’s requirements traceability matrix, which links each requirement to its reason, its control and its test. A project’s own doc points to these by number and adds its own.
 
 | ID | Risk or goal | Requirement | Control | Owner | Proved by | Status |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,7 +10,7 @@ Eleven things every platform and solution has to meet, each traced from a risk o
 | <a id="req-04"></a>[REQ-04](#req-04) | Service outages | Each workload is back within its tier’s time, and each critical operation stays inside its company’s tolerance levels | Recovery tiers ([Technology 3](technology.md#3-recovery-tiers)) and a second region | Each company’s chief executive | A dated recovery test | Tested with mocks for the recovery settings, designed for the recovery time |
 | <a id="req-05"></a>[REQ-05](#req-05) | Third parties | A critical workload on a material service provider has a tested exit plan | The platform’s placement rules | Each company’s chief executive | The plan and its test date on the request | Tested with mocks for the plan on the request, up to each app to rehearse it |
 | <a id="req-06"></a>[REQ-06](#req-06) | Contagion | Trouble in one company can be cut off without touching the others | Accounts per app, and a key area per company | CISO | One company’s keys are revoked and the others keep working | Tested with mocks |
-| <a id="req-07"></a>[REQ-07](#req-07) | Model risk | Only approved AI models are used, and a person decides anything material | GR-13 and the AI policy ([Standards 6](standards.md#standards-6)) | Head of cloud for the models, each company for the decisions | An unapproved model is refused, and each app’s decision records | Tested with mocks for the model, up to each app for the person |
+| <a id="req-07"></a>[REQ-07](#req-07) | Model risk | Only approved AI models are used, and a person decides anything material | GR-13 and the AI rules ([POL-002](../policies/pol-002-responsible-ai.md), [Standards 6](standards.md#standards-6)) | Head of cloud for the models, each company for the decisions | An unapproved model is refused, and each app’s decision records | Tested with mocks for the model, up to each app for the person |
 | <a id="req-08"></a>[REQ-08](#req-08) | Model risk | Every agent has its own identity and can be stopped | An identity for each agent, and a kill switch for each team | Head of cloud | Kill switch test | Tested with mocks |
 | <a id="req-09"></a>[REQ-09](#req-09) | Clean record with regulators | Every change has a reason, an approver and a pipeline run | GR-05 and the change flow | Head of cloud | A change by hand is refused or flagged | Tested with mocks |
 | <a id="req-10"></a>[REQ-10](#req-10) | Clean record with regulators | Logs are complete, locked and kept for seven years | GR-06 and retention ([Data 2](data.md#2-retention)) | CISO | Turning a log off is refused | Tested with mocks |
@@ -54,11 +54,12 @@ An impact assessment lists what depends on something before it changes. Every ch
 | --- | --- |
 | A principle or a requirement | The controls and tests that meet it, and each project’s exceptions |
 | A guardrail or a group standard | The requirements it meets, every company on the platform, and any exception to it |
+| A law or a policy | Its obligations, the standards under it ([Policies 13](../policies/README.md#13-coverage)), and any exception to them |
 | A tool or an AI model | Every project that uses it, with its tests, evaluations and exit plan |
 | A decision | Every record that cites it, and anything built on it |
 | An interface between companies | Both companies, the consent, the logs and the sign-off |
 
-*Example only:* the bank’s account check starts giving a reason with its answer. That touches its design and tests ([Application 2.1](../reference/account-check.md)), the decision to answer only yes or no ([Decisions 3](../decisions/dec-01-the-bank-answers-yes-or-no.md)), both reviews ([Assurance 4.1](assurance.md#41-example-review)) and [REQ-01](#req-01). The sign-off also comes back early, because the design has changed ([Assurance 5](assurance.md#5-sign-off)).
+*Example only:* the bank’s account check starts giving a reason with its answer. That touches its design and tests ([Application 2.1](../reference/account-check.md)), the decision to answer only yes or no ([Decisions 3](../decisions/dec-01-the-bank-answers-yes-or-no.md)), both reviews ([Assurance 4.1](assurance.md#41-example-review)) and [REQ-01](#req-01). The sign-off also comes back early, because the design has changed ([Risk 3.1](../risk/strategy.md#31-sign-off)).
 
 ## 3. Non-functional
 

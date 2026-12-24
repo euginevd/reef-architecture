@@ -19,7 +19,7 @@ Every design follows these. They answer the goals and risks in [Context 2](conte
 
 Each one’s file also has why it’s there and what it means for a project.
 
-A project that departs from one needs an exception, which only the architecture review board can allow. It goes in the project’s own Decisions tab with the reason, an owner and an end date within 12 months. When it ends, the project fixes it or asks again.
+A project that departs from one needs an exception, which only the architecture review board can allow ([Risk 5](../risk/exceptions.md#5-exceptions)).
 
 ### 1.1 Checks
 
@@ -29,15 +29,4 @@ Each principle’s file says when it passes, with one example that passes and on
 
 ## 2. AI policy
 
-Every agent meets ten rules before the model risk committee approves it. They’re based on Australia’s AI Ethics Principles, and each one is written out in [Standards 6](standards.md#standards-6):
-
-1. **Agent ownership** ([STD-026](../standards/std-026-agent-ownership.md))
-2. **Agent inventory** ([STD-027](../standards/std-027-agent-inventory.md))
-3. **Human oversight** ([STD-028](../standards/std-028-human-oversight.md))
-4. **Approved models only** ([STD-029](../standards/std-029-approved-models-only.md))
-5. **Data minimisation** ([STD-030](../standards/std-030-data-minimisation.md))
-6. **Agent evaluation** ([STD-031](../standards/std-031-agent-evaluation.md))
-7. **Fairness testing** ([STD-032](../standards/std-032-fairness-testing.md))
-8. **Agent traceability** ([STD-033](../standards/std-033-agent-traceability.md))
-9. **Agent identity** ([STD-034](../standards/std-034-agent-identity.md))
-10. **Agent kill switch** ([STD-035](../standards/std-035-agent-kill-switch.md))
+What the group commits to with AI is [POL-002](../policies/pol-002-responsible-ai.md). Under it are ten rules that every agent meets before the model risk committee approves it. They’re standards, [STD-026](../standards/std-026-agent-ownership.md) to [STD-035](../standards/std-035-agent-kill-switch.md) ([Standards 6](standards.md#standards-6)).
