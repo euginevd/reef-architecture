@@ -14,15 +14,24 @@ A living reference built around a fictional Australian financial group.
 
 </div>
 
-Security architects get principles, standards, patterns and blueprints, each traced to a business risk. GRC leads get risks and legal duties, each with an owner, a control, its evidence and its gaps.
-
 ## Enterprise context
 
-Reef Financial Group owns a bank, a travel insurance business and a health fund, all on one cloud platform. Each has its own obligations and its own customers’ data, so none may see another’s without approval.
+Reef Financial Group is a fictional listed company that owns a bank, a travel insurance business and a health fund, all on one cloud platform. Each has its own obligations and its own customers’ data, so none may see another’s without approval.
+
+This is the group’s enterprise architecture and GRC repository. It sets the security rules all three companies follow.
 
 <p align="center">
   <img src="docs/images/big-picture.svg" alt="One listed group, three companies, one shared platform" width="100%">
 </p>
+
+What the group wants, and what limits it, decide what its security has to do:
+
+| Driver | For Reef |
+| --- | --- |
+| [Goals](docs/context.md#2-drivers) | Easier to deal with, growth, lower cost to serve, customers’ trust and a clean record with regulators |
+| [Obligations](compliance/rules.md) | APRA’s rules on information security (CPS 234) and operational risk (CPS 230), the Privacy Act, anti-money laundering law and more |
+| [Top risks](risk/posture.md) | Customer data, service outages, third parties, AI and other models, missed obligations, financial crime and cyber attack |
+| [Risk appetite](risk/appetite.md) | Very low for customer data reaching another company, financial crime, unfair treatment of customers and missed legal duties |
 
 ## Security architecture lifecycle
 
@@ -57,6 +66,8 @@ Every rule traces back to the risk or legal duty behind it, and forward to its e
 [The full trace](docs/example.md) has every step, and what isn’t proven yet.
 
 ## Architecture library
+
+Architects will find principles, standards, patterns and blueprints here. GRC leads will find risks and legal duties, each with an owner, a control, its evidence and its gaps.
 
 <p align="center">
   <img src="docs/images/repo-map.svg" alt="Every folder answers one question" width="100%">
