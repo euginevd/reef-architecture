@@ -10,7 +10,6 @@ A living reference for information security and GRC, built around a fictional Au
 
 [![Checks](https://github.com/euginevd/reef-architecture/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/euginevd/reef-architecture/actions/workflows/checks.yml)
 [![Mapped to CPS 234, CPS 230 and the Privacy Act](https://img.shields.io/badge/mapped%20to-CPS%20234%2C%20CPS%20230%2C%20Privacy%20Act-1F6FD6)](compliance/rules.md)
-[![Evidence: none live yet](https://img.shields.io/badge/evidence-none%20live%20yet-57606A)](#implementation-and-evidence-status)
 
 [Context](#enterprise-context) · [Lifecycle](#security-architecture-lifecycle) · [In practice](#architecture-in-practice) · [Library](#architecture-library) · [Implementations](#reference-implementations) · [Evidence](#implementation-and-evidence-status)
 
