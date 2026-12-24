@@ -66,6 +66,8 @@ The [context](docs/context.md) has the full picture, with the group’s goals an
 | Planning what to build | [Business](docs/business.md), [Application](docs/application.md) and [Roadmap](docs/roadmap.md) |
 | A coding agent | [AGENTS.md](AGENTS.md) |
 
+<sub>The method behind it: [Enterprise security architecture handbook](https://arcvault.com.au/resources/enterprise-security-architecture/)</sub>
+
 ## Status
 
 - **The policies:** eight of the nine are drafts. No board has approved anything, because the group is made up.
