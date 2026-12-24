@@ -9,3 +9,5 @@ data-class: Restricted
 recovery-tier: Critical
 yearly-cost:
 ---
+
+See also: [Open banking](../designs/sharing.md).

@@ -18,7 +18,7 @@ The laws and rules each company has to meet, what covers each one, and how the g
 | Consumer Data Right, sharing a customer’s data when they ask | Yes | No | No |
 | Corporations Act 2001, the financial services licence | Yes | Yes, its own licence or its underwriter’s | Not checked |
 | Private Health Insurance Act 2007 | No | No | Yes |
-| Payment Card Industry Data Security Standard (PCI DSS), a card scheme rule and not a law | Yes | Only if it takes card payments itself | Only if it takes card payments itself |
+| Payment Card Industry Data Security Standard (PCI DSS), a card scheme rule and not a law | Yes | Customers pay on a payment company’s own page, so the card number never reaches it ([Card data](../designs/cards.md)) | The same as UnderCover |
 
 - **The parent counts too:** CPS 230 applies to an authorised non-operating holding company ([Context 1](../docs/context.md#1-group)). As head of the group, the parent has to see that it’s applied appropriately across every company, including those APRA doesn’t regulate. So the shared platform and the big cloud providers are managed like material service providers.
 - **Data stays apart:** companies can’t share sensitive information such as health data with each other, health data never feeds pricing, and the bank’s suspicious matter data stays with its AML team, because letting a customer find out (tipping off) is an offence.

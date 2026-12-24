@@ -70,7 +70,7 @@ The [context](docs/context.md) has the full picture, with the group’s goals an
 - **The policies:** eight of the nine are drafts. No board has approved anything, because the group is made up.
 - **The registers:** the ones in risk/ and compliance/ have blanks, where nobody has settled something yet.
 - **The rules:** written, and checked on every pull request.
-- **The controls behind them:** the platform’s are tested with mocks, and none has run in a real cloud yet. The account check between two companies is only designed. [Assurance 2](docs/assurance.md#2-evidence-levels) explains the levels.
+- **The controls behind them:** the platform’s are tested with mocks, and none has run in a real cloud yet. The account check between two companies is only designed, and so is everything in [designs/](designs). [Assurance 2](docs/assurance.md#2-evidence-levels) explains the levels.
 - **Still proposed:** some parts keep that mark until Eugine agrees to them. [What’s still proposed](docs/proposed.md) lists them.
 
 <details>
@@ -123,9 +123,10 @@ A supplier is checked before it’s signed, watched while it runs, and can alway
 | [compliance/](compliance/rules.md) | The laws, what covers each one, the deadlines and how it’s tested |
 | [templates/](templates/README.md) | Twelve blank forms for projects to fill in |
 | [principles/](principles) | Eight rules every design follows, one file each |
-| [standards/](standards) | 49 rules every company and project follows, security included, one file each. [docs/standards.md](docs/standards.md) lists them by section |
+| [standards/](standards) | 50 rules every company and project follows, security included, one file each. [docs/standards.md](docs/standards.md) lists them by section |
 | [patterns/](patterns) | Approved ways to do something, one file each. There’s one so far |
 | [reference/](reference) | Reference designs to copy from, each with its diagram |
+| [designs/](designs) | The group’s own designs, one page each: scams, open banking, card data, laptops and phones, the underwriter, and hospitals and Medicare |
 | [systems/](systems) | One file for each system Reef runs |
 | [decisions/](decisions/README.md) | Group-wide decisions, numbered, with why |
 | [docs/](docs) | The architecture, background and roles |

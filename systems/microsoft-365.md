@@ -9,3 +9,5 @@ data-class:
 recovery-tier: Important
 yearly-cost:
 ---
+
+See also: [Laptops and phones](../designs/devices.md).
