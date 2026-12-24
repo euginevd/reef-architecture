@@ -1,15 +1,15 @@
 # AGENTS.md
 
-For coding agents working in this repo, and the people who work with them. It holds the rules of Reef Financial Group, a made-up Australian financial group. It’s text files and diagrams, plus one small script that checks them. Nothing runs, and nothing gets deployed.
+For coding agents working in this repo, and the people who work with them. It’s the enterprise architecture and governance, risk and compliance (GRC) repository of Reef Financial Group, a made-up Australian financial group, and the master copy that other repos link back to. It’s text files and diagrams, plus one small script that checks them. Nothing runs, and nothing gets deployed.
 
 ## Rules for agents
 
-1. **Never merge.** Open a pull request. A person merges it, and that merge is the signature ([STD-025](standards/std-025-coding-agents-never-merge.md)).
-2. **Never invent a fact.** If something isn’t known, leave it blank and list it in the pull request. A blank in systems/ is fine. A guess isn’t.
+1. **Merge your own pull request once every check passes,** and never before. That’s Eugine’s choice of 24 December 2026, for this repo. [STD-025](standards/std-025-coding-agents-never-merge.md) says the opposite and stays the group’s rule, so this is listed as [GEX-01](risk/exceptions.md#gex-01). An agent’s merge signs nothing.
+2. **Never invent a fact.** If something isn’t known, leave it blank and list it in the pull request. A blank in systems/, risk/ or compliance/ is fine. A guess isn’t.
 3. **Keep the mark.** Anything marked *proposed* keeps that mark until Eugine agrees to it.
 4. **Write it once.** Each fact has one home. Link to it from anywhere else.
 5. **Never reuse an ID,** even after its file is gone.
-6. **Made-up only.** No keys, no real customer data and no real people’s details.
+6. **Made-up only.** No keys, no real customer data and no real people’s details. Don’t invent people either, or a record of an approval, a review or a test that didn’t happen.
 7. **Run the checks** before you open a pull request.
 8. **Stop and ask** before anything that costs money, needs a key or makes something public.
 
@@ -18,20 +18,25 @@ For coding agents working in this repo, and the people who work with them. It ho
 | Folder or file | What’s in it | Read by arch-desk |
 | --- | --- | --- |
 | [README.md](README.md) | What this is, and how to use it | No |
+| [policies/](policies/README.md) | What the group commits to, one file per policy | No |
+| [risk/](risk/strategy.md) | How risk is handled, and the registers | No |
+| [compliance/](compliance/rules.md) | The laws, what covers each one, and proof | No |
+| [templates/](templates/README.md) | Blank forms for projects to fill in | No |
 | [principles/](principles) | One file per principle | Yes, as rules |
 | [standards/](standards) | One file each, security included. [docs/standards.md](docs/standards.md) lists them by section | Yes, as rules |
 | [patterns/](patterns) | One file per approved way to do it | Yes, as rules |
 | [reference/](reference) | Reference designs to copy from | No |
 | [systems/](systems) | One file per system Reef runs | Yes, for portfolio plans |
 | [decisions/](decisions/README.md) | Group-wide decisions, numbered | No |
-| [docs/](docs) | Background, roles and governance | No |
+| [docs/](docs) | The architecture, background and roles | No |
 | [docs/images/](docs/images) | The diagrams, one SVG file each | No |
 | [scripts/](scripts) | The checks, and the samples that test them | No |
 | [.github/workflows/](.github/workflows) | Runs the checks on every pull request | No |
 
 arch-desk reads every file in principles/, standards/ and patterns/, so keep anything that isn’t a rule out of those three. That includes a README.
 
-- **Names with numbers:** “[Vision 1](docs/vision.md#1-principles)” means section 1 of docs/vision.md, and so on. Always make it a link. “[Standards 6](docs/standards.md#standards-6)” is a row in docs/standards.md.
+- **Names with numbers:** “[Vision 1](docs/vision.md#1-principles)” means section 1 of docs/vision.md, and so on. Always make it a link. “[Standards 6](docs/standards.md#standards-6)” is a row in docs/standards.md. “[Risk 4](risk/risks.md#4-risks)” and “[Compliance 2](compliance/obligations.md#2-obligations)” are sections in those folders, so a file there can start at 4. “[Templates 4](templates/privacy-impact-assessment.md)” is a form.
+- **Headings with numbers:** one on a docs/ page never changes, because the handbook and other repos link to it. If its words move, the heading stays with a pointer to their new home. A new one also goes in [scripts/headings.txt](scripts/headings.txt).
 - **Requirements** aren’t rules by themselves. Each one is checked through the rules listed in [Requirements 1](docs/requirements.md#1-coverage).
 - **Tools:** the choices already have records in the landing-zones repo, so link to those and don’t copy them.
 - **How things connect:** [Context 5.4](docs/context.md#54-metamodel) says what links to what. Keep those links whole.
@@ -66,6 +71,39 @@ Fails: customer notes go to an AI model in another country.
 - **A principle:** the rule is what it says, then “It passes when”. After its why comes “For a project”, which says what it means for one.
 - **A pattern:** the rule is followed by its steps.
 - **More detail:** where a rule names a section, link to the file that holds it.
+
+## Policy files
+
+Every policy is one page, with the same parts. The format is *proposed*:
+
+```
+---
+id: POL-003
+name: Access control
+owner: Chief information security officer
+approver: Chief information officer
+version: 0.1
+status: draft
+approved-on:
+review-by: 2027-12-24
+---
+
+Purpose: one or two sentences.
+Covers: who and what.
+We commit to: numbered clauses.
+Answers to: the rules in compliance/ that it meets.
+Standards: a link to its row in the README.
+```
+
+- **File name:** the ID and the name, in lower case with dashes, such as `pol-003-access-control.md`.
+- **Status:** draft, in use or approved. An approved one needs an approval date, and only a real approval gives it one.
+- **The rest:** [Policies 3](policies/README.md#3-format) has it. A new standard also goes under its policy in [Policies 13](policies/README.md#13-coverage).
+
+## Registers and forms
+
+- **Registers:** the tables in risk/ and compliance/. Each row starts with its ID, which is never used twice. Leave a cell empty if nobody has settled it, and the checks list it.
+- **Obligations:** each one names what covers it, or its gap.
+- **Forms:** one page each in templates/, starting with the five lines every record has, then the project and its company. Each names the policy, standard or page that asks for it. A filled copy stays in the project’s own repo.
 
 ## System files
 
@@ -104,7 +142,7 @@ Each decision is one file, named by its number and a few plain words, such as `d
 - **Good until:** A new decision replaces it
 ```
 
-Then it says what was chosen, and why. The status is draft, accepted, replaced or ended. An accepted record is never edited: a new decision replaces it. An agent can write a draft, and can’t sign one. [Decisions 4](decisions/README.md#the-five-lines) has the rest.
+Then it says what was chosen, and why. The status is draft, accepted, replaced or ended. An accepted record is never edited: a new decision replaces it. An agent can write a draft, and can’t sign one, even when it merges the pull request. It writes “Accepted” only for a choice Eugine made, and says so on the “Signed by” line. [Decisions 4](decisions/README.md#the-five-lines) has the rest.
 
 ## Reference designs and docs
 
@@ -140,6 +178,12 @@ python3 scripts/test_check.py   # the checks themselves, on good and broken samp
 | requirements | All 11 have at least one rule, each rule named there exists, and every need in Security 3.1 leads to one |
 | systems | Every line in the format is there. A blank is allowed, and gets listed |
 | decisions | Each record starts with the five lines |
+| policies | Each one has every line in the format, its ID matches its file name, and an approved one has an approval date |
+| coverage | Every standard is listed once in policies/README.md, under a policy or under “No policy” |
+| registers | Every ID in risk/ and compliance/ is unique. A blank is allowed, and gets listed |
+| obligations | Each one names what covers it, or its gap |
+| templates | Each form names a policy, standard or page that asks for it, and that exists |
+| headings | No numbered heading on a docs/ page has gone or changed, going by scripts/headings.txt |
 | links | Every link to another file works, and so does the section it points to |
 | images | Every image a page shows is in the repo and has alt text, and every file in docs/images/ is shown on a page |
 | made-up | No keys, email addresses, phone numbers or payment card numbers |

@@ -1,0 +1,43 @@
+---
+id: POL-001
+name: Information security
+owner: Chief information security officer
+approver: Group board
+version: 3.2
+status: in use
+approved-on:
+review-by: 2027-12-19
+---
+
+Purpose: customers trust the group with their money and their health details, and this is how it keeps them safe.
+
+Covers: all information and systems in every company, and any supplier that holds them.
+
+We commit to:
+
+1. **Ownership.** Every information asset has a named owner accountable for its classification and protection.
+2. **Classification.** Information is classified as public, internal, confidential or restricted. Customer information is restricted.
+3. **Residency.** Restricted information is stored and processed in Australia only.
+4. **Access.** Access is granted on least privilege through the corporate identity provider, reviewed every quarter, and removed when no longer needed. Privileged access is time-bound, approved and recorded.
+5. **Authentication.** People use phishing-resistant multi-factor authentication. Systems use short-lived credentials; long-lived secrets are not permitted.
+6. **Change.** Changes to production systems are reviewed, approved, traceable to a reason, and recorded.
+7. **Encryption.** Information is encrypted at rest with keys the group controls, and in transit with current TLS. Restricted information uses keys held in the group’s HSMs.
+8. **Logging.** Security-relevant events are logged centrally, protected from alteration, and kept for seven years.
+9. **Resilience.** Critical services have tested recovery within Australia, matched to their business impact.
+10. **Third parties.** Material service providers are risk-assessed before use and have a tested exit plan.
+11. **Vulnerabilities.** Systems are scanned and patched within the timeframes the group sets by risk, following ASD Essentials.
+12. **Exceptions.** Exceptions are approved by the asset owner and security, recorded, and expire.
+
+Answers to: [CPS 234](../compliance/rules.md#1-rules).
+
+Standards: [its row in the README](README.md#pol-001)
+
+These are the 12 clauses that were in landing-zones, word for word.
+
+*TLS is Transport Layer Security, which encrypts data as it travels. HSMs are hardware security modules, which hold keys. ASD Essentials is the Australian Signals Directorate’s baseline for enterprise systems.*
+
+Three things to know when reading it:
+
+- **Clause 3 is the minimum.** [STD-001](../standards/std-001-customer-data-stays-in-australia.md) goes further, and keeps Confidential data in Sydney and Melbourne too.
+- **Clause 7 isn’t met on Azure yet.** Those keys are imported, so they live inside Azure ([Roadmap 4](../docs/roadmap.md#4-technical-debt)).
+- **Clause 11 needs its timeframes.** Nobody has set them yet ([STD-049](../standards/std-049-vulnerability-management.md)).

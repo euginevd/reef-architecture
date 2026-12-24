@@ -1,6 +1,6 @@
 # Data
 
-The group’s four data classes, and the rules that hold for data in every company. Each app maps its own data to them in its own doc.
+The group’s four data classes, who owns each kind of data and which system holds it. The policy behind it is [POL-004](../policies/pol-004-data-classification-and-handling.md). Each app maps its own data to them in its own doc.
 
 ## 1. Classes
 
@@ -47,3 +47,46 @@ Each data owner decides who may see their data, how long it’s kept and whether
 | Members, claims and invoices | Health Assist | Restricted, health | Head of member services, with the privacy officer for any new use |
 | Security logs | Group | Restricted where they hold customer data | Chief information security officer |
 | Staff records | Group | Confidential | Head of people |
+
+## 6. Data model
+
+The main things the group keeps records about, and how they connect. It’s *proposed*, and each solution’s doc has its own detail.
+
+| Company | Record | Linked to |
+| --- | --- | --- |
+| Reef Bank | Customer | Their accounts, identity checks and risk rating |
+| Reef Bank | Account | One or more customers, and its transactions |
+| Reef Bank | Transaction | An account |
+| Reef Bank | Alert | A customer, the transactions behind it and an analyst’s decision |
+| Reef Bank | Suspicious matter report | One or more alerts |
+| UnderCover | Policy | A customer, the people travelling and their cover |
+| UnderCover | Claim | A policy, its documents, a decision and any payment |
+| Health Assist | Member | Their cover, and the people on it |
+| Health Assist | Claim | A member, an invoice, a decision and any benefit paid |
+| Group | System | A company, an owner, a data class and a recovery tier |
+| Group | AI agent | A system, an identity, a model and a risk rating |
+
+**No shared customer record:** the same person can be a customer of all three companies, and nothing joins those records up. That’s on purpose, because the companies can’t see each other’s customers ([POL-009.5](../policies/pol-009-privacy.md)).
+
+## 7. Data by system
+
+Which system holds the master copy of each kind of data, and which ones only use it. It’s *proposed*. The systems are in [Application 1](application.md#1-application-portfolio).
+
+| System | Holds the master copy of | Uses |
+| --- | --- | --- |
+| Core banking | Accounts, deposits and their transactions |  |
+| Payments and cards | Payments, and card details |  |
+| Lending | Loans |  |
+| Customer records | Customers, identity checks and risk ratings |  |
+| Financial crime systems | Alerts, case notes and decisions | Transactions and customers |
+| Data warehouse | Nothing. It holds copies, for reports |  |
+| aml-agents | Its findings and draft reports | Alerts, customers and transactions, read only |
+| Policy system | Policies |  |
+| travel-claims | Travel claims, decisions and payouts | Policies |
+| health-assist |  |  |
+| arch-desk | Signed design reviews | This repo’s rules, read only |
+| Microsoft 365 | Staff documents and email |  |
+| ServiceNow | Records of systems, agents, changes and incidents |  |
+| GitHub | Code, and the documents in these repos |  |
+
+The blanks are real gaps. No system is named for Health Assist’s members and claims yet ([Risk 6](../risk/critical-operations.md#6-critical-operations)), and nobody has settled what the bank’s own systems share with each other.

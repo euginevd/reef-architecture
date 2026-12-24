@@ -1,6 +1,10 @@
 # Standards
 
-The rules are the group’s own. Sections 1 to 9 are its nine sets of security rules. CISO is short for chief information security officer.
+The rules every company and project follows, security included. [Requirements 1](requirements.md#1-coverage) says which rules check each requirement, and [Policies 13](../policies/README.md#13-coverage) says which policy each one puts into practice. Sections 1 to 9 are the group’s nine sets of security rules. CISO is short for chief information security officer.
+
+A must rule holds up a design until it’s fixed or has an exception ([Risk 5](../risk/exceptions.md#5-exceptions)). A should rule can wait, with a condition and a date.
+
+The rules are the group’s own. [What’s still proposed](proposed.md) lists the parts that keep that mark.
 
 | Section | Standards | Owner |
 | --- | --- | --- |
@@ -16,8 +20,6 @@ The rules are the group’s own. Sections 1 to 9 are its nine sets of security r
 | <a id="standards-10"></a>10. Running | [STD-046 Application register](../standards/std-046-application-register.md)<br>[STD-047 Budget](../standards/std-047-budget.md)<br>[STD-048 Speed target](../standards/std-048-speed-target.md) | Architecture review board |
 
 - **Separation:** the platform is shared. Customer data stays with the company that holds it, as if the others were outside the group.
-- **AI agents:** the first ten are the group’s AI policy ([Vision 2](vision.md#2-ai-policy)). The last two are security rules on top of it.
+- **AI agents:** the first ten put the group’s AI policy into practice ([POL-002](../policies/pol-002-responsible-ai.md)). The last two are security rules on top of it.
 - **Crypto readiness:** post-quantum cryptography uses algorithms that future quantum computers can’t break. The Australian Signals Directorate (ASD) advises moving off traditional public-key cryptography by the end of 2030.
 - **Not repeated here:** what the principles already cover. That’s an owner, a company and a class for every data set ([PRI-005](../principles/pri-005-business-owns-its-data.md)), the group’s own tools ([PRI-004](../principles/pri-004-reuse-before-new.md)), everything as code ([PRI-006](../principles/pri-006-everything-as-code.md)) and a tested recovery tier ([PRI-008](../principles/pri-008-design-for-failure.md)).
-
-[Requirements 1](requirements.md#1-coverage) says which rules check each requirement.

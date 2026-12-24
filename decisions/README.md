@@ -4,7 +4,7 @@ The group’s own choices, and why. Each platform and solution keeps its own in 
 
 ## Records
 
-Eugine’s choices of 21 to 23 December 2026. [DEC-01](dec-01-the-bank-answers-yes-or-no.md) is an example, and stays a draft.
+Eugine’s choices of 21 to 24 December 2026. [DEC-01](dec-01-the-bank-answers-yes-or-no.md) is an example, and stays a draft.
 
 | Number | Decision | Status |
 | --- | --- | --- |
@@ -32,6 +32,7 @@ Eugine’s choices of 21 to 23 December 2026. [DEC-01](dec-01-the-bank-answers-y
 | [DEC-22](dec-22-old-cryptography-gone-by-2030.md) | Old cryptography gone by 2030 | Accepted |
 | [DEC-23](dec-23-risk-levels-not-scores.md) | Risk levels, not scores | Accepted |
 | [DEC-24](dec-24-no-iso-27001-certification.md) | No ISO 27001 certification | Accepted |
+| [DEC-25](dec-25-one-master-copy.md) | One master copy | Accepted |
 
 [DEC-16](dec-16-business-led-security.md) to [DEC-24](dec-24-no-iso-27001-certification.md) are the choices behind the group’s security design.
 
@@ -78,7 +79,7 @@ Decisions, reviews, exceptions and sign-offs all start with the same five lines,
 | Number | One that’s never used again, even after the record is replaced |
 | Owner | The person or team that keeps it true |
 | Status | Draft, accepted, replaced or ended |
-| Signed by | Who signed, and when. The review board’s chair signs decisions, reviews and exceptions to a principle. Platform and security sign exceptions to a security rule. The risk owner signs a sign-off ([Assurance 8](../docs/assurance.md#8-risk-levels)) |
+| Signed by | Who signed, and when. The review board’s chair signs decisions, reviews and exceptions to a principle. Platform and security sign exceptions to a security rule. The risk owner signs a sign-off ([Risk 3](../risk/strategy.md#3-levels)) |
 | Good until | A date within 12 months for an exception or a sign-off. A review lasts until the design changes, and a decision until a new one replaces it |
 
 A record is a draft until the right person signs it, and a draft approves nothing. In a repo, a person merging the pull request is the signature, and Git keeps every version. An AI agent can write a draft, and can’t sign one.

@@ -4,22 +4,17 @@
 
 Reef Financial Group owns a bank, a travel insurance business and a health fund, and this repo holds what’s true for all three. The group, its people, its figures and the systems it runs are all fictional. The project statuses and evidence levels are real, and say what the repos hold today.
 
-Each platform and solution has its own doc for its own detail, and the table below lists them all. Those docs aren’t public, so each name links to its repo where that is. A name and number such as “[Assurance 3](assurance.md#3-regulator-deadlines)” means a file in docs/ and a section in it.
+The repo is the group’s **enterprise architecture and GRC repository** (*name proposed*). GRC is governance, risk and compliance. It’s the master copy that sits above every other repo, and they link back to it.
+
+It’s there to show how a real financial group works, from its policies and risks down to its security architecture. A real group usually keeps its policies and risk registers in a separate library or tool. Reef keeps them beside the architecture, so anyone can follow one risk from the law to its proof ([Compliance 2.1](../compliance/obligations.md#21-one-example)).
+
+Each platform and solution has its own doc for its own detail. Those docs aren’t public, so [Portfolio 1](portfolio.md#1-register) links to its repo where that is, and says how far each one has got. A name and number such as “[Assurance 3](assurance.md#3-regulator-deadlines)” means a file in docs/ and a section in it. “[Risk 3](../risk/strategy.md#3-levels)” means a section in the risk/ folder, and so on for policies/, compliance/ and templates/.
 
 ## The full picture
 
 ![Each layer sets the rules for the one below](images/layers.svg)
 
 Each layer sets the rules for the one below. The full detail is written once, and the other docs carry a short summary where they need it. Business, data, application, technology and security are files in docs/. One gets its own doc only if it outgrows its file.
-
-| Layer | Doc | Status |
-| --- | --- | --- |
-| Enterprise | This repo | Written |
-| Platform | [landing-zones](https://github.com/euginevd/landing-zones) | Written |
-| Solution | [aml-agents](https://github.com/euginevd/aml-agents) | Written |
-| Solution | [travel-claims](https://github.com/euginevd/travel-claims) | Written |
-| Solution | health-assist | Written, with no business case yet |
-| Solution | arch-desk | Written |
 
 ## 1. Group
 
@@ -42,15 +37,9 @@ Goals:
 - **Trust:** money and personal details are safe, and customers are treated fairly.
 - **Clean record with regulators:** every obligation met on time, with proof.
 
-Top risks:
+**Top risks:** customer data, service outages, third parties, contagion between companies and model risk, artificial intelligence (AI) included. The risk register has each one, with its owner, level and controls ([Risk 4](../risk/risks.md#4-risks)).
 
-- **Customer data:** stolen, leaked, or mixed between companies.
-- **Service outages:** payments or claims down for longer than their limit.
-- **Third parties:** a material service provider, meaning a supplier that a critical operation relies on, fails or changes its terms.
-- **Contagion:** a problem in one company spreads to another.
-- **Model risk:** a model, artificial intelligence (AI) included, gives wrong answers that people rely on.
-
-**Risk appetite:** very low for customer data reaching another company, with no sharing unless it’s lawful and approved. It’s low for data, security and outages, and moderate for change that’s tested and can be undone. Each company adds its own. Who accepts each level of risk is in [Assurance 8](assurance.md#8-risk-levels).
+**Risk appetite:** very low for customer data reaching another company. [Risk 2](../risk/appetite.md#2-appetite) has the full statement, and [Risk 3](../risk/strategy.md#3-levels) says who accepts each level of risk.
 
 ## 3. Organisation
 
@@ -62,21 +51,7 @@ Top risks:
 
 ## 4. Constraints
 
-The rules the group works under, and who they apply to.
-
-| Rule | Reef Bank | UnderCover | Health Assist |
-| --- | --- | --- | --- |
-| Cross-industry Prudential Standard (CPS) 230, APRA’s operational risk rule | Yes | Through the group and its underwriter | Yes |
-| CPS 234, APRA’s information security rule | Yes | Through the group and its underwriter | Yes |
-| Financial Accountability Regime | Yes | No, unless it becomes material to the parent | Yes |
-| Privacy Act 1988 | Yes | Yes, medical claims are sensitive | Yes, nearly everything is sensitive |
-| Anti-money laundering and counter-terrorism financing (AML/CTF) Act | Yes | No | No |
-
-- **The parent counts too:** CPS 230 applies to an authorised NOHC. As head of the group, the parent has to see that it’s applied appropriately across every company, including those APRA doesn’t regulate. So the shared platform and the big cloud providers are managed like material service providers.
-- **Data stays apart:** companies can’t share sensitive information such as health data with each other, health data never feeds pricing, and the bank’s suspicious matter data stays with its AML team, because letting a customer find out (tipping off) is an offence.
-- **Automated decisions:** since 10 December 2026, each privacy policy must say which decisions a computer makes or helps with, where they could significantly affect a person.
-
-The deadlines for telling regulators are in [Assurance 3](assurance.md#3-regulator-deadlines).
+The laws and rules the group works under, and which company each one applies to, are in [Compliance 1](../compliance/rules.md#1-rules). What each one asks for is in [Compliance 2](../compliance/obligations.md#2-obligations), and the deadlines for telling regulators are in [Compliance 3](../compliance/deadlines.md#3-deadlines).
 
 ### 4.1 Assumptions
 
@@ -85,7 +60,7 @@ What the group is relying on. If one turns out to be wrong, its owner looks at t
 | Assumption | If it’s wrong | Owner |
 | --- | --- | --- |
 | Approved AI models can keep processing Restricted data in Australia | Agents that use Restricted data stop, and staff work by hand | Head of cloud |
-| Amazon Web Services (AWS) will offer in Melbourne what the three solutions need | They stay in Sydney only, which is an accepted risk today | Head of cloud |
+| Amazon Web Services (AWS) will offer in Melbourne what the three solutions need | They stay in Sydney only. Nobody has signed for that risk yet ([Risk 5.1](../risk/exceptions.md#51-register)) | Head of cloud |
 | The three companies need nearly the same controls | One landing zone no longer suits everyone, and a company may need its own | Chief information security officer (CISO) |
 | UnderCover keeps selling policies that an outside insurer underwrites | It would need its own insurance licence, and APRA’s rules would apply to it directly | UnderCover’s chief executive |
 | Health Assist’s agents will get a business case | health-assist stays a blueprint, and gets no accounts | Health Assist’s chief executive |
@@ -100,20 +75,21 @@ The group uses a small set, each for one job.
 | Enterprise architecture cycle | The order of the work, and the structure: business, data, application and technology | The files in docs/, and the landing-zones and aml-agents docs |
 | Business-led security | Security that starts from what the business needs | [Security](security.md) and [Standards](standards.md) here, and the Security tab of every other doc |
 | [Banking Industry Architecture Network (BIAN)](https://www.opengroup.org/bian-and-open-group-launch-practical-guide-enterprise-architecture-banking) | Standard names for what a bank does | [Business 2](business.md#2-banking-names) |
-| APRA’s prudential standards | The rules that must be met | [Section 4](#4-constraints) and [Assurance](assurance.md) |
+| APRA’s prudential standards | The rules that must be met | [Compliance](../compliance/rules.md) |
 | Australian Signals Directorate (ASD) guidance | The security controls themselves | The platform’s guardrails, and the ten foundations in [Assurance 10](assurance.md#10-foundations) |
 
 ### 5.1 Documents
 
-The architecture documents the group keeps, and where each one is:
+The architecture and GRC documents the group keeps, and where each one is:
 
 | Document | Here |
 | --- | --- |
+| **Architecture** |  |
 | Architecture principles | [Vision 1](vision.md#1-principles) |
 | Business goals and drivers | [Context 2](#2-drivers) |
 | Architecture vision | [Vision](vision.md) and [Roadmap 1](roadmap.md#1-current-and-target) |
 | Architecture definition | [Business](business.md), [Data](data.md), [Application](application.md) and [Technology](technology.md), with the current and target state in [Roadmap 1](roadmap.md#1-current-and-target) |
-| Security architecture | [Security](security.md), [Standards](standards.md) and [Assurance 7 to 11](assurance.md#7-security-checks) |
+| Security architecture | [Security](security.md), [Standards](standards.md) and [Assurance 10](assurance.md#10-foundations) |
 | Requirements specification | [Requirements](requirements.md) |
 | Roadmap | [Roadmap](roadmap.md) |
 | Compliance assessment | [Assurance 4](assurance.md#4-design-reviews) |
@@ -121,9 +97,20 @@ The architecture documents the group keeps, and where each one is:
 | Repository of standards and solutions | [Standards](standards.md), [Technology 1](technology.md#1-tools), [Portfolio](portfolio.md) and [Decisions](../decisions/README.md) |
 | Capability map and maturity | [Business 1](business.md#1-capabilities) and [1.1](business.md#11-maturity) |
 | Stakeholder map and metamodel | [Context 5.3](#53-stakeholders) and [5.4](#54-metamodel) |
+| Data model, data by system and interfaces | [Data 6](data.md#6-data-model) and [7](data.md#7-data-by-system), and [Application 3](application.md#3-interfaces) |
+| Technology status and cryptography | [Technology 7](technology.md#7-status) and [8](technology.md#8-cryptography) |
 | Building blocks and reference architectures | [Technology 1](technology.md#1-tools) and [5](technology.md#5-reference-architectures) |
+| **Governance, risk and compliance** |  |
+| Policies | [Policies](../policies/README.md) |
+| Risk management strategy and risk appetite statement | [Risk 1](../risk/strategy.md#1-strategy) to [3](../risk/strategy.md#3-levels) |
+| Registers of risks, exceptions, critical operations, service providers and AI systems | [Risk 4](../risk/risks.md#4-risks) to [8](../risk/ai-systems.md#8-ai-systems) |
+| Obligations, regulator deadlines and the accountability map | [Compliance 1](../compliance/rules.md#1-rules) to [4](../compliance/accountability.md#4-accountability) |
+| Control testing plan and evidence | [Compliance 5](../compliance/testing.md#5-testing) and [6](../compliance/testing.md#6-evidence) |
+| Forms, such as a privacy impact assessment | [Templates](../templates/README.md) |
 
 **Left out:** architecture contracts, statements of work, a communications plan and change requests. Docs kept by one person don’t need them, and GitHub issues and pull requests already record who agreed to what.
+
+**Kept elsewhere:** capital, liquidity, credit, pay and board papers. A real bank has them, but they belong to finance and the company secretary and don’t shape a design.
 
 ### 5.2 Sources
 
@@ -142,12 +129,13 @@ Who has an interest in the design, and the part that answers their concern.
 
 | Stakeholder | Their concern | Their view |
 | --- | --- | --- |
-| Company boards and chief executives | What risk they’re accepting, and whether obligations are met | [Section 2](#2-drivers), and [Assurance 3](assurance.md#3-regulator-deadlines), [5](assurance.md#5-sign-off) and [8](assurance.md#8-risk-levels) |
-| Chief risk officer and internal audit | Whether every control has a reason and proof | [Requirements](requirements.md), and [Assurance 2](assurance.md#2-evidence-levels), [7](assurance.md#7-security-checks) and [10](assurance.md#10-foundations) |
+| Company boards and chief executives | What risk they’re accepting, and whether obligations are met | [Section 2](#2-drivers), [Risk 2](../risk/appetite.md#2-appetite) to [4](../risk/risks.md#4-risks), and [Compliance 1](../compliance/rules.md#1-rules) to [4](../compliance/accountability.md#4-accountability) |
+| Chief risk officer and internal audit | Whether every control has a reason and proof | [Risk](../risk/strategy.md), [Compliance](../compliance/rules.md) and [Requirements](requirements.md), then [Assurance 2](assurance.md#2-evidence-levels) and [10](assurance.md#10-foundations) |
+| Privacy officer | Whether people’s details are used fairly, and kept apart | [POL-009](../policies/pol-009-privacy.md), [Data](data.md) and [Templates 4](../templates/privacy-impact-assessment.md) |
 | Chief information officer | What to build, in what order, and what it leaves behind | [Business 1](business.md#1-capabilities), [Application 1](application.md#1-application-portfolio) and [Roadmap](roadmap.md) |
-| CISO | Whether security follows from what the business needs | [Security](security.md), [Standards](standards.md) and [Assurance 7 to 11](assurance.md#7-security-checks) |
+| CISO | Whether security follows from what the business needs | [POL-001](../policies/pol-001-information-security.md), [Security](security.md), [Standards](standards.md) and [Assurance 10](assurance.md#10-foundations) |
 | Head of cloud | What the platform has to offer each company | [Technology](technology.md) and [Requirements](requirements.md), then landing-zones |
-| Solution architects | The rules, tools and patterns to start from | [Vision](vision.md), [Standards](standards.md), [Technology](technology.md) and [Portfolio 2](portfolio.md#2-adding-one) |
+| Solution architects | The rules, tools and patterns to start from | [Vision](vision.md), [Standards](standards.md), [Technology](technology.md), [Templates](../templates/README.md) and [Portfolio 2](portfolio.md#2-adding-one) |
 | Coding agents | Exact rules, with no guessing | [Section 5.4](#54-metamodel), [AGENTS.md](../AGENTS.md) and [Standards](standards.md) |
 
 ### 5.4 Metamodel
@@ -156,10 +144,17 @@ What the docs describe, and how each thing links to the rest. People and coding 
 
 | Thing | Links to | Kept in |
 | --- | --- | --- |
-| Goal or risk | One or more requirements | [Section 2](#2-drivers) |
+| Law or rule | The companies it applies to, and its obligations | [Compliance 1](../compliance/rules.md#1-rules) |
+| Obligation | What covers it, its proof and any gap | [Compliance 2](../compliance/obligations.md#2-obligations) |
+| Policy | An owner, an approver, the rules it answers to and the standards under it | [Policies 2](../policies/README.md#2-register) and [13](../policies/README.md#13-coverage) |
+| Goal | One or more requirements | [Section 2](#2-drivers) |
+| Risk | An owner, a level, its controls and the requirements that answer it | [Risk 4](../risk/risks.md#4-risks) |
 | Requirement | A control, an owner and a test | [Requirements](requirements.md) |
 | Principle | A check, and any exceptions to it | [Vision 1](vision.md#1-principles) and [1.1](vision.md#11-checks) |
-| Standard or pattern | The requirement it checks, and any exceptions to it | [Standards](standards.md), [Application 2](application.md#2-sharing-between-companies) and [Requirements 1](requirements.md#1-coverage) |
+| Standard or pattern | Its policy, the requirement it checks, and any exceptions to it | [Standards](standards.md), [Application 2](application.md#2-sharing-between-companies), [Policies 13](../policies/README.md#13-coverage) and [Requirements 1](requirements.md#1-coverage) |
+| Exception | One rule, one place, an owner and an end date | [Risk 5](../risk/exceptions.md#5-exceptions) |
+| Critical operation | A company, its systems, its suppliers and its tolerance levels | [Risk 6](../risk/critical-operations.md#6-critical-operations) |
+| Service provider | The operations that rely on it, and its exit plan | [Risk 7](../risk/service-providers.md#7-service-providers) |
 | Capability | The company, and the application that covers it | [Business 1](business.md#1-capabilities) |
 | Value stream | The capabilities it uses, in order | [Business 3](business.md#3-value-streams) |
 | Application | An owner, its data, its recovery tier and where it runs | [Application 1](application.md#1-application-portfolio), and each solution’s doc |
