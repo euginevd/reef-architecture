@@ -1,13 +1,17 @@
 # Live systems
 
-Eighteen of the group’s 22 systems are in use today. Nobody has checked them against the group’s rules, so the group can’t say they pass or fail. This is the plan to find out in 2027.
+Eighteen of the group’s 22 systems are in use today. Nobody has checked them, or the security tools around them, against the group’s rules. So the group can’t say they pass or fail. This is how it finds out in 2027.
 
-## The eight checks
+## The twelve checks
 
 | Check | Rule | Proof to ask for | Already known |
 | --- | --- | --- | --- |
-| Sign-in | [STD-013](../standards/std-013-sign-on.md) | Staff use the group’s sign-in with a passkey, and no local accounts are left | Not checked |
+| Where the data is | [STD-001](../standards/std-001-residency.md) | A written answer on where it’s stored and processed, backups and support staff included | Not checked. [GEX-07](../risk/exceptions.md#gex-07) covers three |
+| Kept apart | [STD-009](../standards/std-009-company-isolation.md) and [STD-010](../standards/std-010-interfaces.md) | One company’s staff can’t open another’s records, and every link between two is approved | Not checked |
+| Customer sign-in | [STD-013.2](../standards/std-013-sign-on.md) | A password alone is refused, and a new payee needs a second check | Not checked |
+| Staff sign-in | [STD-013](../standards/std-013-sign-on.md) | Staff use the group’s sign-in with a passkey, and no local accounts are left | Not checked |
 | Admin access | [STD-014](../standards/std-014-read-only.md) | Admins go through CyberArk, and access ends by itself | Not checked |
+| Settings | [STD-054](../standards/std-054-secure-settings.md) | The last comparison with the approved settings | Not checked |
 | Logging | [STD-038](../standards/std-038-immutable-logging.md) | An event from it that arrived in Microsoft Sentinel | Not checked |
 | Patching | [STD-049](../standards/std-049-vulnerability-management.md) | The last Qualys scan, with nothing past its fix time | Not checked |
 | Encryption | [STD-003](../standards/std-003-encrypted-everywhere.md) | Which keys lock it, and who holds them | Not checked |
@@ -19,10 +23,13 @@ A yes needs proof with a date. Anything else is a no, and gets a fix or an [exce
 
 ## The order
 
-Critical systems first, then the ones with the most customer data.
+What protects the rest comes first, then Critical systems, then the ones with the most customer data.
 
 | By | Systems | Who asks their owners | Result |
 | --- | --- | --- | --- |
+| 28 February 2027 | The security tools: Entra ID, CyberArk, Thales, the firewalls, Commvault and Sentinel | CISO’s team, with internal audit looking on | Not checked |
+| 28 February 2027 | Customer sign-in only: Digital banking, UnderCover website and Member app | Enterprise security architect | Not checked |
+| 31 March 2027 | The older cloud accounts, which nobody has counted | Head of cloud | Not counted |
 | 31 March 2027 | Core banking, Payments and cards, Digital banking and Financial crime systems | Enterprise security architect | Not checked |
 | 30 June 2027 | Customer records, Lending, Policy system, Member system, Health claims system and Contact centre | Enterprise security architect | Not checked |
 | 31 July 2027 | UnderCover website, Member app, Microsoft 365, ServiceNow and GitHub | Cloud security architect | Not checked |

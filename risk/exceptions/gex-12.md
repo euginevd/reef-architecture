@@ -4,7 +4,7 @@
 - **Owner:** Chief information officer
 - **Status:** Draft
 - **Signed by:** Nobody yet
-- **Good until:** 23 December 2027, if it’s signed
+- **Good until:** 30 June 2027, if it’s signed
 - **Project:** GitHub Copilot and Claude Code
 - **Company:** Group
 
@@ -12,7 +12,7 @@
 
 ## Standard
 
-[STD-026.2](../../standards/std-026-agent-ownership.md): every agent is risk-rated and in the inventory. [STD-042.1](../../standards/std-042-supplier-risk.md): the model risk committee assesses each AI model before anyone uses it.
+[STD-026.2](../../standards/std-026-agent-ownership.md): every agent is risk-rated and in the inventory. [STD-042.1](../../standards/std-042-supplier-risk.md): the model risk committee assesses each AI model before anyone uses it. [STD-029.1](../../standards/std-029-approved-models.md): agents use “only the models on the approved list”.
 
 ## Why
 
@@ -24,6 +24,7 @@ Code with a hole or a secret in it gets through, or private code goes where it s
 
 ## In the meantime
 
+- Copilot’s data can leave Australia unless it’s limited to models that keep it here ([GitHub](../../systems/github.md)), so no Restricted data goes near it.
 - Every change passes the same checks, whoever wrote it.
 - Nothing the repos describe is live, so they can’t reach customer data or a live cloud.
 

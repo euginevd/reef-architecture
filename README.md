@@ -38,7 +38,7 @@ Every control starts from a risk or goal the business has, and ends in proof:
 | In security | [POL-001](policies/pol-001-information-security.md), then [Security](docs/security.md) and how controls are [tested](compliance/testing.md#5-testing) |
 | In risk or audit | The [policies](policies/README.md), [risks](risk/risks.md) and [obligations](compliance/obligations.md), then [Assurance](docs/assurance.md) |
 | Dealing with something that’s gone wrong | [Incidents](risk/incidents.md), then the [deadlines](compliance/deadlines.md) for telling regulators |
-| On the board | [Appetite](risk/appetite.md), the [top risks](risk/risks.md), the [board report](risk/board-report.md) and what’s [next](compliance/obligations.md#whats-next) |
+| On the board | [Appetite](risk/appetite.md), the [top risks](risk/risks.md), the [board report](risk/board-report.md) and the [2027 plan](compliance/plan.md) |
 | Building an app | The [base](blueprints/base.md) blueprint, the [patterns](docs/standards.md#patterns) and the [platforms](platforms/README.md) |
 | Starting a project | [Portfolio 2](docs/portfolio.md#2-adding-one), then the [forms](templates/README.md) |
 | Holding an idea, or something to buy | [Approvals](docs/approvals.md), then the [third-party lifecycle](docs/suppliers.md) if it’s a purchase |
@@ -61,7 +61,7 @@ Read it from the top down. Each part is there because of the ones above it.
 | 2. [Policies](policies/README.md) | What the group commits to |
 | 3. [Compliance](compliance/README.md) | The laws, and who shows each one is met |
 | 4. [Principles](docs/vision.md#1-principles) | What the group believes, in ten |
-| 5. [Standards](docs/standards.md) | The 31 rules a design has to meet |
+| 5. [Standards](docs/standards.md) | The 32 rules a design has to meet |
 | 6. [Patterns](docs/standards.md#patterns) | Twelve approved ways to solve one problem |
 | 7. [Blueprints](blueprints/README.md) | Nine whole designs to copy |
 | 8. [Decisions](decisions/README.md) | What the group chose, and why |
@@ -77,7 +77,7 @@ Each rule is one short file with an owner, a reason, an example that passes and 
 - **Fictional:** The group, its people, its figures and the systems it runs.
 - **Tested with mocks:** The platform’s controls. None has run in a live cloud yet ([evidence levels](docs/assurance.md#2-evidence-levels)).
 - **Only designed:** The account check between two companies, five of the nine blueprints, the API gateway and what’s in [designs/](designs/README.md). The systems those pages cover can still be in use, and [each one’s file](systems/README.md) says so.
-- **Not approved:** Eleven of the twelve policies are drafts, and no board has approved anything. [What’s still proposed](docs/proposed.md) lists the rest.
+- **Not approved:** Twelve of the thirteen policies are drafts, and no board has approved anything. [What’s still proposed](docs/proposed.md) lists the rest.
 
 A blank in a register means nobody has settled it yet.
 

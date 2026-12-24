@@ -1,7 +1,7 @@
 # GEX-06
 
 - **Number:** GEX-06
-- **Owner:** Chief risk officer
+- **Owner:** Chief information officer
 - **Status:** Draft
 - **Signed by:** Nobody yet
 - **Good until:** 23 December 2027, if it’s signed
@@ -30,7 +30,7 @@ A supplier fails, is attacked or changes its terms, and the group finds out then
 
 ## End date
 
-23 December 2027. The chief risk officer assesses them all, in the order [Risk 7](../service-providers.md#7-service-providers) gives. Each owner rehearses the exit plan for one critical workload.
+23 December 2027. Each supplier’s owner fills in its assessment, in the order [Risk 7](../service-providers.md#7-service-providers) gives, and the chief risk officer checks and signs it. Each owner also rehearses the exit plan for one critical workload.
 
 ## What’s left
 
@@ -42,4 +42,4 @@ A provider has a serious outage or breach, changes its terms or is sold.
 
 ## Who agreed
 
-Nobody yet. The chief risk officer owns this rule and the fix, so the group risk committee approves it, and each company’s chief executive accepts what’s left.
+Nobody yet. The chief risk officer approves it, and each company’s chief executive accepts what’s left.

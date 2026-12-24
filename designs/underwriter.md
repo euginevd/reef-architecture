@@ -8,14 +8,14 @@ UnderCover sells the insurance and handles the claims. A larger insurer, the und
 | --- | --- | --- |
 | Policies sold | Policy number, trip dates, cover and price. No names | Monthly |
 | Claims | Claim number, type, amount, stage and result. No names and no medical details | Monthly |
-| A claim that’s too big for UnderCover to approve | What the underwriter needs to decide it | One at a time |
+| A claim that’s too big for UnderCover to approve | The claim number only. The assessor reads the rest inside UnderCover’s app | One at a time |
 | Bad news | Security incidents, data breaches and complaints that affect the underwriter | When they happen, by the times in the agreement |
 
 - **How:** one interface, from UnderCover to the underwriter only, through the platform’s hub and firewall. Both sides sign in with their own identity, and every message is logged. No email and no spreadsheets.
 - **What comes back:** a yes or no on a big claim, and changes to the policy wording.
 - **Agreement:** it says what’s shared, who can approve how much, and what happens to the data at the end. The underwriter is on the register as [SUP-08](../risk/service-providers.md#sup-08), and it hasn’t been assessed yet.
 
-**Medical details, decided by the enterprise architect on 24 December 2026:** the underwriter can see them, but only for the one claim it has to decide. Its assessor reads it inside UnderCover’s own app, with a sign-in UnderCover controls. Nothing is sent or copied, and every look is logged. The assessor uses a work laptop the group lends them, because [STD-018.2](../standards/std-018-trusted-access.md) doesn’t let in anyone else’s. The details never leave UnderCover, so [STD-010.2](../standards/std-010-interfaces.md) holds as it is.
+**Medical details, decided by the enterprise architect on 24 December 2026:** the underwriter can see them, but only for the one claim it has to decide. Its assessor reads it inside UnderCover’s own app, with a sign-in UnderCover controls. Nothing is sent or copied, and every look is logged. The assessor uses a work laptop the group lends them, because [STD-018.2](../standards/std-018-trusted-access.md) doesn’t let in anyone else’s. The details never leave UnderCover, and the assessor is let in as one named person ([STD-018.1](../standards/std-018-trusted-access.md)). The agreement with the underwriter has to allow it.
 
 ## What it uses
 

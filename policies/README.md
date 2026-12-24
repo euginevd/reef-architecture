@@ -4,7 +4,7 @@ A policy says what the group commits to, whichever company or project it’s for
 
 ![A policy starts with a need, and somebody keeps it current](../docs/images/policy-loop.svg)
 
-## The twelve policies
+## The thirteen policies
 
 | ID | Policy | Owner | Approver | Version | Status | Next review |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20,10 +20,12 @@ A policy says what the group commits to, whichever company or project it’s for
 | [POL-010](pol-010-risk-management.md) | Risk management | Chief risk officer | Group board | 0.1 | Draft | 24 December 2027 |
 | [POL-011](pol-011-financial-crime.md) | Financial crime and scams | AML/CTF compliance officer | Reef Bank’s board | 0.1 | Draft | 24 December 2027 |
 | [POL-012](pol-012-customer-care.md) | Customer care | Group chief executive | Group board | 0.1 | Draft | 24 December 2027 |
+| [POL-013](pol-013-speaking-up.md) | Speaking up | Chief risk officer | Group board | 0.1 | Draft | 24 December 2027 |
 
 *CISO is the chief information security officer.*
 
 - **Who has to approve:** the Australian Prudential Regulation Authority (APRA) wants the board to approve the service provider policy and the business continuity plan (CPS 230). It holds the board responsible for information security (CPS 234) and for risk (CPS 220). The rest are the group’s choice.
+- **Reading them:** staff find them on the intranet, and sign that they’ve read them when they join and every year.
 - **Each company:** its own board adopts these, and can only be stricter.
 - **Draft:** a draft approves nothing. No board has met, because the group is made up.
 - **Exceptions:** they all go through [Risk 5](../risk/exceptions.md#5-exceptions).

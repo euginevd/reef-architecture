@@ -9,7 +9,7 @@ How code gets from a person to production. **Owner:** head of cloud. **Run by:**
 | GitHub, with Advanced Security | Holds all code, runs the pipeline, and blocks a leaked secret or a serious hole |
 | Terraform | Describes everything in the clouds as code |
 | JFrog Artifactory | The one place packages and images come from |
-| GitHub Copilot and Claude Code | The two approved coding agents |
+| GitHub Copilot and Claude Code | The two coding agents in use. Neither is approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
 
 - **Where it reaches:** every team that writes code, whatever it runs on.
 - **How it works:** [PAT-012](../patterns/pat-012-secure-pipeline.md).

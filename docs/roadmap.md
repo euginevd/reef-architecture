@@ -22,9 +22,9 @@ The enterprise architect owns the target state and the roadmap, and checks both 
 | Now | Next | Later |
 | --- | --- | --- |
 | **1. Switching on:** the deploy workflows, then Wiz and Illumio, then the last four guardrails (LZ-23 to LZ-25), with alerts from every cloud in Sentinel ([GEX-10](../risk/exceptions.md#gex-10)) | **The API gateway goes in** ([DEC-26](../decisions/dec-26-api-gateway.md)) | **Quantum-safe encryption reaches internal systems,** by the end of 2028 |
-| **2. The basics of governance:** boards see the policies, limits and tolerance levels, then continuity plans, supplier checks and the first independent test ([Compliance](../compliance/obligations.md#whats-next)) | **Quantum-safe encryption starts at the public edge,** by the end of 2027 | **What follows Payments and cards** is picked by the end of 2027 and in place before its support ends on 31 December 2029 |
+| **2. The basics of governance:** duties already due come first, then night-time monitoring, clean recovery servers, supplier checks and the first independent test ([the 2027 plan](../compliance/plan.md)) | **Quantum-safe encryption starts at the public edge,** by the end of 2027 | **What follows Payments and cards** is picked by the end of 2027 and in place before its support ends on 31 December 2029 |
 | **3. Reef Bank is ready for the scams rules,** which start on 1 July 2027 ([Scams](../designs/scams.md)), and for the open banking change on 10 May 2027 ([Open banking](../designs/sharing.md)) | **The data warehouse moves to the new data platform,** before its support ends on 30 June 2028 ([DEC-28](../decisions/dec-28-data-warehouse.md)) | **Core banking is replaced step by step,** with the old one off by June 2031 ([DEC-27](../decisions/dec-27-core-banking.md)) |
-| **4. First AI agents go live,** with a person approving ([DEC-29](../decisions/dec-29-first-agents.md)). UnderCover joins the platform first: its exit plan, then the last fixes for travel-claims (TC-05, TC-22 to TC-25) | **Newer AI models,** tested and swapped in before today’s could end on 22 September 2027 |  |
+| **4. First AI agents go live,** with a person approving ([DEC-29](../decisions/dec-29-first-agents.md)). The bank settles build or buy for aml-agents first ([GEX-14](../risk/exceptions.md#gex-14)). UnderCover joins the platform first: its exit plan, then the last fixes for travel-claims (TC-05, TC-22 to TC-25) | **Newer AI models,** tested and swapped in before today’s could end on 22 September 2027 |  |
 | **5. Live systems are checked** against the must rules ([Compliance](../compliance/baseline.md)) | **Laptops and phones are managed,** if the money for Microsoft Intune is approved ([GEX-08](../risk/exceptions.md#gex-08)) |  |
 |  | **Health Assist joins the platform:** its request and accounts, once health-assist has a business case (LZ-21, HA-02) |  |
 
@@ -50,6 +50,7 @@ aml-agents goes live in its own stages, behind its own gates ([aml-agents, Rollo
 | By | What |
 | --- | --- |
 | End of 2027 | Post-quantum key exchange at the public edge |
+| 31 March 2027 | The older cloud accounts are counted, and each has an owner |
 | 31 December 2027 | 80% of the older cloud accounts managed as code |
 | 30 June 2028 | 95% of the older cloud accounts managed as code |
 | 30 June 2028 | The data warehouse is off, because its support ends |

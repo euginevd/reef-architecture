@@ -4,7 +4,7 @@
 - **Owner:** Head of cloud
 - **Status:** Draft
 - **Signed by:** Nobody yet
-- **Good until:** 23 December 2027, if it’s signed
+- **Good until:** the first app goes live, or 23 December 2027 if that’s sooner
 - **Project:** landing-zones
 - **Company:** Every company
 
@@ -41,4 +41,4 @@ Any account starts holding customer data.
 
 ## Who agreed
 
-Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.
+Nobody yet. The chief information security officer approves it, and each company’s chief executive accepts what’s left.

@@ -4,10 +4,7 @@ The two systems every company needs to run, whatever it sells. [Business 1](../d
 
 ## Design
 
-| System | Business owner | Where it runs | Data class | Recovery tier |
-| --- | --- | --- | --- | --- |
-| Finance system, for the accounts, invoices and buying | Head of finance | Bought as a service, in Australia | Confidential | Important |
-| People system, for staff records and payroll | Head of people | Bought as a service, in Australia | Confidential | Important |
+The [Finance system](../systems/finance-system.md) does the accounts, invoices and buying. The [People system](../systems/people-system.md) does staff records and payroll. Each file has its owner, class and tier.
 
 **Joining, moving and leaving starts in the people system:**
 

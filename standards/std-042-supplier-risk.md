@@ -6,7 +6,7 @@ type: standard
 strength: must
 ---
 
-1. **Checked first (must):** risk assesses each cloud service, and the model risk committee each AI model, before anyone uses it.
+1. **Checked first (must):** each supplier and cloud service is assessed, and risk checks the answers, before anyone uses it. The model risk committee does the same for each AI model. A small buy gets the light check in [Approvals](../docs/approvals.md).
 2. **A way out (must):** a critical workload on a material service provider has a tested exit plan.
 
 Why: a bad fit is harder to undo later, and suppliers fail or change their terms.  

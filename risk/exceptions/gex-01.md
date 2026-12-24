@@ -12,7 +12,7 @@
 
 ## Standard
 
-[STD-022.3](../../standards/std-022-change-control.md): coding agents “open pull requests and never merge them”.
+[STD-022.1](../../standards/std-022-change-control.md): every change “is reviewed by a person”. [STD-022.3](../../standards/std-022-change-control.md): coding agents “open pull requests and never merge them”.
 
 ## Why
 
@@ -25,6 +25,7 @@ A wrong or harmful change goes in with nobody looking. **Medium** while nothing 
 ## In the meantime
 
 - Every pull request has to pass its checks first.
+- The enterprise architect reads through what agents merged, at each monthly [health check](../../docs/assurance.md#6-health-check).
 - Git keeps every version, so a change can be undone.
 - Nothing these repos describe is running, and their deploy workflows are switched off.
 - An agent’s merge signs nothing.

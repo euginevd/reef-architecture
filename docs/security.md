@@ -64,6 +64,9 @@ What must not happen, and the main control for each. Each solution adds the thre
 | Threat | Main control | Attribute |
 | --- | --- | --- |
 | Stolen credentials | Passkeys, managed devices, no long-lived keys, read-only consoles ([PAT-004](../patterns/pat-004-zero-trust.md)) | Confidential |
+| A fake email, or one that pretends to be the boss or a supplier | Email checks and faked mail refused ([STD-054.4](../standards/std-054-secure-settings.md)), training, and new bank details checked by phone ([Back office](../designs/office.md)) | Confidential |
+| A supplier gets hacked | Checks before signing ([STD-042](../standards/std-042-supplier-risk.md)), narrow access, and steps to cut it off ([Incidents](../risk/incidents.md)) | Confidential |
+| Default or careless settings | Approved settings, compared every month ([STD-054](../standards/std-054-secure-settings.md)) | Controlled |
 | A customer’s account taken over | A passkey, and a second check for anything risky ([PAT-003](../patterns/pat-003-sign-in.md)) | Confidential |
 | A change nobody approved | Only the pipeline can write | Controlled |
 | A poisoned pipeline | Deploy roles trust only the main branch, and actions are pinned by commit | Controlled |
@@ -71,7 +74,7 @@ What must not happen, and the main control for each. Each solution adds the thre
 | Data leaving the country | Region rules, Australian model profiles, copies to Melbourne only | Confidential |
 | Data leaving the group | Data perimeter, private endpoints, one way out | Confidential |
 | Lost evidence | Logs locked in accounts nobody can write to | Accountable |
-| Ransomware ([RISK-09](../risk/risks.md#risk-09)) | Alerts watched day and night, separate networks, locked vaults, and a recovery account with no network path | Available |
+| Ransomware ([RISK-09](../risk/risks.md#risk-09)) | Alerts watched, with nights still to come ([the 2027 plan](../compliance/plan.md)), separate networks, locked vaults, and a recovery account with no network path | Available |
 | Someone on the inside, by accident or on purpose | Checks before they start, split duties, access that ends by itself, and Restricted data logged by name ([POL-003](../policies/pol-003-access-control.md)) | Confidential |
 | Someone walks into a data centre, office or branch | Only people who need to be there get in, and visits are recorded ([POL-003](../policies/pol-003-access-control.md)). Disks are encrypted, so a stolen one is no use | Confidential |
 | An agent out of control | Tool gateway policy, approved models, kill switch | Bounded |

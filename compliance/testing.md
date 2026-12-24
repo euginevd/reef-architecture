@@ -12,11 +12,16 @@ How the group knows its controls work, and how often each one is tested over a y
 | People’s access | Managers review it | Every quarter | Managers |
 | Recovery | Dated tests | Twice a year for Critical, yearly for the rest | Each app’s team |
 | Recovery after ransomware | One critical system restored somewhere clean, from a locked copy | Yearly | Platform team, with the system’s owner |
+| Microsoft 365, ServiceNow and GitHub backups | One of each restored | Yearly | Platform team |
 | AI agents | Evaluated and red-teamed | Before release | Each app’s team, then model risk |
+| AI systems in use | A fresh look by the model risk committee | Every six months if rated High, yearly if not | Model risk |
 | Kill switch | Used for real, in test | Yearly, and after a major change | Platform team |
 | Incident response plans | A practice incident | Yearly | CISO, with each company |
 | Continuity plans | A severe event that could really happen | Yearly | Each company |
 | Exit plans for critical workloads | Rehearsed | Yearly | Each app’s team |
+| Suppliers’ controls | Their own independent reports, and a test of our own for the critical ones | Yearly | Each supplier’s owner, then risk |
+| Data centres, offices and branches | Someone tries to get in who shouldn’t, and the visitor records are checked | Yearly | Internal audit |
+| Checks on new staff | A sample of joiners, to see each check was done before they started | Yearly | Internal audit |
 | Interfaces between companies | Reviewed for whether they’re still needed | Yearly | The interface’s owner |
 | Security controls, design and operation | An independent specialist tests a sample | Yearly | Someone who didn’t build them |
 | Anything customers can reach | A penetration test, where a specialist tries to break in | Before a new one goes live, then yearly | An outside tester |

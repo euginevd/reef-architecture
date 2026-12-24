@@ -56,17 +56,13 @@ The platform builds the second region for the top two tiers, and each team prove
 What the fictional group already runs, which is its current state. The main systems in each company are in [Application 1](application.md#1-application-portfolio).
 
 - **Data centres:** Sydney and Melbourne, active and standby. The bank’s systems of record and UnderCover’s policy system run here, and so do the Thales key modules. Health Assist has nothing here: its own systems are bought as a service.
-- **Cloud:** the landing zone is code only, so nothing runs on it yet. AWS will be the main cloud ([DEC-33](../decisions/dec-33-aws-reasons.md)). The group has older cloud accounts from before it, and nobody has counted them.
+- **Cloud:** the landing zone is code only, so nothing runs on it yet. AWS will be the main cloud ([DEC-33](../decisions/dec-33-aws-reasons.md)). The group has older cloud accounts from before it, and nobody has counted them. That’s due by 31 March 2027 ([the 2027 plan](../compliance/plan.md)).
 - **Staff systems:** Entra ID for sign-in, Microsoft 365, ServiceNow and GitHub, all as a service. Microsoft Sentinel runs in Azure.
 - **Material service providers:** their register is in [Risk 7](../risk/service-providers.md#7-service-providers).
 
 ## 5. Reference architectures
 
-Ready-made designs that teams copy, called blueprints. Each one starts from something already worked out, and names the patterns and standards it uses.
-
-There are nine, and [Blueprints](../blueprints/README.md) lists them with what each is for. Each page says who uses it.
-
-A team that needs something else takes its design to the review board.
+They’re called [blueprints](../blueprints/README.md) here, and there are nine.
 
 ## 6. Network
 
@@ -80,10 +76,10 @@ Where each technology is in its life, so nobody starts something new on one that
 
 | Status | What it means | Which ones |
 | --- | --- | --- |
-| Adopt | Use it for anything new | Everything in sections 1 and 2, apart from Intune |
-| Assess | Being looked at. Nothing relies on it | Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)) |
+| Adopt | Use it for anything new | Everything in sections 1 and 2, apart from Intune and the coding agents |
+| Assess | Being looked at, so nothing new should rely on it | Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)). GitHub Copilot and Claude Code are in use, and not approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
 | Hold | Keep it running, and start nothing new on it | The platform’s own stand-ins for the model gateway and agent identity service from Amazon Web Services (AWS), until LZ-30 replaces them |
-| Retire | Move off it | The old core banking system and the data warehouse. BeyondTrust and HashiCorp Vault, replaced by CyberArk. Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
+| Retire | Move off it | The old core banking system and the data warehouse. BeyondTrust and HashiCorp Vault, replaced by CyberArk, with a switch-off date due by 30 June 2027. Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
 
 ## 8. Cryptography
 
@@ -95,5 +91,5 @@ Where the group relies on cryptography, and what has to change before quantum co
 | Traffic inside the group | Data moving between systems | New key exchange, then new signing. The old key exchange is turned off too | End of 2028, then end of 2030 |
 | Code and image signing | Proof that code came from the pipeline | New signing methods, then the old ones go | End of 2028, then end of 2030 |
 | Incident evidence signing | Proof that evidence wasn’t changed | Two signatures, then the new one only | End of 2028, then end of 2030 |
-| Keys for stored data | Every database, file and backup | Nothing listed in the plan yet |  |
-| Links to the data centres | Traffic between the cloud and the group’s own systems | Nothing listed in the plan yet |  |
+| Keys for stored data | Every database, file and backup | Not decided | The CISO sets a date by 30 June 2027 |
+| Links to the data centres | Traffic between the cloud and the group’s own systems | Not decided | The CISO sets a date by 30 June 2027 |
