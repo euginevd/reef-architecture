@@ -1,14 +1,16 @@
 <div align="center">
 
-<sub>REEF ARCHITECTURE</sub>
+<img src="docs/images/reef-logo.svg" alt="Reef Financial Group logo" width="72">
 
 # Enterprise Security Architecture
 
-**Security Architecture · Information Security · GRC**
+**Reef Financial Group**
 
-A living reference built around a fictional Australian financial group.
+A living reference for information security and GRC, built around a fictional Australian financial group.
 
 [![Checks](https://github.com/euginevd/reef-architecture/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/euginevd/reef-architecture/actions/workflows/checks.yml)
+[![Mapped to CPS 234, CPS 230 and the Privacy Act](https://img.shields.io/badge/mapped%20to-CPS%20234%2C%20CPS%20230%2C%20Privacy%20Act-1F6FD6)](compliance/rules.md)
+[![Evidence: none live yet](https://img.shields.io/badge/evidence-none%20live%20yet-57606A)](#implementation-and-evidence-status)
 
 [Context](#enterprise-context) · [Lifecycle](#security-architecture-lifecycle) · [In practice](#architecture-in-practice) · [Library](#architecture-library) · [Implementations](#reference-implementations) · [Evidence](#implementation-and-evidence-status)
 
@@ -16,7 +18,7 @@ A living reference built around a fictional Australian financial group.
 
 ## Enterprise context
 
-Reef Financial Group is a fictional listed company that owns a bank, a travel insurance business and a health fund, all on one cloud platform. Each has its own obligations and its own customers’ data, so none may see another’s without approval.
+Reef Financial Group is a listed company that owns a bank, a travel insurance business and a health fund, all on one cloud platform. Each has its own obligations and its own customers’ data, so none may see another’s without approval.
 
 This is the group’s enterprise architecture and GRC repository. It sets the security rules all three companies follow.
 
