@@ -13,7 +13,7 @@ The class sets where data may live and who may see it.
 | Confidential | Strategy, internal financials, other system designs, staff data | Teams that need it | Sydney and Melbourne |
 | Restricted | All customer data, claims, transactions, suspicious matter reports | Named roles, logged | Sydney and Melbourne |
 
-Two markers narrow a class further: **tipping-off** for the bank’s suspicious matter data, and **health** for medical details in travel and health claims.
+Three markers narrow a class further: **tipping-off** for the bank’s suspicious matter data, **health** for medical details in travel and health claims, and **card** for the full card number, and the name and expiry date when they’re kept with it ([Card data](../designs/cards.md)).
 
 **How it differs from government:** these are the group’s own classes, as is usual for a bank. Government uses OFFICIAL, OFFICIAL: Sensitive, PROTECTED, SECRET and TOP SECRET, and its Information Security Manual (ISM) sets controls by those. The two scales measure different things, so the group doesn’t match one to the other.
 

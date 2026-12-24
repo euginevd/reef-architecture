@@ -65,7 +65,7 @@ Standards: a link to its row in the README.
 
 ## 13. Coverage
 
-The policy each standard puts into practice. Every one of the 49 has one, apart from the last two.
+The policy each standard puts into practice. Every one of the 50 has one, apart from the last two.
 
 | Policy | Standards under it |
 | --- | --- |
@@ -73,7 +73,7 @@ The policy each standard puts into practice. Every one of the 49 has one, apart 
 | <a id="pol-002"></a>[POL-002](pol-002-responsible-ai.md) Responsible AI | [STD-026](../standards/std-026-agent-ownership.md) to [STD-037](../standards/std-037-tool-restriction.md) |
 | <a id="pol-003"></a>[POL-003](pol-003-access-control.md) Access control | [STD-013](../standards/std-013-single-sign-on.md) to [STD-018](../standards/std-018-trusted-access-only.md) |
 | <a id="pol-004"></a>[POL-004](pol-004-data-classification-and-handling.md) Data classification and handling | [STD-001](../standards/std-001-customer-data-stays-in-australia.md), [STD-002](../standards/std-002-ai-data-keeps-its-class.md), [STD-005](../standards/std-005-no-real-data-in-testing.md) to [STD-008](../standards/std-008-short-agent-memory.md) |
-| <a id="pol-005"></a>[POL-005](pol-005-acceptable-use.md) Acceptable use | None. It’s about how people behave, which a design can’t pass or fail. The standard it needs, for laptops and phones, isn’t written yet |
+| <a id="pol-005"></a>[POL-005](pol-005-acceptable-use.md) Acceptable use | [STD-050](../standards/std-050-managed-devices.md), for laptops and phones. The rest is about how people behave, which a design can’t pass or fail |
 | <a id="pol-006"></a>[POL-006](pol-006-service-providers.md) Service providers | [STD-042](../standards/std-042-third-party-risk-assessment.md) to [STD-044](../standards/std-044-no-training-on-our-content.md) |
 | <a id="pol-007"></a>[POL-007](pol-007-incident-response.md) Incident response | [STD-039](../standards/std-039-central-monitoring.md), [STD-040](../standards/std-040-incident-response.md) |
 | <a id="pol-008"></a>[POL-008](pol-008-business-continuity.md) Business continuity | [STD-041](../standards/std-041-immutable-backups.md), with [PRI-008](../principles/pri-008-design-for-failure.md) for recovery |

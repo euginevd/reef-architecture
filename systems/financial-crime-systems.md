@@ -9,3 +9,5 @@ data-class: Restricted, tipping-off
 recovery-tier: Important
 yearly-cost:
 ---
+
+See also: [Scams](../designs/scams.md).

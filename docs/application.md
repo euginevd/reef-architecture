@@ -45,5 +45,7 @@ The connections between systems that matter at group level. The IDs are *propose
 | <a id="int-06"></a>INT-06 | Every account on the platform | Microsoft Sentinel | Security logs | Built in from the first minute | Code only |
 | <a id="int-07"></a>INT-07 | arch-desk | This repo | Principles, standards, patterns and systems, read only | From a copy of the repo | Rules loaded on 23 December 2026 |
 | <a id="int-08"></a>INT-08 | health-assist | Member system and Health claims system | Cover and claims |  | Designed |
-
-**Not designed yet:** what UnderCover sends its underwriter, and how Health Assist deals with hospitals and Medicare.
+| <a id="int-09"></a>INT-09 | Reef Bank, both ways | Other banks | Name checks and reversals ([Scams](../designs/scams.md)) |  | Designed |
+| <a id="int-10"></a>INT-10 | Reef Bank | Companies the Australian Competition and Consumer Commission (ACCC) has accredited | The data a customer agrees to share ([Open banking](../designs/sharing.md)) | One set of interfaces to the national standards, behind Cloudflare and the central edge | Designed |
+| <a id="int-11"></a>INT-11 | UnderCover | Its underwriter | Policies sold, claims, claims too big to approve, and bad news ([UnderCover and its underwriter](../designs/underwriter.md)) | The platform’s hub and firewall | Designed |
+| <a id="int-12"></a>INT-12 | Hospitals and Medicare, both ways | Health Assist | Cover checks, claims, payments and treatment data ([Hospitals and Medicare](../designs/hospitals.md)) | ECLIPSE, the hub Services Australia runs | Designed |

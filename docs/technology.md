@@ -8,7 +8,7 @@ The group’s tool standards. A project uses these unless the architecture revie
 
 | Area | Group’s choice |
 | --- | --- |
-| Identity and access | Microsoft Entra ID, SailPoint for access reviews, CyberArk for privileged access and secrets |
+| Identity and access | Microsoft Entra ID, SailPoint for access reviews, CyberArk for privileged access and secrets, Microsoft Intune for laptops and phones (*proposed*, the group doesn’t have it yet) |
 | Code and pipeline | GitHub with Advanced Security, Terraform, JFrog Artifactory, GitHub Copilot and Claude Code |
 | Network and edge | Palo Alto firewalls, Cloudflare, Illumio for older servers |
 | Detection | Microsoft Sentinel, Wiz, Palo Alto Cortex XDR (extended detection and response), Qualys |
@@ -100,6 +100,6 @@ Where the group relies on cryptography, and what has to change before quantum co
 | The public edge | Customers’ connections | New key exchange, then new signing | End of 2027, then end of 2029 |
 | Traffic inside the group | Data moving between systems | New key exchange, then new signing | End of 2028, then end of 2030 |
 | Code and image signing | Proof that code came from the pipeline | New signing methods, then the old ones go | End of 2028, then end of 2030 |
-| Incident evidence signing | Proof that evidence wasn’t changed | Not planned yet (*proposed* gap) |  |
+| Incident evidence signing | Proof that evidence wasn’t changed | Two signatures, then the new one only | End of 2028, then end of 2030 |
 | Keys for stored data | Every database, file and backup | Nothing listed in the plan yet |  |
 | Links to the data centres | Traffic between the cloud and the group’s own systems | Nothing listed in the plan yet |  |

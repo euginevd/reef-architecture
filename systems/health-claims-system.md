@@ -11,3 +11,5 @@ yearly-cost:
 ---
 
 It holds claims, invoices and benefits.
+
+See also: [Hospitals and Medicare](../designs/hospitals.md).

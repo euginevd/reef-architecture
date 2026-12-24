@@ -127,16 +127,16 @@ Tested with mocks stays at 2, because it shows that the code is right and not th
 | --- | --- | --- | --- |
 | 1. Centrally managed enterprise identities | 2 | Entra ID sign-in and groups for all three clouds, tested with mocks | Staff signing in to live clouds, with SailPoint filling the groups |
 | 2. High confidence authentication | 2 | Sign-in that resists phishing, and no long-lived keys (GR-09), tested with mocks | A weaker sign-in refused in a live cloud |
-| 3. Contextual authorisation | 1 | The data perimeter (GR-12) is tested with mocks. Nothing checks a person’s device, or rechecks them during a session | Both designed, built and tested live |
+| 3. Contextual authorisation | 1 | The data perimeter (GR-12) is tested with mocks. Checking a person’s device is only designed ([Laptops and phones](../designs/devices.md)), and nothing rechecks them during a session | Both designed, built and tested live |
 | 4. Reliable asset inventory | 1 | Required tags (GR-07) are tested with mocks. The ServiceNow side is only designed | ServiceNow built, and checked against what’s really running |
-| 5. Secure endpoints | 1 | The server agents are tested with mocks. There’s no standard for staff laptops and phones | A standard for laptops and phones, then both tested live |
+| 5. Secure endpoints | 1 | The server agents are tested with mocks. [STD-050](../standards/std-050-managed-devices.md) covers staff laptops and phones, and it’s only designed | Laptops and phones built, then both tested live |
 | 6. Reduced attack surface | 2 | No direct internet (GR-02) and no public storage (GR-03), tested with mocks | Both refused in a live cloud |
 | 7. Resilient networks | 2 | Separate network segments and a second region, tested with mocks | A dated failover test |
 | 8. Secure-by-Design | 2 | Each guardrail has an insecure sample it must catch. The workflows are written and switched off | The workflows on, and blocking an insecure change |
 | 9. Comprehensive validation and assurance | 2 | Tests for every module and policy, run without a cloud account | Live checks and a recovery test, with dates |
 | 10. Continuous and actionable monitoring | 1 | Locked logs (GR-06) are tested with mocks. Alerts from AWS and Microsoft Defender don’t reach Sentinel yet | Every alert in Sentinel, and one followed through to a fix |
 
-Reaching 3 needs the platform running in a real cloud, so there’s an order but no date ([Roadmap 2](roadmap.md#2-steps)). Device checks, and a standard for laptops and phones, aren’t on that roadmap yet.
+Reaching 3 needs the platform running in a real cloud, so there’s an order but no date ([Roadmap 2](roadmap.md#2-steps)). Device checks aren’t on that roadmap yet.
 
 **Credit:** the names and numbers are from ASD’s [Foundations for modern defensible architecture](https://www.cyber.gov.au/business-government/secure-design/secure-by-design/modern-defensible-architecture/foundations-for-modern-defensible-architecture), used under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The scale and the scores aren’t ASD’s.
 

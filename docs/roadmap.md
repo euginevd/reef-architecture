@@ -44,8 +44,10 @@ aml-agents goes live in its own stages, behind its own gates ([aml-agents, Rollo
 | 31 December 2027 | 80% of existing cloud accounts managed as code |
 | 30 June 2028 | 95% of existing cloud accounts managed as code |
 | End of 2028 | Post-quantum key exchange for internal traffic and signing |
+| End of 2028 | Every new incident evidence record gets two signatures, the old one and a new one |
 | End of 2029 | Old signing retired at the public edge |
 | End of 2030 | Old signing retired everywhere |
+| End of 2030 | Every evidence record still being kept has a new signature as well, and the old key stops signing |
 
 ## 4. Technical debt
 

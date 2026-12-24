@@ -18,17 +18,24 @@ Who gets told, and by when. The clock starts when the company becomes aware of i
 | A suspected data breach | Nobody yet. The company finds out whether it’s an eligible one | 30 days to work it out (Privacy Act) |
 | An eligible data breach | The privacy regulator and the people affected | As soon as practicable |
 | A suspicious matter, Reef Bank only | Australian Transaction Reports and Analysis Centre (AUSTRAC) | 3 business days, or 24 hours for terrorism financing |
+| A payment found to be a scam, Reef Bank only | The bank it went to, to ask for it back | 3 business hours ([Scams](../designs/scams.md)). BPAY, SWIFT and credit card payments are as soon as practicable |
+| Another bank’s request about a scam payment into a Reef Bank account | The bank that asked | 1 business hour, with the account restricted ([Scams](../designs/scams.md)) |
 | A reportable breach of a financial services licence | Australian Securities and Investments Commission (ASIC) | 30 days (Corporations Act) |
 | A change to an accountable person or the accountability map | APRA and ASIC | 30 days (FAR) |
 
-The affected company’s risk team sends each one, except the agreement and offshoring notices, which come from group risk. The bank’s AML/CTF compliance officer sends suspicious matter reports. A fault in the shared platform can mean a notice from more than one company.
+The affected company’s risk team sends each one, except the agreement and offshoring notices, which come from group risk. The bank’s AML/CTF compliance officer sends suspicious matter reports, and its head of payments owns the two for scams. A fault in the shared platform can mean a notice from more than one company.
 
 ## 7. Coming up
 
 | Date | What changes | Who it touches |
 | --- | --- | --- |
-| 1 July 2027 | Most [Scams Prevention Framework](https://www.asic.gov.au/regulatory-resources/scams/scams-prevention-framework) duties start | Reef Bank |
+| 31 March 2027 | The scams industry code commences | Reef Bank |
+| 10 May 2027 | The Consumer Data Standards say the customer has to be sent straight to the bank’s app where they have it ([Open banking](../designs/sharing.md)) | Reef Bank |
+| 30 June 2027 | Three parts of the scam policies are due: how risk is assessed, how intelligence is assessed, and how suppliers are kept to it | Reef Bank |
+| 1 July 2027 | Most [Scams Prevention Framework](https://www.asic.gov.au/regulatory-resources/scams/scams-prevention-framework) duties start, and the Australian Financial Complaints Authority (AFCA) takes scam complaints | Reef Bank |
+| 30 September 2027 | Scam training for staff, then every 12 months | Reef Bank |
 | End of 2027 | More scam duties are expected | Reef Bank |
+| 31 December 2027 | The last day phone banking and branches can go without the name check, if they don’t have the technology yet | Reef Bank |
 | 1 January 2028 | The new CPS 510, governance, starts. It asks for a board skills matrix and a conflicts policy | Reef Bank, Health Assist and the parent |
 
 The group’s own dates are in [Roadmap 3](../docs/roadmap.md#3-fixed-dates).

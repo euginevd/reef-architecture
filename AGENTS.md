@@ -26,6 +26,7 @@ For coding agents working in this repo, and the people who work with them. It’
 | [standards/](standards) | One file each, security included. [docs/standards.md](docs/standards.md) lists them by section | Yes, as rules |
 | [patterns/](patterns) | One file per approved way to do it | Yes, as rules |
 | [reference/](reference) | Reference designs to copy from | No |
+| [designs/](designs) | The group’s own designs, one page each | No |
 | [systems/](systems) | One file per system Reef runs | Yes, for portfolio plans |
 | [decisions/](decisions/README.md) | Group-wide decisions, numbered | No |
 | [docs/](docs) | The architecture, background and roles | No |
@@ -147,6 +148,7 @@ Then it says what was chosen, and why. The status is draft, accepted, replaced o
 ## Reference designs and docs
 
 - **Reference designs:** one file each, with its diagram, what it’s for, who uses it and a link to its blueprint in the landing-zones repo, or a line saying there isn’t one yet.
+- **Designs:** one page each in designs/, with what it’s for, the design, who owns it, the rules it meets, the results a test should give and what isn’t known yet. It says that no test has been run. reference/ stays for designs that teams copy.
 - **Docs:** plain Australian English and short sentences. Spell out a term where it first appears. There’s no glossary.
 
 ## Diagrams

@@ -1,0 +1,36 @@
+# UnderCover and its underwriter
+
+UnderCover sells the insurance and handles the claims. A larger insurer, the underwriter, carries the risk and pays. It’s made up and has no name. The design is *proposed*, apart from what a law or a scheme asks for. Nothing here has been built, tested or approved by anyone.
+
+## Design
+
+| What goes | What’s in it | How often |
+| --- | --- | --- |
+| Policies sold | Policy number, trip dates, cover and price. No names | Monthly |
+| Claims | Claim number, type, amount, stage and result. No names and no medical details | Monthly |
+| A claim that’s too big for UnderCover to approve | What the underwriter needs to decide it | One at a time |
+| Bad news | Security incidents, data breaches and complaints that affect the underwriter | When they happen, by the times in the agreement |
+
+- **How:** one interface, from UnderCover to the underwriter only, through the platform’s hub and firewall. Both sides sign in with their own identity, and every message is logged. No email and no spreadsheets.
+- **What comes back:** a yes or no on a big claim, and changes to the policy wording.
+- **Agreement:** it says what’s shared, who can approve how much, and what happens to the data at the end. The underwriter goes on the register, because it’s one of the suppliers to assess next ([Risk 7](../risk/service-providers.md#7-service-providers)).
+
+**Medical details, decided by Eugine on 24 December 2026:** the underwriter can see them, but only for the one claim it has to decide. Its assessor reads it inside UnderCover’s own app, with a sign-in UnderCover controls. Nothing is sent or copied, and every look is logged. The details never leave UnderCover, so [STD-011](../standards/std-011-prohibited-data-sharing.md) holds as it is.
+
+## Who owns it
+
+UnderCover’s head of claims operations.
+
+## Rules it meets
+
+- [STD-010](../standards/std-010-approved-interfaces-only.md), [STD-011](../standards/std-011-prohibited-data-sharing.md) and [STD-042](../standards/std-042-third-party-risk-assessment.md)
+- [POL-006](../policies/pol-006-service-providers.md), because the underwriter is a supplier too
+
+## Expected test results
+
+No test has been run. A test should show: the monthly file has no names or medical details, and the assessor can open the one claim and nothing else.
+
+## Not known yet
+
+- The amount UnderCover can approve by itself.
+- The underwriter’s own deadlines.
