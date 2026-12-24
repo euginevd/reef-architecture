@@ -30,6 +30,7 @@ Together they’re the architecture library. Each fact sits in one of them, and 
 | Folder or file | What’s in it | Read by arch-desk |
 | --- | --- | --- |
 | [README.md](README.md) | What this is, and how to use it | No |
+| [SECURITY.md](SECURITY.md) | How to report a problem. Without it, GitHub shows docs/security.md in its place, with broken links | No |
 | [policies/](policies/README.md) | What the group commits to, one file per policy | No |
 | [risk/](risk/README.md) | How risk is handled, the registers, incidents, the board report and draft exceptions | No |
 | [compliance/](compliance/README.md) | The laws, what covers each one, proof, the 2027 plan, and the checks live systems still need | No |
