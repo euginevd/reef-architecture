@@ -8,8 +8,9 @@ The loop follows [ISO 37301](https://www.iso.org/standard/75080.html), the stand
 
 | Page | What’s in it |
 | --- | --- |
-| [Rules](rules.md) | The 19 laws and rules, and which company each one applies to |
-| [Obligations](obligations.md) | The 25 duties, who owns each one and what covers it |
+| [Rules](rules.md) | The 21 laws and rules, and which company each one applies to |
+| [Obligations](obligations.md) | The 27 duties, who owns each one and what covers it |
+| [The 2027 plan](plan.md) | Every known gap, who closes it and by when |
 | [Deadlines](deadlines.md) | Who gets told by when, and what’s coming |
 | [Accountability](accountability.md) | Which executive answers for what |
 | [Testing](testing.md) | How controls are tested, and where the proof is kept |

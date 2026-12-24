@@ -40,6 +40,8 @@ BROKEN = {
     "coverage": ("coverage", "STD-002 must be listed once, and is listed 0 times"),
     "coverage-twice": ("coverage", "STD-002 must be listed once, and is listed 2 times"),
     "registers": ("registers", "RISK-01 is already used"),
+    "exceptions": ("exceptions", "its Good until doesn't match the register"),
+    "exceptions-owner": ("exceptions", "its owner approves it"),
     "obligations": ("obligations", "OBL-02 names nothing that covers it, and no gap"),
     "templates": ("templates", "doesn't name what asks for it"),
     "templates-clause": ("templates", "has no clause 9"),

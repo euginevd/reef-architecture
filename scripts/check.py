@@ -438,6 +438,22 @@ class Repo:
             if not any(self.name(path).startswith(folder + "/") for path in self.registers):
                 self.problem("registers", folder + "/", "has no pages")
 
+    def exceptions(self):
+        """Each draft exception ends when the register says, and nobody approves their own."""
+        register = self.root / "risk/exceptions.md"
+        rows = [row for _, rows in tables(register.read_text(encoding="utf-8")) for row in rows] if register.exists() else []
+        for row in rows:
+            page = self.root / f"risk/exceptions/{row[0].lower()}.md"
+            if not page.exists():
+                continue
+            text = page.read_text(encoding="utf-8")
+            owner = re.search(r"^- \*\*Owner:\*\* *(.+)$", text, re.M)
+            until = re.search(r"^- \*\*Good until:\*\* *(.+?)(?:, if it’s signed)?$", text, re.M)
+            if not until or until[1] not in row[-1]:
+                self.problem("exceptions", page, "its Good until doesn't match the register")
+            if owner and re.search(rf"the {re.escape(owner[1])} approves", text, re.I):
+                self.problem("exceptions", page, "its owner approves it")
+
     def obligations(self):
         """Each obligation names what covers it, or its gap."""
         page = self.root / "compliance/obligations.md"
@@ -574,6 +590,7 @@ CHECKS = {
     "policies": Repo.policies_check,
     "coverage": Repo.coverage,
     "registers": Repo.registers_check,
+    "exceptions": Repo.exceptions,
     "obligations": Repo.obligations,
     "templates": Repo.templates_check,
     "headings": Repo.headings,

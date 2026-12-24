@@ -1,15 +1,12 @@
 # Roles
 
-Who does what. [Section 2](#2-who-they-work-with) has every role. Section 1 is the one these docs are written from.
+Who does what. [Section 2](#2-who-they-work-with) has the full list.
 
 ## 1. Cloud Security Architect
 
-It keeps the cloud platform secure for every company, by turning the group’s security rules into controls each project gets from day one.
-
-The role also covers security for the AI that runs on the platform.
+These docs are written from this role’s view. It turns the group’s security rules into controls every project gets from day one, on all three clouds and for the AI that runs on them.
 
 - **Owns:** the security design of landing-zones, which covers guardrails, identity, the data perimeter, keys and logging.
-- **Helps write:** the group’s security rules, so they can be built in all three clouds.
 - **Reviews:** each design that lands on the platform, changes to guardrails, and requests for an exception.
 - **Leaves to others:** accepting risk, which is the company’s call, and the design inside each app.
 
@@ -17,9 +14,12 @@ The role also covers security for the AI that runs on the platform.
 
 | Role | What they do |
 | --- | --- |
+| Group chief executive, and each company’s chief executive | Answer for their company’s risks, customers and critical operations |
+| Chief information officer | Answers for technology, and the systems critical operations rely on |
 | Chief information security officer (CISO) | Approves the security rules, and runs security for the group |
 | Enterprise architect | Sets the group-wide rules, and owns this repo |
 | Enterprise security architect | Writes the security rules, and looks after the security parts of this repo: Standards, Security and [Assurance 10](assurance.md#10-foundations) and [11](assurance.md#11-irap) |
+| Cloud security architect | Designs the platform’s security ([section 1](#1-cloud-security-architect)) |
 | Other domain architects, such as data and integration | Each looks after one area across every project |
 | Solution architect | Designs one solution, and owns its doc |
 | Solution security architect | Applies the security rules inside one app, and owns its Security tab |
@@ -28,6 +28,10 @@ The role also covers security for the AI that runs on the platform.
 | Chief risk officer | Looks after the risk strategy, the registers, the obligations and the AI rules, and leads the governance, risk and compliance team |
 | Privacy officer | Owns the privacy policy, and signs each privacy impact assessment |
 | Model risk committee | Rates and approves every AI system before it’s used |
+| Head of model risk | Leads the AI and model checks, and reports to the chief risk officer |
+| Security engineering, and the identity team | Run the keys and the sign-in, and approve guardrail changes |
+| Procurement | Runs tenders and contracts |
+| System and business owners | Own one system each, its costs and its fixes. [systems/](../systems/README.md) names them |
 | Head of security operations | Runs the team that watches for attacks, and leads high incidents ([Incidents](../risk/incidents.md)) |
 | Head of cloud | Runs the platform, and leads high outages |
 | Data owners | Decide who sees their data, and how long it’s kept ([Data 5](data.md#5-data-owners)) |
@@ -65,7 +69,7 @@ Running it day to day brings in other people:
 | --- | --- | --- | --- | --- |
 | An incident | CISO, or the chief information officer for an outage | Security operations and the platform team | The system’s owner, privacy and legal | The company’s chief executive |
 | Telling a regulator | The company’s chief executive | Its risk team | CISO, privacy and legal | Group board |
-| Checking a supplier | Chief risk officer | Relationship owner | CISO and procurement | The operation’s owner |
+| Checking a supplier | Chief risk officer | Relationship owner, with risk challenging it | CISO and procurement | The operation’s owner |
 | Fixing security holes | CISO | The system’s team | Platform team | The system’s owner |
 | Testing recovery | Head of cloud | The app’s team | The operation’s owner | Chief risk officer |
 

@@ -10,7 +10,7 @@ The group’s material service providers, from its baseline ([Technology 4](../d
 | <a id="sup-02"></a>SUP-02 | Microsoft | Staff sign-in, Microsoft 365, security monitoring, GitHub and Azure | [OPS-07](critical-operations.md#ops-07), and sign-in for the rest | OpenAI, for the models | Head of cloud |  |  |
 | <a id="sup-03"></a>SUP-03 | Google | Google Cloud, and one approved model | [OPS-07](critical-operations.md#ops-07) |  | Head of cloud |  |  |
 | <a id="sup-04"></a>SUP-04 | ServiceNow | Requests, changes, assets and risk records | [OPS-07](critical-operations.md#ops-07) |  | Chief information officer |  |  |
-| <a id="sup-05"></a>SUP-05 | Each company’s core system vendor | Core banking, payments, the policy system, and Health Assist’s member and claims systems and its app. One vendor could supply more than one | [OPS-01](critical-operations.md#ops-01) to [OPS-06](critical-operations.md#ops-06) |  | Each company’s chief executive |  |  |
+| <a id="sup-05"></a>SUP-05 | Each company’s core system vendor | Core banking, payments, customer records, financial crime systems, the policy system, and Health Assist’s member and claims systems and its app. One vendor could supply more than one | [OPS-01](critical-operations.md#ops-01) to [OPS-06](critical-operations.md#ops-06) |  | Each company’s chief executive |  |  |
 | <a id="sup-06"></a>SUP-06 | Cloudflare | Sits in front of every public app | [OPS-01](critical-operations.md#ops-01), [OPS-02](critical-operations.md#ops-02), [OPS-06](critical-operations.md#ops-06) |  | Head of cloud |  |  |
 | <a id="sup-07"></a>SUP-07 | Palo Alto Networks | Every firewall, and attack detection on servers and laptops | [OPS-01](critical-operations.md#ops-01) to [OPS-07](critical-operations.md#ops-07) |  | Head of cloud |  |  |
 | <a id="sup-08"></a>SUP-08 | UnderCover’s underwriter | Carries the insurance, and decides claims too big for UnderCover | [OPS-06](critical-operations.md#ops-06) |  | UnderCover’s chief executive |  |  |
@@ -31,9 +31,10 @@ No provider has been assessed and no exit plan has been tested, so the last two 
 | --- | --- |
 | CyberArk | The emergency accounts work without it |
 | SailPoint | If it stops, access stays as it is, and managers ask by hand |
+| Venafi, Illumio, JFrog and Apptio | Certificates, network rules and running apps carry on if they stop, and only changes wait |
 | Wiz, Qualys and Datadog | They find problems. Nothing a customer uses stops without them |
 | Finance and people system vendors | No critical operation relies on them within its tolerance |
 
-The night-time security monitoring provider joins once it’s picked. The business impact analysis for each operation can change any of these.
+The night-time security monitoring provider joins once it’s picked ([the 2027 plan](../compliance/plan.md)). The business impact analysis for each operation can change any of these.
 
 *CISO is the chief information security officer.*

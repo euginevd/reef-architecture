@@ -27,6 +27,6 @@ Five things customers feel, and who answers for each:
 | Scams | Reef Bank’s chief executive, with the head of financial crime |
 | Critical operations | Each company’s chief executive, with the chief information officer for the systems |
 
-- **Not a full list:** the regime names its own responsibilities, and nobody has compared this with every one of them.
+- **Not a full list:** the regime names its own responsibilities, and nobody has compared this with every one of them. That’s in [the 2027 plan](plan.md).
 - **The bigger duties apply:** a bank with more than A$20 billion in assets has to send in a map and a statement for each accountable person. Reef Bank has about A$100 billion, so it does, and every accountable company in its group does too ([APRA and ASIC’s guide](https://www.apra.gov.au/system/files/2026-11/Information%20paper%20%28November%202026%29.pdf), November 2026).
 - **Statements:** one for each person, signed by them. This repo has none, because a statement for a made-up person would only look real.

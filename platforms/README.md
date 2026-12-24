@@ -21,4 +21,4 @@ They sit on the landing zone: one safe foundation in three clouds that any team 
 
 *CISO is the chief information security officer.*
 
-**Not in [systems/](../systems/README.md):** the tools behind these pages, such as CyberArk and Sentinel, because no one company owns them. Treat each as Restricted if it holds customer data, keys or logs, and Confidential if not. Identity, keys, network and backup are Critical, because the rest can’t come back without them. The others are Important.
+**Not in [systems/](../systems/README.md):** the tools behind these pages, such as CyberArk and Sentinel, because no one company owns them. Treat each as Restricted if it holds customer data, keys or logs, and Confidential if not. Identity, keys, network and backup are Critical, because the rest can’t come back without them. The others are Important. They’re checked first, with the [live systems](../compliance/baseline.md).

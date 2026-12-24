@@ -17,4 +17,4 @@ A blueprint is a whole design to copy, made of patterns, so a team starts from s
 - **How to use one:** pick the closest, start from its patterns and standards, and write down what you change.
 - **If none fits:** take the design to the review board. If a second team needs it too, it becomes a new blueprint.
 - **Code:** where landing-zones has built one, its page links to the code ([what’s tested](../docs/assurance.md#2-evidence-levels)).
-- **Patterns with no blueprint:** [PAT-001](../patterns/pat-001-interface.md), [PAT-004](../patterns/pat-004-zero-trust.md) and [PAT-006](../patterns/pat-006-step-wise.md) apply across the whole group.
+- **Not in any blueprint:** [PAT-001](../patterns/pat-001-interface.md), because it’s for sharing between companies.

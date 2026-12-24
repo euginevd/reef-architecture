@@ -4,7 +4,7 @@
 - **Owner:** Chief information officer
 - **Status:** Draft
 - **Signed by:** Nobody yet
-- **Good until:** 23 December 2027, if it’s signed
+- **Good until:** 30 June 2027, if it’s signed
 - **Project:** 19 of the 22 systems
 - **Company:** Every company
 

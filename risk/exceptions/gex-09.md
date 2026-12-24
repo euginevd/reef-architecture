@@ -41,4 +41,4 @@ A leak happens this way, or the rules go live.
 
 ## Who agreed
 
-Nobody yet. The chief information security officer approves it, and the business owner accepts what’s left.
+Nobody yet. The chief information security officer owns this rule and the fix, so the group risk committee approves it, and each company’s chief executive accepts what’s left.

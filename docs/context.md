@@ -24,7 +24,7 @@ Each layer sets the rules for the one below. The full detail is written once, an
 | Health Assist | A private health fund, with hospital and extras cover | About 300,000 members |
 
 - **Why a holding company:** trouble in one company is easier to keep away from the others, and customer deposits stay ring-fenced in the bank. The Australian Prudential Regulation Authority (APRA) calls the parent a non-operating holding company (NOHC), and authorises it.
-- **Names:** these docs use the brand names. Each company tells its customers who they’re dealing with.
+- **Names:** these docs use the brand names. The registered ones are Reef Bank Limited, Reef Travel Services Pty Ltd (UnderCover) and Reef Health Limited (Health Assist). Each company tells its customers who they’re dealing with.
 
 ## 2. Drivers
 
@@ -32,15 +32,17 @@ Each layer sets the rules for the one below. The full detail is written once, an
 
 **Mission:** We help people save, borrow, travel and stay well, with fair products, quick answers and care for what they share with us.
 
-Goals:
+| Goal | How we’d know | What gets there |
+| --- | --- | --- |
+| **Easier to deal with:** quick answers, loans and claims | Days from a claim or a loan application to an answer, and complaints about delay | travel-claims, [Lending](../designs/lending.md) and [Customer channels](../designs/channels.md) |
+| **Growth:** more customers, and new companies added without starting from scratch | Customer numbers, and weeks to get a new project its accounts | The landing zone ([Roadmap 2](roadmap.md#2-steps)) |
+| **Lower cost to serve:** less manual work in the back office | Yearly cost for each customer, and hours of work by hand | [REQ-11](requirements.md#req-11), and the first AI agents |
+| **Trust:** money and personal details are safe, and customers are treated fairly | Data breaches, scam losses, and decisions changed on review | [REQ-01](requirements.md#req-01) to [REQ-08](requirements.md#req-08) |
+| **Clean record with regulators:** every obligation met on time, with proof | Deadlines met, and gaps still open in [the 2027 plan](../compliance/plan.md) | [REQ-09](requirements.md#req-09) and [REQ-10](requirements.md#req-10) |
 
-- **Easier to deal with:** quick answers, loans and claims.
-- **Growth:** more customers, and new companies added without starting from scratch.
-- **Lower cost to serve:** less manual work in the back office.
-- **Trust:** money and personal details are safe, and customers are treated fairly.
-- **Clean record with regulators:** every obligation met on time, with proof.
+None of these has been measured yet, and no targets are set.
 
-**Top risks:** customer data, service outages, third parties, contagion between companies, model risk with artificial intelligence (AI) included, financial crime, cyber attack and ageing systems. The risk register has each one, with its owner, level and controls ([Risk 4](../risk/risks.md#4-risks)).
+**Top risks:** customer data, service outages, financial crime, cyber attack and ageing systems. The risk register has each one, with its owner, level and controls ([Risk 4](../risk/risks.md#4-risks)).
 
 **Risk appetite:** very low for customer data reaching another company. [Risk 2](../risk/appetite.md#2-appetite) has the full statement, and [Risk 3](../risk/strategy.md#3-levels) says who accepts each level of risk.
 
@@ -83,39 +85,17 @@ The group uses a small set, each for one job.
 
 ### 5.1 Documents
 
-The architecture and GRC documents the group keeps, and where each one is:
+The [README](../README.md#whats-inside) and [docs](README.md) list every page. These go by another name in some groups:
 
-| Document | Here |
+| Often called | Here |
 | --- | --- |
-| **Architecture** |  |
-| Architecture principles | [Vision 1](vision.md#1-principles) |
-| Standards and patterns | [Standards](standards.md) |
-| Reference architectures, called blueprints here | [Blueprints](../blueprints/README.md) |
-| Solution designs | [Designs](../designs/README.md) |
-| Shared services | [Platforms](../platforms/README.md) |
-| Application inventory | [Systems](../systems/README.md) |
-| Business goals and drivers | [Context 2](#2-drivers) |
+| Architecture definition | [Business](business.md), [Data](data.md), [Application](application.md) and [Technology](technology.md) |
 | Architecture vision | [Vision](vision.md) and [Roadmap 1](roadmap.md#1-current-and-target) |
-| Architecture definition | [Business](business.md), [Data](data.md), [Application](application.md) and [Technology](technology.md), with the current and target state in [Roadmap 1](roadmap.md#1-current-and-target) |
-| Security architecture | [Security](security.md), [Standards](standards.md) and [Assurance 10](assurance.md#10-foundations) |
-| Requirements specification | [Requirements](requirements.md) |
-| Roadmap | [Roadmap](roadmap.md) |
-| Compliance assessment | [Assurance 4](assurance.md#4-design-reviews) |
-| Organisation model | [Context 3](#3-organisation) and [Roles](roles.md) |
-| Decisions and solutions | [Decisions](../decisions/README.md) and [Portfolio](portfolio.md) |
-| Capability map and maturity | [Business 1](business.md#1-capabilities) and [1.1](business.md#11-maturity) |
-| Stakeholder map and metamodel | [Context 5.3](#53-stakeholders) and [5.4](#54-metamodel) |
-| Data model, data by system and interfaces | [Data 6](data.md#6-data-model) and [7](data.md#7-data-by-system), and [Application 3](application.md#3-interfaces) |
-| Technology status and cryptography | [Technology 7](technology.md#7-status) and [8](technology.md#8-cryptography) |
+| Reference architectures | [Blueprints](../blueprints/README.md) |
 | Building blocks | [Technology 1](technology.md#1-tools) |
-| **Governance, risk and compliance** |  |
-| Policies | [Policies](../policies/README.md) |
-| Risk management strategy and risk appetite statement | [Risk 1](../risk/strategy.md#1-strategy) to [3](../risk/strategy.md#3-levels) |
-| Registers of risks, exceptions, critical operations, service providers and AI systems | [Risk 4](../risk/risks.md#4-risks) to [8](../risk/ai-systems.md#8-ai-systems) |
-| Obligations, regulator deadlines and the accountability map | [Compliance 1](../compliance/rules.md#1-rules) to [4](../compliance/accountability.md#4-accountability) |
-| Control testing plan and evidence | [Compliance 5](../compliance/testing.md#5-testing) and [6](../compliance/testing.md#6-evidence) |
-| Quarterly report to the board | [Board report](../risk/board-report.md) |
-| Forms, such as a privacy impact assessment | [Templates](../templates/README.md) |
+| Application inventory | [Systems](../systems/README.md) |
+| Compliance assessment | [Assurance 4](assurance.md#4-design-reviews) |
+| Statement of applicability | [Standards](standards.md), and what each [obligation](../compliance/obligations.md) asks for |
 
 **Left out:** architecture contracts, statements of work, a communications plan and change requests. Docs kept by one person don’t need them, and GitHub issues and pull requests already record who agreed to what.
 
@@ -156,7 +136,7 @@ What the docs describe, and how each thing links to the rest. People and coding 
 | Law or rule | The companies it applies to, and its obligations | [Compliance 1](../compliance/rules.md#1-rules) |
 | Obligation | An owner, what covers it, its proof and any gap | [Compliance 2](../compliance/obligations.md#2-obligations) |
 | Policy | An owner, an approver, the risks it handles, the rules it answers to and the standards under it | [Policies](../policies/README.md) |
-| Goal | One or more requirements | [Section 2](#2-drivers) |
+| Goal | A measure, and the requirement or roadmap step that gets there | [Section 2](#2-drivers) |
 | Risk | An owner, a level, its controls, and the policies and requirements that answer it | [Risk 4](../risk/risks.md#4-risks) |
 | Requirement | A control, an owner and a test | [Requirements](requirements.md) |
 | Principle | A check, and any exceptions to it | [Vision 1](vision.md#1-principles) and [1.1](vision.md#11-checks) |

@@ -15,13 +15,15 @@ What to do when something goes wrong, whether it’s an attack, a data breach or
 
 | Level | What it looks like | Picked up within | Who leads | Who’s told straight away |
 | --- | --- | --- | --- | --- |
-| Critical | Payments are down, ransomware is spreading, or many customers’ data is out | 15 minutes | CISO for an attack or a breach. Chief information officer for an outage | Group chief executive, the company’s chief executive and the chief risk officer |
-| High | One important system is down, one customer’s Restricted data went to the wrong place, or an admin account is stolen | 1 hour | Head of security operations, or head of cloud | CISO, and the company’s risk team |
+| Critical | Payments are down, ransomware is spreading, many customers’ data is out, or an AI agent has acted wrongly on many customers | 15 minutes | CISO for an attack or a breach. Chief information officer for an outage | Group chief executive, the company’s chief executive and the chief risk officer. The privacy officer too, if personal information is involved |
+| High | One important system is down, one customer’s Restricted data went to the wrong place, or an admin account is stolen | 1 hour | Head of security operations, or head of cloud | CISO, the company’s risk team, and the privacy officer if personal information is involved |
 | Medium | Malware on one laptop, or a fault people can work around | The same day | Whoever is on shift | The system’s owner |
 | Low | A phishing email nobody opened | 2 working days | Whoever is on shift | Nobody |
 
 - **If the lead is away:** the enterprise security architect stands in for the CISO, and the head of cloud for the chief information officer. An outage caused by an attack is the CISO’s.
-- **Nights and weekends:** the managed provider rings the person on call, who picks the level and wakes the lead. No provider has been picked yet.
+- **Nights and weekends:** the managed provider rings the person on call, who picks the level and wakes the lead. Until one is picked, critical alerts go straight to that person’s phone ([the 2027 plan](../compliance/plan.md)).
+- **Customers and media:** the company’s chief executive approves what’s said. Its contact centre and branches get the same words first.
+- **Outside help:** forensic and legal firms are signed up ahead of time. None has been picked yet.
 - **If email and Teams can’t be trusted:** the lead uses phones and a paper contact list, kept with the emergency account keys.
 
 ## Is it material?
@@ -52,6 +54,13 @@ Then send each notice in [Compliance 3](../compliance/deadlines.md#3-deadlines).
 3. **Work out whose data it was.** The group still has its own notices to send, whatever the supplier does.
 4. **Watch for what follows,** such as phishing or sign-ins that use what was stolen.
 5. **Decide whether to stay.** A serious breach means a fresh [supplier assessment](../templates/supplier.md), and maybe the exit plan.
+
+## An AI agent goes wrong
+
+1. **Stop it** with the kill switch ([STD-035](../standards/std-035-kill-switch.md)). Staff carry on by hand.
+2. **Find everyone it touched.** Its trace shows each case, tool and answer.
+3. **Put it right:** a person decides those cases again, and customers who lost out are told and paid back.
+4. **Before it restarts,** the model risk committee agrees, with the test that would have caught it.
 
 ## A data breach
 

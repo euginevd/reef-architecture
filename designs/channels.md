@@ -12,12 +12,7 @@ How customers reach each company, and how it knows it’s them. The four systems
 | UnderCover | Website for quotes and policies, the travel-claims portal for claims, and contact centre |
 | Health Assist | Member app and website, and contact centre |
 
-| System | Business owner | Where it runs | Data class | Recovery tier |
-| --- | --- | --- | --- | --- |
-| Digital banking, the bank’s app and website | Head of customer operations | The group’s data centres, behind Cloudflare | Restricted | Critical |
-| UnderCover website | Head of policy operations | The group’s data centres, behind Cloudflare | Restricted | Important |
-| Member app, with its website | Head of member services | Bought as a service, in Australia | Restricted, health | Important |
-| Contact centre | Chief information officer, for all three | Bought as a service, in Australia | Restricted, health | Important |
+The systems behind them are [Digital banking](../systems/digital-banking.md), [UnderCover website](../systems/undercover-website.md), [Member app](../systems/member-app.md) and [Contact centre](../systems/contact-centre.md). Each file has its owner, class and tier.
 
 All four are in use. Digital banking is Critical because it’s how most payments start ([OPS-01](../risk/critical-operations.md#ops-01)). The contact centre is one service with a separate area for each company, so nobody at one can see another’s calls.
 
@@ -47,7 +42,7 @@ All four are in use. Digital banking is Critical because it’s how most payment
 
 ## Who owns it
 
-Each system’s business owner, in the table above.
+Each system’s business owner, in its file.
 
 ## Rules it meets
 

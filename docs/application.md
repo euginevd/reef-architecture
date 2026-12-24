@@ -6,14 +6,6 @@ The main systems in each company, and the one way they may share data.
 
 Every main system, with who owns it, what it holds and where it is in its life. Each one has its own file, and [systems/](../systems/README.md) lists them with their owners, recovery tiers and plans.
 
-| Company | Systems |
-| --- | --- |
-| Reef Bank | [Core banking](../systems/core-banking.md), [Payments and cards](../systems/payments.md), [Lending](../systems/lending.md), [Customer records](../systems/customer-records.md), [Financial crime systems](../systems/financial-crime.md), [Data warehouse](../systems/data-warehouse.md), [Digital banking](../systems/digital-banking.md), [aml-agents](../systems/aml-agents.md) |
-| UnderCover | [Policy system](../systems/policy-system.md), [UnderCover website](../systems/undercover-website.md), [travel-claims](../systems/travel-claims.md) |
-| Health Assist | [Member system](../systems/member-system.md), [Health claims system](../systems/health-claims.md), [Member app](../systems/member-app.md), [health-assist](../systems/health-assist.md) |
-| Group | [arch-desk](../systems/arch-desk.md) |
-| Every company | [Microsoft 365](../systems/microsoft-365.md), [ServiceNow](../systems/servicenow.md), [GitHub](../systems/github.md), [Contact centre](../systems/contact-centre.md), [Finance system](../systems/finance-system.md), [People system](../systems/people-system.md) |
-
 Every app also has a record in ServiceNow ([STD-046.1](../standards/std-046-application-register.md)), and so does every AI agent ([STD-026.2](../standards/std-026-agent-ownership.md)).
 
 - **Lifecycle:** blueprint, being built, in use, being retired or retired. A retired system stays on the list, so its code is never used again.

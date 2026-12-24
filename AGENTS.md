@@ -32,7 +32,7 @@ Together they’re the architecture library. Each fact sits in one of them, and 
 | [README.md](README.md) | What this is, and how to use it | No |
 | [policies/](policies/README.md) | What the group commits to, one file per policy | No |
 | [risk/](risk/README.md) | How risk is handled, the registers, incidents, the board report and draft exceptions | No |
-| [compliance/](compliance/README.md) | The laws, what covers each one, proof, and the checks live systems still need | No |
+| [compliance/](compliance/README.md) | The laws, what covers each one, proof, the 2027 plan, and the checks live systems still need | No |
 | [templates/](templates/README.md) | Blank forms for projects to fill in | No |
 | [principles/](principles) | One file per principle | Yes, as rules |
 | [standards/](standards) | One file each, security included. [docs/standards.md](docs/standards.md) lists them by group | Yes, as rules |
@@ -210,6 +210,7 @@ python3 scripts/test_check.py   # the checks themselves, on good and broken samp
 | policies | Each one has every line in the format, its ID starts its file name, and an approved one has an approval date |
 | coverage | Every standard is on the “Standards” line of exactly one policy |
 | registers | Every ID in risk/ and compliance/ is unique. A blank is allowed, and gets listed |
+| exceptions | Each draft ends when the register says it does, and its owner isn’t the one who approves it |
 | obligations | Each one names what covers it, or its gap |
 | templates | Each form names a policy, standard or page that asks for it, and that exists |
 | headings | No numbered heading on a docs/ page has gone or changed, going by scripts/headings.txt |

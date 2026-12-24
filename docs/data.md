@@ -35,7 +35,7 @@ Three markers narrow a class further: **tipping-off** for the bank’s suspiciou
 | Complaints |  |  |
 | Call recordings |  |  |
 
-A blank means nobody has settled it. A court case or an investigation stops the clock.
+A blank means nobody has settled it, and the privacy officer does by 30 June 2027. A court case or an investigation stops the clock.
 
 ## 3. Loss prevention
 

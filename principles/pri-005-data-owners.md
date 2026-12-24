@@ -8,7 +8,7 @@ strength: must
 
 Every data set has an owner, a company and a class.
 
-It passes when every data set has an owner, a company and a class.
+It passes when all three are recorded before any data is loaded.
 
 Why: nobody can protect data that nobody owns.  
 For a project: name all three before any data is loaded ([Data 1](../docs/data.md#1-classes)).  
