@@ -131,6 +131,8 @@ Who has an interest in the design, and the part that answers their concern.
 
 What the docs describe, and how each thing links to the rest. People and coding agents check these links, so nothing is left hanging.
 
+![Every policy is made real by a standard, a design and proof](images/library.svg)
+
 | Thing | Links to | Kept in |
 | --- | --- | --- |
 | Law or rule | The companies it applies to, and its obligations | [Compliance 1](../compliance/rules.md#1-rules) |
