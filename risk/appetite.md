@@ -18,4 +18,4 @@ How much risk the group is willing to take. Each company adds its own, and can o
 | Old systems | Low | A system is replaced before its support ends | No Critical or Important system past its support | [RISK-10](risks.md#risk-10) | Yes. The first one ends in 2027 ([systems](../systems/README.md)) |
 | Fraud | Low | Nobody can take money alone | No payment made and approved by the same person | [RISK-11](risks.md#risk-11) | Not measured |
 
-The limits only restate rules the group already has. No board has approved any of this, because the group is made up.
+The limits only restate rules the group already has. Eugine agreed to them for this demo ([DEC-35](../decisions/dec-35-risk-appetite.md)). No board has approved any of this, because the group is made up.

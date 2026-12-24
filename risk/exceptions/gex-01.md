@@ -8,7 +8,7 @@
 - **Project:** aml-agents, travel-claims and this repo
 - **Company:** Reef Bank, UnderCover and the group
 
-*A draft allows nothing in aml-agents and travel-claims. For this repo, see [Who agreed](#who-agreed). It’s on the [risk and exception form](../../templates/exception-request.md).*
+*A draft allows nothing by itself. Agents merge here because of [DEC-37](../../decisions/dec-37-agents-merge.md). It’s on the [risk and exception form](../../templates/exception-request.md).*
 
 ## Standard
 
@@ -16,7 +16,7 @@
 
 ## Why
 
-One person looks after these repos, so nobody else is there to merge. The enterprise architect chose to let agents merge in this repo on 24 December 2026.
+One person looks after these repos, so nobody else is there to merge. Eugine chose to let agents merge in all three on 24 December 2026.
 
 ## Risk
 
@@ -36,11 +36,7 @@ A wrong or harmful change goes in with nobody looking. **Medium** while nothing 
 
 ## Who agreed
 
-**This repo:** Eugine, as its owner, on 24 December 2026, until 23 December 2027. That’s Eugine’s choice for this repo, and nobody has signed the exception for the group.
-
-**aml-agents and travel-claims:** nobody yet.
-
-The chief information security officer approves all three, and the business owner accepts what’s left.
+Eugine, for this demo, on 24 December 2026 ([DEC-37](../../decisions/dec-37-agents-merge.md)). In real production the chief information security officer approves it, and hasn’t. Then the business owner accepts what’s left.
 
 ## What’s left
 
