@@ -130,4 +130,4 @@ A real group would keep a library like this private, because it lists what isn�
 
 </details>
 
-<sub>The method behind it: [Enterprise security architecture handbook](https://arcvault.com.au/resources/enterprise-security-architecture/) · [Changing something here](AGENTS.md)</sub>
+<sub>The method behind it: [Enterprise security architecture handbook](https://arcvault.com.au/resources/enterprise-security-architecture/) · [Contributing](CONTRIBUTING.md)</sub>

@@ -31,6 +31,7 @@ Together they’re the architecture library. Each fact sits in one of them, and 
 | --- | --- | --- |
 | [README.md](README.md) | What this is, and how to use it | No |
 | [SECURITY.md](SECURITY.md) | How to report a problem. Without it, GitHub shows docs/security.md in its place, with broken links | No |
+| [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | How to change something, in short, and how to behave | No |
 | [policies/](policies/README.md) | What the group commits to, one file per policy | No |
 | [risk/](risk/README.md) | How risk is handled, the registers, incidents, the board report and draft exceptions | No |
 | [compliance/](compliance/README.md) | The laws, what covers each one, proof, the 2027 plan, and the checks live systems still need | No |
@@ -46,7 +47,7 @@ Together they’re the architecture library. Each fact sits in one of them, and 
 | [docs/](docs/README.md) | The architecture, background and roles | No |
 | [docs/images/](docs/images) | The diagrams, one SVG file each | No |
 | [scripts/](scripts) | The checks, and the samples that test them | No |
-| [.github/workflows/](.github/workflows) | Runs the checks on every pull request | No |
+| [.github/](.github) | Runs the checks on every pull request, and holds the forms for issues and pull requests | No |
 
 arch-desk reads every file in principles/, standards/ and patterns/, so keep anything that isn’t a rule out of those three. That includes a README.
 

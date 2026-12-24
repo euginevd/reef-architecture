@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security policy
+    url: https://github.com/euginevd/reef-architecture/security/policy
+    about: Read this first if you've found a credential or a security problem.
