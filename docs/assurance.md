@@ -97,6 +97,7 @@ Once a month, the enterprise architect goes through the group’s records and li
 | Yearly reviews, such as the standards, and interfaces between companies | One is past its date |
 | Requirements and controls | A requirement has no test, or a control has no reason ([Requirements 1](requirements.md#1-coverage)) |
 | Tests | One has no result, or is past the date it’s next due ([Compliance 5](../compliance/testing.md#5-testing)) |
+| Benefits checks | A system has been live for more than six months, and its sponsor hasn’t done one ([Lifecycle 7](lifecycle.md#7-operate)) |
 | Technical debt | The change that clears it is done, and it’s still on the list ([Roadmap 4](roadmap.md#4-technical-debt)) |
 | Policies and registers | A policy is past its review date, or a register still has a blank that someone was asked to fill ([Policies](../policies/README.md), and [Risk 4](../risk/risks.md#4-risks) to [8](../risk/ai-systems.md#8-ai-systems)) |
 

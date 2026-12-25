@@ -55,7 +55,11 @@ Answer:
 
 ## Worth it
 
-*What it costs over three years, and what the group gets back.*
+*What it costs over three years, and what the group gets back. Each benefit has a measure, today’s figure and a target, so the sponsor can [check it](../docs/lifecycle.md#7-operate) six months after go-live.*
+
+| Benefit | How it’s measured | Today | Target |
+| --- | --- | --- | --- |
+|  |  |  |  |
 
 Answer:
 

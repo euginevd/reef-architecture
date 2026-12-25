@@ -9,16 +9,16 @@ What comes out of one phase goes into the next. The gate is who says yes before 
 | Phase | Inputs | Activities | Roles | Outputs | Gate |
 | --- | --- | --- | --- | --- | --- |
 | 1. Initiate | A problem or an idea | Someone writes down what they need and why | Sponsor | A request in ServiceNow | The sponsor backs it, or doesn’t |
-| 2. Business case | The request | Cost, benefit and risk are worked out, and buying is compared with building | Sponsor | An approved [business requirements document](../templates/requirements.md) and budget | The architecture review board agrees to buy or build. Then whoever approves the money on its path does ([Approvals](approvals.md)) |
+| 2. Business case | The request | Cost, benefit and risk are worked out, and buying is compared with building. On the middle and full paths, it’s then [ranked](approvals.md#ranking) against the others waiting for money | Sponsor, and whoever approves the money | An approved [business requirements document](../templates/requirements.md) and budget | The architecture review board agrees to buy or build. Then whoever approves the money on its path does ([Approvals](approvals.md)) |
 | [3. Mobilise](#3-mobilise) | The approved budget | A project manager is named, and brings in the team | Delivery director, project manager, head of finance | A plan with names and dates, a cost code and a list of project risks | The head of finance releases the money for the design, and the sponsor signs the project plan |
 | [4. Design](#4-design) | The business requirements and the plan | The detailed requirements are agreed, then the design is drawn and checked. If it needs a supplier, one is [picked](suppliers.md) | Solution architect, solution security architect, and whoever signs each assessment | A signed [solution design](../templates/solution-design.md), its [threat model](../templates/threat-model.md), and the privacy, AI and supplier assessments it needs ([Templates](../templates/README.md)) | The architecture review board, at its [first review](assurance.md#4-design-reviews). The model risk committee too, if it uses AI |
 | [5. Build and test](#5-build-and-test) | The signed design and its conditions | It’s built in small steps, from dev to test, and each step is tested | Tech lead, engineers, tester, platform engineer | A tested release, dated test results, the security sign-off, support guides and the updated design | A person reviews every change ([STD-022](../standards/std-022-change-control.md)). The business owner accepts the test results |
 | [6. Transition](#6-transition) | The tested release and its results | The support team takes it on, staff are trained and it goes live | Project manager, tech lead, support lead | A signed [go-live checklist](../templates/go-live.md), an approved change and a page in [Systems](../systems/README.md) | The review board, at its second review. Then the change advisory board |
-| [7. Operate](#7-operate) | The live system and its support guides | It’s watched, patched, tested and paid for | The system’s owner, support lead | Dated evidence, incident records, and a yearly keep, replace or retire | The system’s owner, with the monthly [health check](assurance.md#6-health-check) |
+| [7. Operate](#7-operate) | The live system and its support guides | It’s watched, patched, tested and paid for. After six months, its benefits are checked | The system’s owner, support lead, and the sponsor for the benefits check | Dated evidence, incident records, the benefits check, and a yearly keep, replace or retire | The system’s owner, with the monthly [health check](assurance.md#6-health-check) |
 | [8. Retire](#8-retire) | The choice to retire it | People move off it, records are kept or destroyed, and access is cut | The system’s owner, support lead, privacy officer | Proof that the data and access are gone, and what was learnt | The system’s owner. Then the change advisory board |
 
 - **Stopping is fine:** a project can end at any yes, and the reason is written down.
-- **The sponsor** answers for the result until go-live. After that, the system’s owner does.
+- **The sponsor** answers for the result until go-live. After that, the system’s owner does, and the sponsor keeps one job: the [benefits check](#7-operate).
 - **Two boards:** the architecture review board checks designs. Some companies call it a design authority. The change advisory board approves changes to live systems. Both stand outside the project.
 
 **Going back a phase:**
@@ -63,6 +63,7 @@ What comes out of one phase goes into the next. The gate is who says yes before 
 
 ## 7. Operate
 
+- **Benefits check:** six months after go-live, the sponsor compares what the business case promised with what happened, and tells whoever approved the money. If it fell short, they agree to fix it by a date, accept it or retire the system.
 - **Every month:** the owner looks at the cost, the time it was up, open risks and, for AI, how well it’s doing.
 - **Tests and reviews:** their dates are in [Compliance 5](../compliance/testing.md#5-testing), and patching times are in [STD-049](../standards/std-049-vulnerability-management.md).
 - **Changes come in three sizes:**

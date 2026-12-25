@@ -33,7 +33,17 @@ The sponsor is the business owner who wants it and answers for the result. An id
 - **Before go-live:** the project fills in the [go-live checklist](../templates/go-live.md).
 - **Keep the answer:** the short path is a ServiceNow request. The other two end in a decision record, in the project’s own repo.
 
-**Three examples.** Illumio and Wiz are already the group’s tools ([Technology 1](technology.md#1-tools)), so these show how each one would go, not what happened.
+## Ranking
+
+Every quarter, whoever approves the money ranks the business cases waiting for it. On the full path that’s the investment committee. On the middle one it’s each company’s chief executive, or the chief information officer for group functions. The short path isn’t ranked.
+
+1. **First:** what the law requires, or what brings down a risk that’s Too high ([Risk 3](../risk/strategy.md#3-levels)).
+2. **Then:** the most benefit for its three-year cost.
+3. **The rest** wait a quarter or stop, with the reason written down.
+
+## Examples
+
+Illumio and Wiz are already the group’s tools ([Technology 1](technology.md#1-tools)), so these show how each one would go, not what happened.
 
 | Idea | The three answers | Path |
 | --- | --- | --- |
