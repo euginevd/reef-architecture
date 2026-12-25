@@ -15,6 +15,7 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 - **Registers:** the IDs, owners and levels in [Risk 4](../risk/risks.md#4-risks), and which seven are the top risks.
 - **Exceptions:** every draft, apart from [GEX-01](../risk/exceptions.md#gex-01), with its owner, what lowers the risk, and its end date. So is who approves each kind of exception.
 - **Incidents:** everything in [Incidents](../risk/incidents.md) that a law doesn’t set, and the clean servers and three-day aim in [Backup](../platforms/backup.md).
+- **AI models:** a new family from a supplier already on the list joins it without the model risk committee ([Technology 2](technology.md#2-ai-models)).
 - **AI ratings:** the [three levels, and how the model risk committee works](../risk/ai-systems.md#how-theyre-rated).
 - **Suppliers:** which ones are material, and the order to assess them.
 - **Live systems:** the [checks](../compliance/baseline.md), and their order.

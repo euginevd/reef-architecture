@@ -18,22 +18,28 @@ The group’s tool standards. A project uses these unless the architecture revie
 
 ## 2. AI models
 
-Every AI model is denied by default, for the whole group. The platform lets these through. They passed the first check below, and **the model risk committee hasn’t rated any of them** ([GEX-12](../risk/exceptions.md#gex-12)), so nothing new can use them for real work. The two coding agents already do.
+Every AI model is denied by default, for the whole group. The platform lets these through. They’re checked for where they run, and **the model risk committee hasn’t checked their suppliers or rated any of them** ([GEX-12](../risk/exceptions.md#gex-12)), so nothing new can use them for real work. The two coding agents already do.
 
-| Cloud | Allowed, and not rated yet |
+The list names model families, such as Claude Sonnet, and not exact versions.
+
+| Cloud | Allowed families, not rated |
 | --- | --- |
-| Amazon Web Services (AWS) | Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5, processed in Sydney and Melbourne |
+| Amazon Web Services (AWS) | Claude Haiku, Claude Sonnet and Claude Opus, processed in Sydney and Melbourne |
 | AWS | Amazon Titan text embeddings, for searching documents only |
-| Azure | OpenAI’s gpt-5.6-sol, and text-embedding-3-large for searching documents. Australia East (Sydney) only |
-| Google Cloud | Gemini 3.5 Flash, processed in Australia |
+| Azure | OpenAI’s GPT, and its text embeddings for searching documents. Australia East (Sydney) only |
+| Google Cloud | Gemini Flash, processed in Australia |
 
-To join the list, a model clears three checks:
+**A new version of a family on the list:** the project team moves to it without asking the committee, once:
 
-1. **Data residency:** it can process Restricted data in Australia, and the provider doesn’t train on it.
-2. **Model risk review:** the committee rates it and sets any limits.
-3. **Evaluation bar:** the asking team shows it passes the same tests as the model it would replace.
+1. It passes the project’s own tests.
+2. It’s processed in Australia, and the provider doesn’t train on the group’s content.
+3. The team logs the change, and updates the agent’s entry in the inventory ([STD-026.2](../standards/std-026-agent-ownership.md)).
 
-Any provider’s model can be added. After that any team can use it, with its own model risk sign-off for how. The platform blocks the rest.
+**A new family from a supplier already on the list** joins it once it passes the same checks.
+
+**The model risk committee** steps in only for a new supplier, or if data would leave Australia. It still approves each AI system before its first use ([Risk 8](../risk/ai-systems.md#8-ai-systems)).
+
+The platform blocks the rest. On AWS its code still allows exact versions only ([decision aws/0025](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/aws/0025-exact-model-versions.md)), so a new one needs a change there first.
 
 ## 3. Recovery tiers
 
@@ -79,7 +85,7 @@ Where each technology is in its life, so nobody starts something new on one that
 | Status | What it means | Which ones |
 | --- | --- | --- |
 | Adopt | Use it for anything new | Everything in section 1, apart from Intune, the coding agents, and Cognito at Reef Bank |
-| Assess | Being looked at, so nothing new should rely on it | The AI models in section 2, until they’re rated. Amazon Cognito at Reef Bank, until a test shows sign-in survives losing a region ([DEC-34](../decisions/dec-34-customer-signin.md)). Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)). GitHub Copilot and Claude Code are in use, and not approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
+| Assess | Being looked at, so nothing new should rely on it | The AI models in section 2, until the model risk committee has checked their suppliers. Amazon Cognito at Reef Bank, until a test shows sign-in survives losing a region ([DEC-34](../decisions/dec-34-customer-signin.md)). Microsoft Intune ([GEX-08](../risk/exceptions.md#gex-08)). GitHub Copilot and Claude Code are in use, and not approved yet ([GEX-12](../risk/exceptions.md#gex-12)) |
 | Hold | Keep it running, and start nothing new on it | The platform’s own stand-ins for the model gateway and agent identity service from Amazon Web Services (AWS), until LZ-30 replaces them |
 | Retire | Move off it | The old core banking system, Payments and cards, and the data warehouse, by the dates in [Costs 3](costs.md#3-end-of-life-dates). BeyondTrust and HashiCorp Vault, replaced by CyberArk, which are due off by 30 June 2027 ([GEX-16](../risk/exceptions.md#gex-16)). Old cryptography, by the dates in [Roadmap 3](roadmap.md#3-fixed-dates) |
 

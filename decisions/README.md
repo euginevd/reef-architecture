@@ -72,8 +72,8 @@ What each area uses is in [Technology 1](../docs/technology.md#1-tools). Each ha
 
 Every repo that keeps decisions uses this one format, so they all read the same way. This page is its home, and each of the other repos has a copy of the blank form as `template.md`.
 
-- **File name:** Four digits and the topic in a word or two, such as `0079-identity.md`.
-- **Title:** The same topic, such as “0079. Identity”.
+- **File name:** Three digits and the topic in a word or two, such as `004-identity.md`. A repo whose decisions aren’t consolidated yet keeps four digits until they are.
+- **Title:** The same topic, such as “004. Identity”.
 - **Status:** One word, then the date: Proposed, Accepted, Superseded or Withdrawn. Merging a record accepts it. Proposed is only for one merged before the choice is settled, and Withdrawn is for one dropped with nothing in its place.
 - **Context:** What’s forcing a choice, in two or three lines.
 - **Risks:** The business risk it deals with, in a line or two.
@@ -89,7 +89,7 @@ Rationale and Implications are the words the TOGAF Standard uses for architectur
 - **Tables:** only to compare several things on the same few points, with short entries. Use bullets when a cell needs more than about a dozen words, or most rows would say the same.
 - **One place:** a decision holds everything about its topic, and other pages link to it.
 - **Replaced:** the old record is marked Superseded, links to the new one and moves to an `archive/` folder. It keeps its number.
-- **Numbers:** they go up by one, with no gaps left on purpose, and are never used again.
+- **Numbers:** they go up by one, with no gaps left on purpose, and are never used again. The one exception is when a repo consolidates its decisions, and numbers them once more from 001.
 - **Older records:** they use the same headings and keep their names. One leaves out a heading it never had an answer for, and nobody makes one up.
 
 This repo’s own records are the group’s, and someone signs them. They use the same headings, under the five lines below instead of a status. A project’s choice that the review board signs uses the [decision record](../templates/decision-record.md) form. Its parts are the same under plainer names: Why now is Context, Reasons is Rationale, Options is Alternatives and What follows is Implications and Review. It has no Risks part.
