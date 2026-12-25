@@ -75,7 +75,7 @@ Each policy has its owner and approver in [Policies](../policies/README.md). The
 
 ## 4. Cast
 
-**These people are made up.** They play the roles above in the group’s examples and demos, and the same name always has the same role. None of them has signed anything in this repo.
+**These people are made up.** They play the roles above in the group’s examples and demos, and the same name always means the same person in the same role. They go by first name only. The demos’ customers aren’t listed. None of them has signed anything in this repo.
 
 | Name | Role | In the examples |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ Each policy has its owner and approver in [Policies](../policies/README.md). The
 | Tess | Head of cloud | Sits on the review board |
 | Margot | Investment committee’s chair | Approves the money |
 | Ingrid | Head of finance | Releases the money |
-| Ravi | Delivery director | Runs the project management office |
+| Marcus | Delivery director | Runs the project management office |
 | Petra | Project manager | Runs the arch-desk project |
 | Farid | Chief risk officer | Signs the AI and supplier checks |
 | Leila | Privacy officer | Signs the privacy assessment |
@@ -95,5 +95,6 @@ Each policy has its owner and approver in [Policies](../policies/README.md). The
 | Owen | Supplier relationship owner | Looks after the AI suppliers |
 | Jordan | Platform admin | Runs arch-desk day to day |
 | Dana | Senior claims handler | Approves claims in travel-claims |
-| Marcus | Claims handler | Decides claims in travel-claims |
+| Kofi | Claims handler | Decides claims in travel-claims |
+| Elise | Claims handler | Decides claims in travel-claims |
 | Theo | AI engineer | Looks after the agents in travel-claims |
