@@ -37,6 +37,7 @@ The architecture review board (ARB) meets every two weeks. It looks at each proj
 | Data architect, integration architect | Members |
 | Someone from the design’s company | Member for that design |
 
+- **To book one:** the solution architect raises a review request in ServiceNow for the next meeting. The design pack goes to the members a week ahead. At the meeting the architect presents it and takes questions, and the minutes record the answer and any conditions, each with an owner.
 - **To decide anything:** the chair, one security architect and the head of cloud are there. If the head of cloud asked, the integration architect stands in.
 - **Not your own:** nobody reviews their own design. If it’s the chair’s, the enterprise security architect chairs.
 - **No agreement:** the chief information officer decides. A security member can also take it to the CISO, and a breach of a must rule still needs an [exception](../risk/exceptions.md#5-exceptions).

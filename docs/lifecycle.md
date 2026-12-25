@@ -4,9 +4,9 @@ How a project runs, from the first idea to switching it off. Every project takes
 
 ![A project gets a yes before it’s funded, built and switched on](images/delivery.svg)
 
-What comes out of one phase goes into the next.
+What comes out of one phase goes into the next. The gate is who says yes before the next phase starts, and who does the work is in [Roles](roles.md).
 
-| Phase | What goes in | What happens | Who decides | What comes out |
+| Phase | Inputs | Activities | Gate | Outputs |
 | --- | --- | --- | --- | --- |
 | 1. Initiate | A problem or an idea | Someone writes down what they need and why | The sponsor backs it, or doesn’t | A request in ServiceNow |
 | 2. Business case | The request | Cost, benefit and risk are worked out, and buying is compared with building | Whoever approves the money on its path ([Approvals](approvals.md)) | An approved [business requirements document](../templates/requirements.md) and budget |
