@@ -35,7 +35,7 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 
 - **[Delivery lifecycle](lifecycle.md):** the inputs, activities, gate and outputs of each phase.
 - **Review board:** who’s on it, how a review is booked, how often it meets, who has to be there, who settles a disagreement, and how arch-desk fits in ([Assurance 4](assurance.md#4-design-reviews)).
-- **Roles:** both RACI tables, who answers for complaints, hardship and paying customers back, who pays for the enterprise architect, the privacy officer’s part, the owners of the assumptions, and the enterprise architect owning the roadmap.
+- **Roles:** the [cast](roles.md#4-cast), both RACI tables, who answers for complaints, hardship and paying customers back, who pays for the enterprise architect, the privacy officer’s part, the owners of the assumptions, and the enterprise architect owning the roadmap.
 - **Money and suppliers:** the paths and limits in [Approvals](approvals.md), and the steps in the [third-party lifecycle](suppliers.md).
 - **Forms:** the list, the questions and who signs.
 - **Goals:** how each one is measured ([Context 2](context.md#2-drivers)).

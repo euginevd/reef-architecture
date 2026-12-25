@@ -72,3 +72,28 @@ Running it day to day brings in other people:
 | Testing recovery | Chief information officer | The app’s team | The operation’s owner | Chief risk officer |
 
 Each policy has its owner and approver in [Policies](../policies/README.md). The rows in [risk/](../risk/risks.md) and [compliance/](../compliance/accountability.md) name theirs, so they aren’t repeated here.
+
+## 4. Cast
+
+**These people are made up.** They play the roles above in the group’s examples and demos, and the same name always has the same role. None of them has signed anything in this repo.
+
+| Name | Role | In the examples |
+| --- | --- | --- |
+| Grace | Enterprise architect | Sponsors arch-desk |
+| Alex | Enterprise security architect | Chairs the review board when it’s Grace’s own project |
+| Sam | Solution architect | Designs arch-desk |
+| Imogen | Solution security architect | Writes its threat model with Sam |
+| Hugo | Cloud security architect | Signs its threat model |
+| Tess | Head of cloud | Sits on the review board |
+| Margot | Investment committee’s chair | Approves the money |
+| Ingrid | Head of finance | Releases the money |
+| Ravi | Delivery director | Runs the project management office |
+| Petra | Project manager | Runs the arch-desk project |
+| Farid | Chief risk officer | Signs the AI and supplier checks |
+| Leila | Privacy officer | Signs the privacy assessment |
+| Noor | Model owner | Answers for arch-desk’s AI |
+| Owen | Supplier relationship owner | Looks after the AI suppliers |
+| Jordan | Platform admin | Runs arch-desk day to day |
+| Dana | Senior claims handler | Approves claims in travel-claims |
+| Marcus | Claims handler | Decides claims in travel-claims |
+| Theo | AI engineer | Looks after the agents in travel-claims |
