@@ -68,6 +68,32 @@ What each area uses is in [Technology 1](../docs/technology.md#1-tools). Each ha
 | Microsoft Purview for data loss prevention | Built into what staff already use | [0064](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0064-dlp.md) |
 | ServiceNow for requests, changes, assets and risk | One record links an app to its owner and risks | [0065](https://github.com/euginevd/landing-zones/blob/main/docs/decisions/0065-itsm.md) |
 
+## Records in other repos
+
+Every repo that keeps decisions uses this one format, so they all read the same way. This page is its home, and each repo has a copy of the blank form as `template.md`.
+
+- **File name:** Four digits and the topic in a word or two, such as `0079-identity.md`.
+- **Title:** The same topic, such as “0079. Identity”.
+- **Status:** One word, then the date: Proposed, Accepted, Superseded or Withdrawn. Merging a record accepts it. Proposed is only for one merged before the choice is settled, and Withdrawn is for one dropped with nothing in its place.
+- **Context:** What’s forcing a choice, in two or three lines.
+- **Risks:** The business risk it deals with, in a line or two.
+- **Decision:** What was chosen.
+- **Rationale:** Why it won.
+- **Alternatives:** What wasn’t picked, and why. Left out if there was nothing else to pick.
+- **Implications:** What follows, and what risk is left.
+- **Review:** What would make you look at it again.
+
+Rationale and Implications are the words the TOGAF Standard uses for architecture principles. The Risks heading ties a choice to a business risk, as SABSA does.
+
+- **Length:** one page.
+- **Tables:** only to compare several things on the same few points, with short entries. Use bullets when a cell needs more than about a dozen words, or most rows would say the same.
+- **One place:** a decision holds everything about its topic, and other pages link to it.
+- **Replaced:** the old record is marked Superseded, links to the new one and moves to an `archive/` folder. It keeps its number.
+- **Numbers:** they go up by one, with no gaps left on purpose, and are never used again.
+- **Older records:** they use the same headings and keep their names. One leaves out a heading it never had an answer for, and nobody makes one up.
+
+This repo’s own records are the group’s, and someone signs them. They use the same headings, under the five lines below instead of a status. A project’s choice that the review board signs uses the [decision record](../templates/decision-record.md) form. Its parts are the same under plainer names: Why now is Context, Reasons is Rationale, Options is Alternatives and What follows is Implications and Review. It has no Risks part.
+
 ## The five lines
 
 Decisions, reviews, exceptions and sign-offs all start with the same five lines, so anyone can see where one stands without reading the rest.

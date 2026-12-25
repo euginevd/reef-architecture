@@ -6,10 +6,10 @@
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** A new decision replaces it
 
-## We chose
+## Decision
 
 Logs kept for seven years.
 
-## Why
+## Rationale
 
 The group’s own rule, chosen to match how long the bank keeps its money laundering records.

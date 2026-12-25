@@ -12,11 +12,11 @@ These are no longer in force. Each keeps its words, and its number is never used
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026. It describes the made-up group and not a choice about its architecture. [Context 1](../docs/context.md#1-group) has it
 
-**We chose**
+**Decision**
 
 One fictional group, Reef Financial Group, across every project. A listed holding company owns the bank, the travel business and the health fund side by side.
 
-**Why**
+**Rationale**
 
 It’s a shape APRA knows.
 
@@ -30,11 +30,11 @@ It’s a shape APRA knows.
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026. It describes the made-up group too. [Context 1](../docs/context.md#1-group) has the companies
 
-**We chose**
+**Decision**
 
 The companies’ names, sizes and roles stand as written in [Context 1](../docs/context.md#1-group). UnderCover sells policies that an outside insurer underwrites. Health Assist is a full company and tenant, code hcla, on the same footing as the other two.
 
-**Why**
+**Rationale**
 
 Every doc tells the same story.
 
@@ -48,11 +48,11 @@ Every doc tells the same story.
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026, when it was joined into [DEC-25](dec-25-master-copy.md)
 
-**We chose**
+**Decision**
 
 This repo holds what’s true for the group, security included. Each platform and solution has its own doc for the rest.
 
-**Why**
+**Rationale**
 
 Each fact has one home.
 
@@ -66,11 +66,11 @@ Each fact has one home.
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026. It’s a rule about writing. [AGENTS.md](../AGENTS.md) has it
 
-**We chose**
+**Decision**
 
 Context is the business only, and there’s no glossary. A term is spelled out where it first appears.
 
-**Why**
+**Rationale**
 
 Nobody has to look a word up somewhere else.
 
@@ -84,11 +84,11 @@ Nobody has to look a word up somewhere else.
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026, when it was joined into [DEC-25](dec-25-master-copy.md)
 
-**We chose**
+**Decision**
 
 The repo is called reef-architecture, with its rules split into principles, standards and patterns ([Context 6](../AGENTS.md)).
 
-**Why**
+**Rationale**
 
 People and arch-desk find a rule in the same place.
 
@@ -102,11 +102,11 @@ People and arch-desk find a rule in the same place.
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026, when it was joined into [DEC-04](dec-04-landing-zone.md)
 
-**We chose**
+**Decision**
 
 A project that lands on the platform starts from its team template.
 
-**Why**
+**Rationale**
 
 It gets the shared controls from day one.
 
@@ -120,11 +120,11 @@ It gets the shared controls from day one.
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026, when it was joined into [DEC-24](dec-24-iso-27001.md)
 
-**We chose**
+**Decision**
 
 The Infosec Registered Assessors Program (IRAP) doesn’t apply. The government control mapping stays, for educational purposes.
 
-**Why**
+**Rationale**
 
 No company holds government data ([Assurance 11](../docs/assurance.md#11-irap)).
 
@@ -138,11 +138,11 @@ No company holds government data ([Assurance 11](../docs/assurance.md#11-irap)).
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026, when it was joined into [DEC-23](dec-23-risk-levels.md)
 
-**We chose**
+**Decision**
 
 The risk appetite is very low for customer data reaching another company ([Context 2](../docs/context.md#2-drivers)).
 
-**Why**
+**Rationale**
 
 Trust and a clean record are two of the group’s goals.
 
@@ -156,11 +156,11 @@ Trust and a clean record are two of the group’s goals.
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026. It’s a rule about writing. [Context 5.2](../docs/context.md#52-sources) has the sources
 
-**We chose**
+**Decision**
 
 The two methods behind these docs are named only as sources, in [Context 5.2](../docs/context.md#52-sources).
 
-**Why**
+**Rationale**
 
 Both names are trademarks.
 
@@ -174,11 +174,11 @@ Both names are trademarks.
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026. It’s a rule about writing. [AGENTS.md](../AGENTS.md) has it
 
-**We chose**
+**Decision**
 
 The docs use the names most enterprise architects use, each with a plain meaning where it first appears.
 
-**Why**
+**Rationale**
 
 An architect, an auditor or a coding agent from outside can follow them.
 
@@ -192,11 +192,11 @@ An architect, an auditor or a coding agent from outside can follow them.
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026, when it was joined into [DEC-16](dec-16-business-led.md)
 
-**We chose**
+**Decision**
 
 Seven attributes, not a long list.
 
-**Why**
+**Rationale**
 
 Few enough to trace and prove.
 
@@ -210,11 +210,11 @@ Few enough to trace and prove.
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** 24 December 2026, when it was joined into [DEC-20](dec-20-own-keys.md)
 
-**We chose**
+**Decision**
 
 Old cryptography gone by the end of 2030.
 
-**Why**
+**Rationale**
 
 It’s the date the Australian Signals Directorate advises.
 
@@ -228,19 +228,19 @@ It’s the date the Australian Signals Directorate advises.
 - **Signed by:** Eugine, by asking for it on 24 December 2026. A coding agent merged the pull request that adds this record
 - **Good until:** Replaced by [DEC-33](dec-33-aws-reasons.md) on 24 December 2026, which corrects its reasons
 
-**We chose**
+**Decision**
 
 Amazon Web Services (AWS) is the main cloud. New work goes there unless it needs something only Azure or Google Cloud has.
 
-**Why**
+**Rationale**
 
 Most of the group’s work already runs there, and one main cloud means fewer skills to hire and fewer designs to keep safe.
 
-**Turned down**
+**Alternatives**
 
 - **Spreading work evenly:** every control built and tested three times over.
 - **One cloud only:** the group already relies on Microsoft for sign-in and security monitoring.
 
-**Downside**
+**Implications**
 
 More depends on one supplier, so its exit plan matters most ([SUP-01](../risk/service-providers.md#sup-01)).

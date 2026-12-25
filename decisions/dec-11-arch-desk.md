@@ -6,10 +6,10 @@
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** A new decision replaces it
 
-## We chose
+## Decision
 
 arch-desk reviews designs against the group’s rules. The staff knowledge assistant is a separate idea.
 
-## Why
+## Rationale
 
 They do different jobs for different people.

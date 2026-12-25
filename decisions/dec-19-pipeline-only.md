@@ -6,10 +6,10 @@
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** A new decision replaces it
 
-## We chose
+## Decision
 
 Only the pipeline makes changes.
 
-## Why
+## Rationale
 
 Every change is reviewed and can be repeated.

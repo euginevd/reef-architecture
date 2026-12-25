@@ -6,14 +6,14 @@
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** A new decision replaces it
 
-## We chose
+## Decision
 
 The group holds its own keys for Restricted data.
 
-## Why
-
-Access can be cut off without asking a provider.
-
-## Also chosen
+### Also chosen
 
 Old cryptography gone by the end of 2030. It’s the date the Australian Signals Directorate advises ([Technology 8](../docs/technology.md#8-cryptography)). This was [DEC-22](closed.md#dec-22), joined in on 24 December 2026 with its choice unchanged.
+
+## Rationale
+
+Access can be cut off without asking a provider.
