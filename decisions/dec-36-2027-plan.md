@@ -10,13 +10,15 @@
 
 The actions, dates and owners in [the 2027 plan](../compliance/plan.md).
 
+On 25 December 2026 Eugine moved the landing zone from 30 June to before arch-desk’s build starts on 6 April, so the plan has it by 31 March.
+
 ## Rationale
 
 This is a demo that shows how things work, so Eugine decided it as the repo’s owner.
 
 ## Implications
 
-The plan is agreed, and none of the work in it is done. 30 of its 76 actions are due by 31 March 2027, which is a lot.
+The plan is agreed, and none of the work in it is done. 31 of its 76 actions are due by 31 March 2027, which is a lot.
 
 ### In real production
 

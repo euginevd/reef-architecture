@@ -96,7 +96,7 @@ Each policy has its owner and approver in [Policies](../policies/README.md). The
 | Leila | Privacy officer | Signs the privacy assessment |
 | Noor | Model owner | Answers for arch-desk’s AI |
 | Owen | Supplier relationship owner | Looks after the AI suppliers |
-| Jordan | Platform admin | Runs arch-desk day to day |
+| Jordan | Application admin | Runs arch-desk day to day |
 | Dana | Senior claims handler | Approves claims in travel-claims |
 | Kofi | Claims handler | Decides claims in travel-claims |
 | Elise | Claims handler | Decides claims in travel-claims |

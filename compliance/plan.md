@@ -29,6 +29,7 @@ Each line sits under its first date, and some have later steps too. The duties c
 | 28 February 2027 | Nobody has shown where Cloudflare opens customers’ traffic ([GEX-07](../risk/exceptions.md#gex-07)) | Find the setting, and limit it to Australia if it isn’t already | Cloud security architect |
 | 31 March 2027 | [OBL-02](obligations.md#obl-02) | Write each company’s [continuity plan](../templates/continuity-plan.md), then exercise it by 30 June | Each company’s chief executive |
 | 31 March 2027 | [OBL-03](obligations.md#obl-03) | Assess the first six suppliers, and compare their contracts with CPS 230, which has covered older ones since 1 July 2026. Do the rest by 30 September, with one exit rehearsed. A lawyer says whether any APRA exemption applies. Rehearse one for each other Critical operation by 23 December | Each supplier’s owner, with the chief risk officer signing |
+| 31 March 2027 | [OBL-06](obligations.md#obl-06): no control is proven in a live cloud | Switch on the landing zone, so arch-desk’s build can start on it on 6 April. The bank’s data area and the backup account follow by 31 May. By 30 September, date each result in [Requirements](../docs/requirements.md). The first AI agents, the data warehouse and the backup of bought services all wait for it too | Head of cloud |
 
 **Duties**
 
@@ -74,7 +75,6 @@ Each line sits under its first date, and some have later steps too. The duties c
 | 30 June 2027 | The group has no copy of its bought services’ data | Switch on the backup of Microsoft 365, ServiceNow and GitHub, then the rest by 30 September ([GEX-15](../risk/exceptions.md#gex-15)) | Head of cloud |
 | 30 June 2027 | No recovery test is recorded | Test payments and core banking, then the rest by 30 September ([GEX-17](../risk/exceptions.md#gex-17)) | Chief information officer |
 | 30 June 2027 | Four kinds of record have no keeping time, and complaints and call recordings have no owner or main system | Settle all three ([Data 2](../docs/data.md#2-retention), [GEX-19](../risk/exceptions.md#gex-19)) | Privacy officer |
-| 30 June 2027 | [OBL-06](obligations.md#obl-06): no control is proven in a live cloud | Switch on the landing zone. The bank’s data area and the backup account come first, by 31 May. By 30 September, date each result in [Requirements](../docs/requirements.md). The first AI agents, arch-desk’s move, the data warehouse and the backup of bought services all wait for it | Head of cloud |
 
 **Duties**
 
