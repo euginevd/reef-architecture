@@ -6,10 +6,10 @@
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** A new decision replaces it
 
-## We chose
+## Decision
 
 Companies share the platform and treat each other as outsiders. Customer data stays in its own company unless an approved interface allows it ([STD-010](../standards/std-010-interfaces.md)).
 
-## Why
+## Rationale
 
 They’re separate legal companies, and trouble in one mustn’t spread.

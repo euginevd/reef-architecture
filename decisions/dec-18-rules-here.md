@@ -6,10 +6,10 @@
 - **Signed by:** Eugine, by merging the pull request that adds this record
 - **Good until:** A new decision replaces it
 
-## We chose
+## Decision
 
 Rules here, builds in the platform and solutions.
 
-## Why
+## Rationale
 
 A product can change without rewriting the rule.
