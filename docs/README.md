@@ -26,6 +26,7 @@ The architecture, and how the group runs it.
 ## How we run it
 
 - **[Roles](roles.md):** Who does what.
+- **[Delivery lifecycle](delivery.md):** The eight phases of a project, from an idea to switching it off.
 - **[Approvals](approvals.md):** Who can say yes to an idea, and how much they can spend.
 - **[Assurance](assurance.md):** Design reviews, evidence levels and the health check.
 - **[Suppliers](suppliers.md):** How a supplier is picked, watched and left.

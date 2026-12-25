@@ -51,7 +51,7 @@ It asks five questions, the last one only at the second review:
 
 The second review starts from the [go-live checklist](../templates/go-live.md). Each review ends in go, go with conditions, or not yet. The answers go in the project’s own Assurance tab.
 
-arch-desk can do the checking. Its agents draft the answers, and the board’s chair signs in the app as its named architect. That signed record stays in arch-desk, and the project’s Assurance tab links to it.
+arch-desk can do the checking. Its agents draft the answers, and the board’s chair signs in the app as the named reviewer. That signed record stays in arch-desk, and the project’s Assurance tab links to it.
 
 Every condition has an owner and a date, and is one of two kinds:
 

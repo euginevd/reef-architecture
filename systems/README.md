@@ -27,7 +27,7 @@ Everything the group runs, who owns it and when it needs replacing.
 |  | [Contact centre](contact-centre.md) | Chief information officer | Important | 2029-12-31 | Keep |
 |  | [Finance system](finance-system.md) | Head of finance | Important | 2030-06-30 | Keep |
 |  | [People system](people-system.md) | Head of people | Important | 2029-12-31 | Keep |
-| Group | [arch-desk](arch-desk.md) | Enterprise architect | Standard | 2027-10-07 | Keep |
+| Group | [arch-desk](arch-desk.md) | Enterprise architect | Standard | 2027-09-28 | Keep |
 
 - **Plan:** keep, replace or retire. Three are being replaced: core banking, payments and the data warehouse ([Roadmap 2](../docs/roadmap.md#2-steps)).
 - **End of life:** the first day its support, contract or AI model could end. Most are made up, and [Costs 3](../docs/costs.md#3-end-of-life-dates) says which. Keeping a system still means renewing it before that day.

@@ -12,6 +12,10 @@
   <rect x="136" y="204" width="240" height="64" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
   <rect x="488" y="336" width="248" height="56" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
   <rect x="504" y="204" width="216" height="64" rx="8" fill="#E4EEFB" stroke="#1F6FD6" stroke-width="2"/>
+  <rect x="136" y="336" width="240" height="56" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25" stroke-dasharray="5 4"/>
+  <path d="M504 254H440V364H376" fill="none" stroke="#8C959F" stroke-width="1.25" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text x="256" y="360" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Claude on Amazon Bedrock</text>
+  <text x="256" y="377" font-size="11.5" text-anchor="middle" fill="#57606A">Optional, over a private path</text>
   <path d="M192 84H240" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
   <path d="M440 84H488" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
   <path d="M612 112V204" fill="none" stroke="#8C959F" stroke-width="1.25" marker-end="url(#arrow)"/>
