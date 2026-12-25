@@ -70,7 +70,7 @@ What each area uses is in [Technology 1](../docs/technology.md#1-tools). Each ha
 
 ## Records in other repos
 
-Every repo that keeps decisions uses this one format, so they all read the same way. This page is its home, and each repo has a copy of the blank form as `template.md`.
+Every repo that keeps decisions uses this one format, so they all read the same way. This page is its home, and each of the other repos has a copy of the blank form as `template.md`.
 
 - **File name:** Four digits and the topic in a word or two, such as `0079-identity.md`.
 - **Title:** The same topic, such as “0079. Identity”.
