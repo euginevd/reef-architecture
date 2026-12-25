@@ -36,6 +36,12 @@ docs/data.md: 4. AI data
 docs/data.md: 5. Data owners
 docs/data.md: 6. Data model
 docs/data.md: 7. Data by system
+docs/lifecycle.md: 3. Mobilise
+docs/lifecycle.md: 4. Design
+docs/lifecycle.md: 5. Build and test
+docs/lifecycle.md: 6. Transition
+docs/lifecycle.md: 7. Operate
+docs/lifecycle.md: 8. Retire
 docs/portfolio.md: 1. Register
 docs/portfolio.md: 2. Adding one
 docs/portfolio.md: 3. Ideas

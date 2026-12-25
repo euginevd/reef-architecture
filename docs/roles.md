@@ -89,6 +89,9 @@ Each policy has its owner and approver in [Policies](../policies/README.md). The
 | Ingrid | Head of finance | Releases the money |
 | Marcus | Delivery director | Runs the project management office |
 | Petra | Project manager | Runs the arch-desk project |
+| Ravi | Tech lead | Leads arch-desk’s build |
+| Tara | Engineer | Builds arch-desk’s AI agents |
+| Joel | Support lead | Takes arch-desk on once it’s live |
 | Farid | Chief risk officer | Signs the AI and supplier checks |
 | Leila | Privacy officer | Signs the privacy assessment |
 | Noor | Model owner | Answers for arch-desk’s AI |
