@@ -31,9 +31,9 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 - **Data and connections:** the data model, core banking holding loan accounts, the retention table where no law sets it, the class and tier of the shared platforms, the data owners, which system holds what, and the interface list.
 - **Decisions:** the numbers, the owners, and how long each is good for. The reasons, what was turned down and the downsides in [DEC-26](../decisions/dec-26-api-gateway.md) to [DEC-34](../decisions/dec-34-customer-signin.md), and the reasons in [DEC-06](../decisions/dec-06-ai-models.md), [DEC-11](../decisions/dec-11-arch-desk.md) and [DEC-25](../decisions/dec-25-master-copy.md), and in the older records DEC-03, 07, 08, 09, 10 and 13.
 
-**How the group runs it**
+**Governance**
 
-- **[Delivery lifecycle](delivery.md):** what happens in each phase, who decides, and what comes out.
+- **[Delivery lifecycle](lifecycle.md):** what happens in each phase, who decides, and what comes out.
 - **Review board:** who’s on it, how often it meets, who has to be there, who settles a disagreement, and how arch-desk fits in ([Assurance 4](assurance.md#4-design-reviews)).
 - **Roles:** both RACI tables, who answers for complaints, hardship and paying customers back, who pays for the enterprise architect, the privacy officer’s part, the owners of the assumptions, and the enterprise architect owning the roadmap.
 - **Money and suppliers:** the paths and limits in [Approvals](approvals.md), and the steps in the [third-party lifecycle](suppliers.md).
