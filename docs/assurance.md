@@ -37,6 +37,7 @@ The architecture review board (ARB) meets every two weeks. It looks at each proj
 | Data architect, integration architect | Members |
 | Someone from the design’s company | Member for that design |
 
+- **To book one:** the solution architect raises a review request in ServiceNow for the next meeting. The design pack goes to the members a week ahead. At the meeting the architect presents it and takes questions, and the minutes record the answer and any conditions, each with an owner.
 - **To decide anything:** the chair, one security architect and the head of cloud are there. If the head of cloud asked, the integration architect stands in.
 - **Not your own:** nobody reviews their own design. If it’s the chair’s, the enterprise security architect chairs.
 - **No agreement:** the chief information officer decides. A security member can also take it to the CISO, and a breach of a must rule still needs an [exception](../risk/exceptions.md#5-exceptions).
@@ -51,7 +52,7 @@ It asks five questions, the last one only at the second review:
 
 The second review starts from the [go-live checklist](../templates/go-live.md). Each review ends in go, go with conditions, or not yet. The answers go in the project’s own Assurance tab.
 
-arch-desk can do the checking. Its agents draft the answers, and the board’s chair signs in the app as its named architect. That signed record stays in arch-desk, and the project’s Assurance tab links to it.
+arch-desk can do the checking. Its agents draft the answers, and the board’s chair signs in the app as the named reviewer. That signed record stays in arch-desk, and the project’s Assurance tab links to it.
 
 Every condition has an owner and a date, and is one of two kinds:
 
@@ -125,7 +126,7 @@ Tested with mocks stays at 2, because it shows that the code is right and not th
 | 9. Comprehensive validation and assurance | 2 | Tests for every module and policy, run without a cloud account | Live checks and a recovery test, with dates |
 | 10. Continuous and actionable monitoring | 1 | Locked logs (GR-06) are tested with mocks. Alerts from AWS and Microsoft Defender don’t reach Sentinel yet | Every alert in Sentinel, and one followed through to a fix |
 
-Reaching 3 needs the platform running in a real cloud, due by 30 June 2027 ([the 2027 plan](../compliance/plan.md)). There’s no date for all ten yet.
+Reaching 3 needs the platform running in a real cloud, due by 31 March 2027 ([the 2027 plan](../compliance/plan.md)). There’s no date for all ten yet.
 
 **Credit:** the names and numbers are from ASD’s [Foundations for modern defensible architecture](https://www.cyber.gov.au/business-government/secure-design/secure-by-design/modern-defensible-architecture/foundations-for-modern-defensible-architecture), used under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The scale and the scores aren’t ASD’s.
 

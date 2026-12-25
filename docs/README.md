@@ -23,9 +23,12 @@ The architecture, and how the group runs it.
 - **[Costs](costs.md):** What each system costs, and when it ends.
 - **[Old rule numbers](old-numbers.md):** Where a retired number went.
 
-## How we run it
+## Governance
+
+Who decides, who approves, and how a project runs.
 
 - **[Roles](roles.md):** Who does what.
+- **[Delivery lifecycle](lifecycle.md):** The eight phases of a project, from an idea to switching it off.
 - **[Approvals](approvals.md):** Who can say yes to an idea, and how much they can spend.
 - **[Assurance](assurance.md):** Design reviews, evidence levels and the health check.
 - **[Suppliers](suppliers.md):** How a supplier is picked, watched and left.

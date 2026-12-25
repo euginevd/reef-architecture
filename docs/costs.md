@@ -60,8 +60,8 @@ Read on 24 December 2026:
 | What | Used by | Date | What it means |
 | --- | --- | --- | --- |
 | [Claude Opus 5.5](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html) on AWS | aml-agents, travel-claims | 22 September 2027 | The earliest it could end. AWS gives six months’ notice |
-| [Claude Sonnet 5.5](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html) on AWS | aml-agents, travel-claims | 28 September 2027 | The same |
-| [Claude Haiku 5.5](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.html) on AWS | aml-agents, travel-claims, arch-desk | 7 October 2027 | The same |
+| [Claude Sonnet 5.5](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html) on AWS | aml-agents, travel-claims, arch-desk | 28 September 2027 | The same |
+| [Claude Haiku 5.5](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-5-5.html) on AWS | aml-agents, travel-claims | 7 October 2027 | The same |
 | [Debian 13](https://www.debian.org/releases/trixie/), under its agents | aml-agents | 9 August 2028 | Normal support ends. A long-term support team carries on until 30 June 2030 |
 | [Python 3.12](https://devguide.python.org/versions/) | aml-agents | October 2028 | No more security fixes. AWS also [stops supporting it on Lambda](https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes.html) on 31 October 2028 |
 | [Python 3.14](https://devguide.python.org/versions/) | travel-claims | October 2030 | No more security fixes |

@@ -15,7 +15,8 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 - **Registers:** the IDs, owners and levels in [Risk 4](../risk/risks.md#4-risks), and which seven are the top risks.
 - **Exceptions:** every draft, apart from [GEX-01](../risk/exceptions.md#gex-01), with its owner, what lowers the risk, and its end date. So is who approves each kind of exception.
 - **Incidents:** everything in [Incidents](../risk/incidents.md) that a law doesn’t set, and the clean servers and three-day aim in [Backup](../platforms/backup.md).
-- **AI ratings:** the [three levels, and how the model risk committee works](../risk/ai-systems.md#how-theyre-rated).
+- **AI models:** a new family from a supplier already on the list joins it without the model risk committee ([Technology 2](technology.md#2-ai-models)).
+- **AI ratings:** the [three levels, and how the model risk committee works](../risk/ai-systems.md#how-theyre-rated), and arch-desk’s Medium.
 - **Suppliers:** which ones are material, and the order to assess them.
 - **Live systems:** the [checks](../compliance/baseline.md), and their order.
 - **Board report:** the eleven measures, their owners and their targets.
@@ -24,16 +25,17 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 **Design**
 
 - **Designs:** everything in [designs/](../designs/README.md), apart from what a law or a scheme asks for, and who can see medical details at the [underwriter](../designs/underwriter.md).
-- **Blueprints:** the patterns and standards each one names, and the detail in the five with no code yet.
+- **Blueprints:** the patterns and standards each one names, the detail in the five with no code yet, and what the AI part of the [web app](../blueprints/web-app.md#the-ai-part) has.
 - **Platforms:** [delivery](../platforms/delivery.md) and [operations](../platforms/operations.md) as areas of their own, the owner of the [AI](../platforms/ai.md), [data](../platforms/data.md) and [integration](../platforms/integration.md) pages, the size and speed of the [security operations centre](../platforms/monitoring.md) and what it has to catch, the [backup](../platforms/backup.md) of the three bought services, and Microsoft Intune.
 - **Systems:** the owners, tiers, names, costs, dates and plans, apart from what the three solutions’ own docs set. The classes of Microsoft 365, ServiceNow and GitHub.
 - **Data and connections:** the data model, core banking holding loan accounts, the retention table where no law sets it, the class and tier of the shared platforms, the data owners, which system holds what, and the interface list.
 - **Decisions:** the numbers, the owners, and how long each is good for. The reasons, what was turned down and the downsides in [DEC-26](../decisions/dec-26-api-gateway.md) to [DEC-34](../decisions/dec-34-customer-signin.md), and the reasons in [DEC-06](../decisions/dec-06-ai-models.md), [DEC-11](../decisions/dec-11-arch-desk.md) and [DEC-25](../decisions/dec-25-master-copy.md), and in the older records DEC-03, 07, 08, 09, 10 and 13.
 
-**How the group runs it**
+**Governance**
 
-- **Review board:** who’s on it, how often it meets, who has to be there, who settles a disagreement, and how arch-desk fits in ([Assurance 4](assurance.md#4-design-reviews)).
-- **Roles:** both RACI tables, who answers for complaints, hardship and paying customers back, who pays for the enterprise architect, the privacy officer’s part, the owners of the assumptions, and the enterprise architect owning the roadmap.
+- **[Delivery lifecycle](lifecycle.md):** the inputs, activities, roles, outputs and gate of each phase, when work goes back a phase, and the steps inside each one.
+- **Review board:** who’s on it, how a review is booked, how often it meets, who has to be there, who settles a disagreement, and how arch-desk fits in ([Assurance 4](assurance.md#4-design-reviews)).
+- **Roles:** the [cast](roles.md#4-cast), both RACI tables, who answers for complaints, hardship and paying customers back, who pays for the enterprise architect, the privacy officer’s part, the owners of the assumptions, and the enterprise architect owning the roadmap.
 - **Money and suppliers:** the paths and limits in [Approvals](approvals.md), and the steps in the [third-party lifecycle](suppliers.md).
 - **Forms:** the list, the questions and who signs.
 - **Goals:** how each one is measured ([Context 2](context.md#2-drivers)).

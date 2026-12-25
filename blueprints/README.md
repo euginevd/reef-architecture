@@ -5,7 +5,7 @@ A blueprint is a whole design to copy, made of patterns, so a team starts from s
 | Blueprint | Use it for |
 | --- | --- |
 | [Base](base.md) | Every app |
-| [Web app](web-app.md) | An app people open in a browser or on a phone |
+| [Web app](web-app.md) | An app people open in a browser or on a phone, with AI in it if it needs some |
 | [Data platform](data-platform.md) | Reports and analysis |
 | [AI agent](ai-agent.md) | An agent that gathers and drafts, with a person approving |
 | [API service](api-service.md) | A service other systems call |
