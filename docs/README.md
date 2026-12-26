@@ -27,7 +27,7 @@ The architecture, and how the group runs it.
 
 Who decides, who approves, and how a project runs.
 
-- **[Roles](roles.md):** Who does what.
+- **[Roles](roles.md):** Who’s who, where they sit and who decides what.
 - **[Delivery lifecycle](lifecycle.md):** The eight phases of a project, from an idea to switching it off.
 - **[Approvals](approvals.md):** Who can say yes to an idea, and how much they can spend.
 - **[Assurance](assurance.md):** Design reviews, evidence levels and the health check.

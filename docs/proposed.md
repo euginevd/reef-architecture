@@ -36,7 +36,8 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 
 - **[Delivery lifecycle](lifecycle.md):** the inputs, activities, roles, outputs and gate of each phase, when work goes back a phase, and the steps inside each one. The quarterly [ranking](approvals.md#ranking) and the [benefits check](lifecycle.md#7-operate) were agreed.
 - **Review board:** who’s on it, how a review is booked, how often it meets, who has to be there, who settles a disagreement, and how arch-desk fits in ([Assurance 4](assurance.md#4-design-reviews)).
-- **Roles:** the [cast](roles.md#4-cast), both RACI tables, who answers for complaints, hardship and paying customers back, who pays for the enterprise architect, the privacy officer’s part, the owners of the assumptions, and the enterprise architect owning the roadmap.
+- **Roles:** the [people](roles.md#2-everyone) and who’s in [each phase](roles.md#1-whos-in-each-phase), both RACI tables, who answers for complaints, hardship and paying customers back, who pays for the enterprise architect, the privacy officer’s part, the owners of the assumptions, and the enterprise architect owning the roadmap.
+- **[Org chart](roles.md):** where everyone sits below the senior roles, the privacy officer and head of model risk reporting to the chief risk officer, the data architect beside the solution architect under the enterprise architect, and the enterprise architect and delivery director under the chief information officer.
 - **Money and suppliers:** the paths and limits in [Approvals](approvals.md), and the steps in the [third-party lifecycle](suppliers.md).
 - **Forms:** the list, the questions and who signs.
 - **Goals:** how each one is measured ([Context 2](context.md#2-drivers)).
