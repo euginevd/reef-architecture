@@ -9,7 +9,7 @@ For coding agents working in this repo, and the people who work with them. It’
 3. **Keep one list of what’s proposed.** Anything Eugine hasn’t agreed to goes on [docs/proposed.md](docs/proposed.md), and nowhere else. Take it off only when Eugine agrees.
 4. **Write it once.** Each fact has one home. Link to it from anywhere else.
 5. **Never reuse an ID,** even after its file is gone.
-6. **Made-up only.** No keys, no real customer data and no real people’s details. Don’t invent people either, apart from the cast in [Roles 4](docs/roles.md#4-cast), or a record of an approval, a review or a test that didn’t happen.
+6. **Made-up only.** No keys, no real customer data and no real people’s details. Don’t invent people either, apart from the people in [Roles 2](docs/roles.md#2-everyone), or a record of an approval, a review or a test that didn’t happen.
 7. **Run the checks** before you open a pull request.
 8. **Stop and ask** before anything that costs money, needs a key or makes something public.
 

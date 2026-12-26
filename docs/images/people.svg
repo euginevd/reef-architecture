@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 690" width="760" height="690" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">Who sits where across the group</title>
+  <rect width="760" height="690" rx="8" fill="#FFFFFF"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#1F2328">Who sits where across the group</text>
+  <path d="M248 72H268M492 72H512M380 92V116M624 92V116M380 160V180M136 200V180H624V200M380 180V200" fill="none" stroke="#8C959F" stroke-width="1.25"/>
+  <path d="M258 180V346M258 346H624M258 346V366M624 346V366M502 346V554M502 500H512M502 554H512" fill="none" stroke="#8C959F" stroke-width="1.25"/>
+  <rect x="24" y="52" width="224" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="136" y="77" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Risk committee</text>
+  <rect x="268" y="52" width="224" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="380" y="77" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Group board</text>
+  <rect x="512" y="52" width="224" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="624" y="77" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Audit committee</text>
+  <rect x="24" y="116" width="224" height="44" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="136" y="135" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Investment committee</text>
+  <text x="136" y="152" font-size="11.5" text-anchor="middle" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Margot</tspan> chairs it</text>
+  <rect x="268" y="116" width="224" height="44" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="380" y="143" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Group chief executive</text>
+  <rect x="512" y="116" width="224" height="44" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="624" y="143" font-size="13" font-weight="600" text-anchor="middle" fill="#1F2328">Head of internal audit</text>
+  <rect x="24" y="200" width="224" height="130" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="38" y="222" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Reef Bank</text>
+  <text x="38" y="240" font-size="11.5" text-anchor="start" fill="#57606A">Its own chief executive and board</text>
+  <text x="38" y="262" font-size="11.5" text-anchor="start" fill="#1F2328">AML/CTF compliance officer</text>
+  <text x="38" y="280" font-size="11.5" text-anchor="start" fill="#1F2328">Head of lending</text>
+  <text x="38" y="298" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Ruth</tspan>, head of financial crime</text>
+  <text x="52" y="316" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Maeve</tspan>, AML analyst</text>
+  <rect x="268" y="200" width="224" height="130" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="282" y="222" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">UnderCover</text>
+  <text x="282" y="240" font-size="11.5" text-anchor="start" fill="#57606A">Its own chief executive and board</text>
+  <text x="282" y="262" font-size="11.5" text-anchor="start" fill="#1F2328">Head of claims operations</text>
+  <text x="296" y="280" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Dana</tspan>, senior claims handler</text>
+  <text x="296" y="298" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Kofi</tspan>, claims handler</text>
+  <text x="296" y="316" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Elise</tspan>, claims handler</text>
+  <rect x="512" y="200" width="224" height="130" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="526" y="222" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Health Assist</text>
+  <text x="526" y="240" font-size="11.5" text-anchor="start" fill="#57606A">Its own chief executive and board</text>
+  <text x="526" y="262" font-size="11.5" text-anchor="start" fill="#1F2328">Head of health claims</text>
+  <rect x="24" y="366" width="468" height="300" rx="8" fill="#F6F8FA" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="38" y="389" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Chief information officer</text>
+  <rect x="36" y="402" width="216" height="68" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="48" y="422" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Grace</tspan>, enterprise architect</text>
+  <text x="62" y="440" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Sam</tspan>, solution architect</text>
+  <text x="62" y="458" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Priya</tspan>, data architect</text>
+  <rect x="36" y="482" width="216" height="50" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="48" y="502" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Marcus</tspan>, delivery director</text>
+  <text x="62" y="520" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Petra</tspan>, project manager</text>
+  <rect x="36" y="544" width="216" height="32" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="48" y="564" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Tess</tspan>, head of cloud</text>
+  <rect x="264" y="402" width="216" height="104" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="276" y="422" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Security (CISO)</text>
+  <text x="276" y="440" font-size="11.5" text-anchor="start" fill="#57606A">Also reports to the risk committee</text>
+  <text x="276" y="458" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Alex</tspan>, enterprise security architect</text>
+  <text x="276" y="476" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Hugo</tspan>, cloud security architect</text>
+  <text x="276" y="494" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Imogen</tspan>, solution security architect</text>
+  <rect x="264" y="516" width="216" height="140" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="276" y="536" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Build and run</text>
+  <text x="276" y="554" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Ravi</tspan>, tech lead</text>
+  <text x="276" y="572" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Tara</tspan>, engineer</text>
+  <text x="276" y="590" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Theo</tspan>, AI engineer</text>
+  <text x="276" y="608" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Joel</tspan>, support lead</text>
+  <text x="276" y="626" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Jordan</tspan>, application admin</text>
+  <text x="276" y="644" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Noor</tspan>, model owner</text>
+  <rect x="36" y="588" width="216" height="32" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="48" y="608" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Owen</tspan>, supplier relationship owner</text>
+  <rect x="512" y="366" width="224" height="100" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="526" y="389" font-size="13" fill="#1F2328"><tspan font-weight="600">Chief risk officer</tspan></text>
+  <text x="526" y="407" font-size="11.5" text-anchor="start" fill="#1F2328">Farid</text>
+  <text x="526" y="430" font-size="11.5" fill="#57606A"><tspan font-weight="600" fill="#1F2328">Leila</tspan>, privacy officer</text>
+  <text x="526" y="448" font-size="11.5" fill="#1F2328">Head of model risk</text>
+  <rect x="512" y="480" width="224" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="526" y="505" font-size="13" fill="#1F2328"><tspan font-weight="600">Head of finance</tspan><tspan font-size="11.5" fill="#57606A">, Ingrid</tspan></text>
+  <rect x="512" y="534" width="224" height="40" rx="8" fill="#FFFFFF" stroke="#8C959F" stroke-width="1.25"/>
+  <text x="526" y="559" font-size="13" font-weight="600" text-anchor="start" fill="#1F2328">Head of people</text>
+</svg>
