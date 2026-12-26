@@ -107,12 +107,12 @@ The Australian Signals Directorate (ASD) names ten foundations for a design that
 
 | Score | Means | Evidence level ([section 2](#2-evidence-levels)) |
 | --- | --- | --- |
-| 0 | Not planned, or no evidence | None |
+| 0 | Not planned | None |
 | 1 | Designed | Designed |
 | 2 | Built | In code, or tested with mocks |
 | 3 | Built and tested | Proven live |
 
-Tested with mocks stays at 2, because it shows that the code is right and not that a cloud obeys it. A foundation with a main part missing, or only designed, can’t score above 1. The GR numbers are the platform’s guardrails, explained in [Requirements](requirements.md).
+With no evidence either way, write unknown and not a score. Tested with mocks stays at 2, because it shows that the code is right and not that a cloud obeys it. A foundation with a main part missing, or only designed, can’t score above 1. The GR numbers are the platform’s guardrails, explained in [Requirements](requirements.md).
 
 | Foundation | Score | Evidence today | What gets it to 3 |
 | --- | --- | --- | --- |

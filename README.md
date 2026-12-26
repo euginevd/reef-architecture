@@ -20,6 +20,8 @@ A living reference for information security and GRC, built around a fictional Au
 
 Reef Financial Group owns a bank, a travel insurance business and a health fund, designed to share one cloud platform. Each has its own obligations and its own customers’ data, so none may see another’s without approval. This repo sets the security rules for all three.
 
+**Start with one request:** the [account check](designs/account-check.md#from-the-board-to-operations) shows how one company asks another a single question, from the board’s risk appetite to the alert. It’s the worked example in the [Enterprise security architecture handbook](https://arcvault.com.au/resources/enterprise-security-architecture/), which explains the method. It’s designed, not built.
+
 <p align="center">
   <img src="docs/images/big-picture.svg" alt="One listed group, three companies, one shared platform" width="100%">
 </p>

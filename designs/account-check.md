@@ -6,6 +6,19 @@ With the customer’s consent, UnderCover asks Reef Bank whether their account i
 
 - **Use it for:** checking a customer’s bank account with another company in the group.
 - **Used by:** UnderCover, which asks, and Reef Bank, which answers. The first use would be sending back a premium when a customer cancels.
+- **Status:** designed. It isn’t built, tested or approved, and [it might not be needed](#not-known-yet).
+
+## From the board to operations
+
+Rules come down this table, and evidence goes back up it.
+
+| Level | What it settles for this check | Where |
+| --- | --- | --- |
+| Board | Very low appetite for customer data reaching another company | [Risk 2](../risk/appetite.md#2-appetite) |
+| Enterprise | Companies are kept apart, and share only through one approved interface | [POL-009.5](../policies/pol-009-privacy.md), [STD-009.1](../standards/std-009-company-isolation.md) and [PAT-001](../patterns/pat-001-interface.md) |
+| Domains | The requirement, the data each company holds, the interface, and the network between them | [REQ-01](../docs/requirements.md#req-01), [Data](../docs/data.md), [INT-01](../docs/application.md#int-01) and [Network](../platforms/network.md) |
+| Solution | The design below, its two reviews, and who accepts the risk that’s left | [Assurance 4.1](../docs/assurance.md#41-example-review) and [Risk 3.1](../risk/strategy.md#31-sign-off) |
+| Operations | Who sees the alert, and what happens next | [Monitoring](../platforms/monitoring.md) and [Incidents](../risk/incidents.md) |
 
 ## Design
 
@@ -15,7 +28,7 @@ With the customer’s consent, UnderCover asks Reef Bank whether their account i
 | Consent | The customer agrees each time, and UnderCover sends the record of it. Anyone who says no can prove the account another way |
 | What UnderCover sends | The account number, the name on it and the consent record. Nothing about the trip, a claim or anyone’s health |
 | What the bank answers | Yes if the account is open and in that name, and no if it isn’t. It gives no reason, balance or other detail, and a suspicious matter report never changes the answer |
-| Who can ask | UnderCover’s own identity and nobody else’s, through the platform’s hub and firewall |
+| Who can ask | UnderCover’s own identity and nobody else’s, through the platform’s hub and firewall, then the bank’s area on the group’s one gateway |
 | Limit on tries | Three a day for each customer, and a daily cap for UnderCover as a whole. Past either one, the bank refuses and security gets an alert |
 | Logs | Both companies record who asked, when, the consent and the answer, with the account number masked |
 | Review | Every year, for whether it’s still needed |
@@ -31,7 +44,7 @@ With the customer’s consent, UnderCover asks Reef Bank whether their account i
 
 - **Main threats:** Someone guesses account numbers, or UnderCover’s identity is stolen. The limit on tries and the bank’s alert catch both.
 - **Simpler option:** The banks’ own name check. It’s compared first.
-- **What can be swapped:** The gateway and the rule for a yes are the bank’s own, so nothing is tied to a supplier.
+- **What can be swapped:** The rule for a yes, and the bank’s area on the gateway, are the bank’s own, so nothing is tied to a supplier.
 - **Tier and cost:** Standard. Cost not known yet.
 
 ## Who owns it

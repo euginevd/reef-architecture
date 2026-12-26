@@ -50,6 +50,7 @@ How the group sees trouble, and who acts on it. **Owner:** CISO for security, an
 What happens after that is in [Incidents](../risk/incidents.md): the levels, who leads, who decides what a regulator hears, and the review.
 
 - **A project gets:** alerts, health dashboards and scanning from its first day.
+- **Between companies:** the [account check](../designs/account-check.md) is designed to send an alert when either limit on tries is passed.
 - **Rules:** [STD-010.3](../standards/std-010-interfaces.md), [STD-038](../standards/std-038-immutable-logging.md), [STD-040](../standards/std-040-incident-response.md), [STD-049](../standards/std-049-vulnerability-management.md) and [STD-054](../standards/std-054-secure-settings.md).
 - **Detail:** [spec/tooling 3](https://github.com/euginevd/landing-zones/blob/main/docs/spec/tooling.md#3-security) and [runbooks/incident-response](https://github.com/euginevd/landing-zones/blob/main/docs/runbooks/incident-response.md) in landing-zones.
 - **Not there yet:** Wiz is still to be switched on, and alerts from AWS and Microsoft Defender don’t reach Sentinel. Nothing is recorded that scans laptops or network devices ([GEX-21](../risk/exceptions.md#gex-21), [Assurance 10](../docs/assurance.md#10-foundations)).
