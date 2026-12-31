@@ -13,7 +13,7 @@ It uses [aml-agents](https://github.com/euginevd/aml-agents) as the example, fro
 | Phase | Who does the work | Who says yes |
 | --- | --- | --- |
 | 1. Initiate | Maeve (AML analyst) has the idea | Ruth (head of financial crime) backs it as the sponsor, or doesn’t |
-| 2. Business case | Ruth (head of financial crime) | The architecture review board, to buy or build. Then whoever approves the money, which is the investment committee under Margot on the full path |
+| 2. Business case | Bridget (business analyst) writes it with Ruth (head of financial crime), who owns it and signs it | The architecture review board, to buy or build. Then whoever approves the money, which is the investment committee under Margot on the full path |
 | 3. Mobilise | Marcus (delivery director) and Petra (project manager) | Ingrid (head of finance) releases the design money. Then Ruth (head of financial crime) signs the plan |
 | 4. Design | Sam (solution architect) and Imogen (solution security architect). Hugo (cloud security architect), Leila (privacy officer) and Farid (chief risk officer) sign their checks | The architecture review board, and the model risk committee because it uses AI |
 | 5. Build and test | Ravi (tech lead), Tara (engineer) and a tester | A second person on every change. Then Ruth (head of financial crime) accepts the test results |
@@ -43,6 +43,7 @@ Grace (enterprise architect) chairs the architecture review board. Alex (enterpr
 | Margot | Investment committee’s chair | Group | Approves the money on the full path ([Approvals](approvals.md)) |
 | Ingrid | Head of finance | Group | Releases the money |
 | Marcus | Delivery director | Group | Runs the project management office, and picks the project manager |
+| Bridget | Business analyst | Group | Writes business cases with their sponsors. The sponsor owns each one and signs it |
 | Petra | Project manager | Group | Runs a project: its plan, team, dates and risks. Runs arch-desk’s |
 |  | Procurement | Group | Runs tenders and contracts |
 |  | Head of people | Group | Looks after hiring, conduct, pay and training |
