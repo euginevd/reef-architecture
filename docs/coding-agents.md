@@ -15,6 +15,8 @@ How GitHub Copilot and Claude Code go through the [delivery lifecycle](lifecycle
 
 **A repo with no class counts as Restricted** ([POL-004.2](../policies/pol-004-data-handling.md)). None has a class recorded, so until its owner sets one, a repo can only use Bedrock.
 
+**On Bedrock, the model decides where a request goes.** [Claude Opus 5.5](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html) has an Australian profile that stays between Sydney and Melbourne. [Opus 5.6](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-6.html) only has a global one from here, so this route can’t use it yet. Checked on 31 December 2026.
+
 ## Path
 
 It’s the full one, by the three questions in [Approvals](approvals.md).
@@ -28,6 +30,8 @@ It’s the full one, by the three questions in [Approvals](approvals.md).
 The investment committee approves the money. The model risk committee approves each agent before anyone uses it, a pilot included.
 
 ## Phases
+
+The [Claude Code handbook](https://arcvault.com.au/ai/claude-code) teaches the same journey in four parts. Plan is phases 1 to 4, Pilot is phase 5, Roll out is phase 6 and Run is phase 7.
 
 | Phase | What it means here | What’s recorded today |
 | --- | --- | --- |
