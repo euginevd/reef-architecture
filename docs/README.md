@@ -32,3 +32,4 @@ Who decides, who approves, and how a project runs.
 - **[Approvals](approvals.md):** Who can say yes to an idea, and how much they can spend.
 - **[Assurance](assurance.md):** Design reviews, evidence levels and the health check.
 - **[Suppliers](suppliers.md):** How a supplier is picked, watched and left.
+- **[Coding agents](coding-agents.md):** How Copilot and Claude Code go through the lifecycle, and what’s still missing.

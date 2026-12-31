@@ -10,7 +10,7 @@ Every AI system the group builds or uses. The agent inventory in ServiceNow has 
 | <a id="ais-02"></a>AIS-02 | travel-claims | UnderCover | Head of claims operations | Assesses travel claims | Any claim that’s large, declined or in doubt | High, proposed in its own doc | Being built |
 | <a id="ais-03"></a>AIS-03 | health-assist | Health Assist | Head of member services | Answers members and assesses health claims | Every hospital claim, and any that’s large, declined or in doubt |  | Blueprint |
 | <a id="ais-04"></a>AIS-04 | arch-desk | Group | Enterprise architect | Reviews designs against the group’s rules | Every design, signed by a named reviewer | Medium, proposed in its own doc | Being built |
-| <a id="ais-05"></a>AIS-05 | GitHub Copilot and Claude Code | Group | Chief information officer | Write code | Every change, before it merges, except in the repos [GEX-01](exceptions.md#gex-01) covers. Not rated or approved yet ([GEX-12](exceptions.md#gex-12)) |  | In use |
+| <a id="ais-05"></a>AIS-05 | GitHub Copilot and Claude Code | Group | Chief information officer | Write code | Every change, before it merges, except in the repos [GEX-01](exceptions.md#gex-01) covers. Not rated or approved yet ([GEX-12](exceptions.md#gex-12)) | Medium, proposed in [Coding agents](../docs/coding-agents.md#rating) | In use |
 
 - **Model owners:** [STD-026.1](../standards/std-026-agent-ownership.md) asks for one each, and none is named ([GEX-12](exceptions.md#gex-12)). Each business owner names theirs by 28 February 2027.
 - **Models:** the allowed list is in [Technology 2](../docs/technology.md#2-ai-models).

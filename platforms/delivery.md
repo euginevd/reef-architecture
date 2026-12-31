@@ -11,5 +11,6 @@ How code gets from a person to production. **Owner:** head of cloud. **Run by:**
 
 - **Where it reaches:** every team that writes code, whatever it runs on.
 - **How it works:** [PAT-012](../patterns/pat-012-secure-pipeline.md).
+- **The coding agents:** how they get approved is in [Coding agents](../docs/coding-agents.md).
 - **Rules:** [STD-022](../standards/std-022-change-control.md) and [STD-024](../standards/std-024-supply-chain.md).
 - **Detail:** [spec/delivery](https://github.com/euginevd/landing-zones/blob/main/docs/spec/delivery.md) and [spec/tooling 6](https://github.com/euginevd/landing-zones/blob/main/docs/spec/tooling.md#6-delivery) in landing-zones.
