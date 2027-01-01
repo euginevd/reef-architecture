@@ -17,7 +17,7 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 - **Exceptions:** every draft, apart from [GEX-01](../risk/exceptions.md#gex-01), with its owner, what lowers the risk, and its end date. So is who approves each kind of exception.
 - **Incidents:** everything in [Incidents](../risk/incidents.md) that a law doesn’t set, and the clean servers and three-day aim in [Backup](../platforms/backup.md).
 - **AI models:** a new family from a supplier already on the list joins it without the model risk committee ([Technology 2](technology.md#2-ai-models)).
-- **AI ratings:** the [three levels, and how the model risk committee works](../risk/ai-systems.md#how-theyre-rated), and arch-desk’s Medium.
+- **AI ratings:** the [three levels, and how the model risk committee works](../risk/ai-systems.md#how-theyre-rated), arch-desk’s Medium, and the Medium for the [coding agents](coding-agents.md#rating).
 - **Suppliers:** which ones are material, and the order to assess them.
 - **Live systems:** the [checks](../compliance/baseline.md), and their order.
 - **Board report:** the eleven measures, their owners and their targets.
@@ -35,6 +35,7 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 **Governance**
 
 - **[Delivery lifecycle](lifecycle.md):** the inputs, activities, roles, outputs and gate of each phase, when work goes back a phase, and the steps inside each one. The quarterly [ranking](approvals.md#ranking) and the [benefits check](lifecycle.md#7-operate) were agreed.
+- **[Coding agents](coding-agents.md):** the path, what each phase means, a pilot before the rollout, and the order of work. The tools and the dates were agreed.
 - **Review board:** who’s on it, how a review is booked, how often it meets, who has to be there, who settles a disagreement, and how arch-desk fits in ([Assurance 4](assurance.md#4-design-reviews)).
 - **Roles:** the [people](roles.md#2-everyone) and who’s in [each phase](roles.md#1-whos-in-each-phase), both RACI tables, who answers for complaints, hardship and paying customers back, who pays for the enterprise architect, the privacy officer’s part, the owners of the assumptions, and the enterprise architect owning the roadmap.
 - **[Org chart](roles.md):** where everyone sits below the senior roles, the privacy officer and head of model risk reporting to the chief risk officer, the data architect beside the solution architect under the enterprise architect, and the enterprise architect and delivery director under the chief information officer.
