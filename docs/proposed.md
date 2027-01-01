@@ -35,7 +35,7 @@ Everything on this page is a proposal until Eugine agrees to it. It’s the only
 **Governance**
 
 - **[Delivery lifecycle](lifecycle.md):** the inputs, activities, roles, outputs and gate of each phase, when work goes back a phase, and the steps inside each one. The quarterly [ranking](approvals.md#ranking) and the [benefits check](lifecycle.md#7-operate) were agreed.
-- **[Coding agents](coding-agents.md):** the path, what each phase means, a pilot before the rollout, and the order of work. The tools and the dates were agreed.
+- **[Coding agents](coding-agents.md):** the path, what each phase means, a pilot before the rollout, and the order of work. So are the [class of each repo](coding-agents.md#class-of-each-repo), most code being Internal in [Data 1](data.md#1-classes), and its date of 31 March 2027. The tools and the other dates were agreed.
 - **Review board:** who’s on it, how a review is booked, how often it meets, who has to be there, who settles a disagreement, and how arch-desk fits in ([Assurance 4](assurance.md#4-design-reviews)).
 - **Roles:** the [people](roles.md#2-everyone) and who’s in [each phase](roles.md#1-whos-in-each-phase), both RACI tables, who answers for complaints, hardship and paying customers back, who pays for the enterprise architect, the privacy officer’s part, the owners of the assumptions, and the enterprise architect owning the roadmap.
 - **[Org chart](roles.md):** where everyone sits below the senior roles, the privacy officer and head of model risk reporting to the chief risk officer, the data architect beside the solution architect under the enterprise architect, and the enterprise architect and delivery director under the chief information officer.
