@@ -13,9 +13,22 @@ How GitHub Copilot and Claude Code go through the [delivery lifecycle](lifecycle
 | Claude Enterprise, with sign-in through Entra ID | Most teams, for repos classed Internal | GEX-12 and GEX-23 signed, and the model risk committee’s check, because data leaves Australia |
 | Amazon Bedrock in Sydney and Melbourne | Payments, and any repo with Confidential or Restricted data | GEX-12 signed, and the committee’s check |
 
-**A repo with no class counts as Restricted** ([POL-004.2](../policies/pol-004-data-handling.md)). None has a class recorded, so until its owner sets one, a repo can only use Bedrock.
+**A repo with no class counts as Restricted** ([POL-004.2](../policies/pol-004-data-handling.md)). None has a class recorded, so until its owner sets one, a repo can only use Bedrock. The suggested classes are [below](#class-of-each-repo).
 
 **On Bedrock, the model decides where a request goes.** [Claude Opus 5.5](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html) has an Australian profile that stays between Sydney and Melbourne. [Opus 5.6](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-6.html) only has a global one from here, so this route can’t use it yet. Checked on 31 December 2026.
+
+## Class of each repo
+
+Each repo’s owner picks its class by 31 March 2027. Start at the top, and stop at the first row that fits.
+
+| The repo | Suggested class | Route |
+| --- | --- | --- |
+| Holds customer data, even in a test file or its history | Restricted, until the data is out of the files and the history | Bedrock |
+| Runs payments, or its code would help someone commit fraud or get past a security control | Confidential | Bedrock |
+| Holds strategy, internal financials or staff data | Confidential | Bedrock |
+| Anything else | Internal | Claude Enterprise, once GEX-12 and GEX-23 are signed and the model risk committee has checked it |
+
+Most repos should end up Internal, but nobody has counted them. A repo with a password or key in it isn’t ready for either route until the secret is changed and taken out. If the owner isn’t sure, the repo takes the higher class.
 
 ## Path
 
@@ -54,7 +67,7 @@ There’s no separate standard for coding agents, because these cover them:
 - **Owners and the inventory:** [STD-026](../standards/std-026-agent-ownership.md).
 - **Models:** [STD-029](../standards/std-029-approved-models.md).
 - **Suppliers:** [STD-042.1](../standards/std-042-supplier-risk.md).
-- **What people can type in:** [POL-005.3](../policies/pol-005-acceptable-use.md). Neither agent is approved, so nothing Confidential or Restricted should go in. The group’s code is Confidential, so today’s use already breaks this one.
+- **What people can type in:** [POL-005.3](../policies/pol-005-acceptable-use.md). Neither agent is approved, so nothing Confidential or Restricted should go in. No repo has a class, so all the code counts as Restricted, and today’s use already breaks this one.
 
 ## Rating
 
@@ -68,8 +81,9 @@ The dates are already in [the 2027 plan](../compliance/plan.md). This is the ord
 
 1. **By 31 January 2027:** the chief information officer finds out what both agents can reach, and takes away what they don’t need.
 2. **By 28 February:** GEX-12 is signed or refused, and each agent has a model owner. GEX-23 is Medium, so it has until 31 March. The model risk committee checks the models’ suppliers.
-3. **Next, with no date yet:** each repo’s owner classes it, and Claude Enterprise is blocked on the ones that aren’t Internal. Then the business case, and phases 3 and 4.
-4. **By 30 June:** the committee rates both agents, and both exceptions end.
+3. **By 31 March:** each repo’s owner [classes it](#class-of-each-repo), and Claude Enterprise is blocked on the ones that aren’t Internal.
+4. **Next, with no date yet:** the business case, and phases 3 and 4.
+5. **By 30 June:** the committee rates both agents, and both exceptions end.
 
 If GEX-12 is refused, both agents are switched off until they’re approved. If only GEX-23 is refused, Internal code uses Bedrock too.
 

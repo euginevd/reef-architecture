@@ -57,6 +57,7 @@ Each line sits under its first date, and some have later steps too. The duties c
 | 28 February 2027 | No AI system has a model owner ([STD-026.1](../standards/std-026-agent-ownership.md)) | Name one for each in [Risk 8](../risk/ai-systems.md) | Each business owner |
 | 31 March 2027 | Nobody has said what happens to payments when the scam check is down, or how fast it has to be | Decide both, and test them with the [design](../designs/scams.md) | Head of payments |
 | 31 March 2027 | Older cloud accounts nobody has counted, and nothing is recorded that scans them ([GEX-21](../risk/exceptions.md#gex-21)) | Count them, name an owner for each, and switch on each cloud’s own checks until Wiz is on | Head of cloud |
+| 31 March 2027 | No repo has a class, so each one counts as Restricted ([POL-004.2](../policies/pol-004-data-handling.md)) | Have each repo’s owner [class it](../docs/coding-agents.md#class-of-each-repo), and block Claude Enterprise on the ones that aren’t Internal | Chief information officer |
 | 31 March 2027 | BeyondTrust and HashiCorp Vault have no switch-off date | Set one, and have both off by 30 June ([GEX-16](../risk/exceptions.md#gex-16)) | Head of cloud |
 
 </details>

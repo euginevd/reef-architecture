@@ -9,7 +9,7 @@ The class sets where data may live and who may see it.
 | Class | Examples | Who may see it | Where it may live |
 | --- | --- | --- | --- |
 | Public | Published rates, product guides | Anyone, once approved for release | Any approved region: Sydney, Melbourne or Singapore |
-| Internal | Policies, system telemetry with no customer data, the shared platform’s own designs | Staff only | Any approved region |
+| Internal | Policies, system telemetry with no customer data, the shared platform’s own designs, most code ([how to class a repo](coding-agents.md#class-of-each-repo)) | Staff only | Any approved region |
 | Confidential | Strategy, internal financials, other system designs, staff data | Teams that need it | Sydney and Melbourne |
 | Restricted | All customer data, claims, transactions, suspicious matter reports | Named roles, logged | Sydney and Melbourne |
 
